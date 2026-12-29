@@ -1,0 +1,273 @@
+# einsatz | Einsatztaktik, Transport & MANV | Umlagern, Funk, Fahrphysik, Gefahren, Gefahrgut, Sichtung | A9, A10
+
+? Was beachten Sie beim Anheben einer Trage für Ihren Rücken?
++ Aus den Beinen heben, Rücken gerade, Last körpernah
+- Aus dem Rücken heben, Beine gestreckt, Arme weit vorn
+- Mit gedrehtem Oberkörper anheben und dabei ausatmen
+- Ruckartig anheben, damit die Last kurz gehalten wird
+> Beide Partner heben gleichzeitig auf ein klares Kommando.
+
+? Welche Trage wird längs geteilt und von beiden Seiten unter den liegenden Patienten geschoben?
++ Schaufeltrage
+- Tragestuhl
+- Tragetuch
+- Vakuummatratze
+> Sie dient dem schonenden Umlagern, nicht als Unterlage für lange Transporte.
+
+? Wofür eignet sich die Vakuummatratze besonders?
++ Schonende Ganzkörperimmobilisation beim Transport
+- Rettung eines Sitzenden aus dem Fahrzeug im Notfall
+- Transport eines Gehfähigen durch das Treppenhaus
+- Harte Unterlage für die Herzdruckmassage am Boden
+> Nach dem Absaugen der Luft passt sie sich dem Körper an.
+
+? Wann ist der Rautek-Griff in erster Linie angebracht?
++ Bei der Sofortrettung aus einer akuten Gefahr
+- Beim geplanten Umlagern auf der Pflegestation
+- Beim Messen des Blutdrucks am sitzenden Patienten
+- Beim Begleiten eines gehfähigen Patienten zum Wagen
+> Er ermöglicht eine schnelle Rettung durch eine einzelne Person.
+
+? Wo befindet sich der Auffangbeutel eines Blasendauerkatheters beim Transport?
++ Unterhalb des Blasenniveaus, zugfrei befestigt
+- Auf dem Bauch des Patienten, unter der Decke
+- Oberhalb des Kopfes am Infusionshalter
+- Auf dem Boden, mit straff gespanntem Schlauch
+> So fließt kein Urin in die Blase zurück.
+
+? Wie wird ein liegender Patient im Rettungswagen gesichert?
++ Mit allen Gurten der Trage einschließlich Schultergurten
+- Nur mit dem Beckengurt, damit er bequem liegen kann
+- Mit der Decke, die fest unter die Matratze gesteckt wird
+- Durch die Hand der betreuenden Person während der Fahrt
+> Auch Geräte und Material gehören in ihre Halterungen.
+
+? Wie verändert sich der Bremsweg näherungsweise, wenn sich die Geschwindigkeit verdoppelt?
++ Er vervierfacht sich
+- Er verdoppelt sich
+- Er verdreifacht sich
+- Er bleibt fast gleich
+> Der Bremsweg wächst mit dem Quadrat der Geschwindigkeit.
+
+? Wie lang ist der Anhalteweg bei 50 km/h nach der Fahrschul-Faustformel (normale Bremsung)?
++ 40 Meter
+- 15 Meter
+- 25 Meter
+- 80 Meter
+> Reaktionsweg (50:10)×3 = 15 m plus Bremsweg (50:10)×(50:10) = 25 m.
+
+? Welche Kraft drängt ein Fahrzeug in der Kurve nach außen?
++ Fliehkraft (Zentrifugalkraft)
+- Gewichtskraft des Fahrzeugs
+- Auftriebskraft an der Karosserie
+- Antriebskraft der Hinterachse
+> Sie steigt mit dem Quadrat der Geschwindigkeit, weshalb Kastenfahrzeuge mit hohem Schwerpunkt kippgefährdet sind.
+
+? Was bedeutet der Funkmeldestatus 3 in NRW?
++ Einsatz übernommen
+- Ankunft am Einsatzort
+- Sprechwunsch
+- Nicht einsatzbereit
+> Status 4 ist die Ankunft am Einsatzort, 5 der Sprechwunsch, 6 nicht einsatzbereit.
+
+? Welchen Status senden Sie, wenn Sie mit dem Patienten an Bord zum Krankenhaus losfahren?
++ Status 7
+- Status 2
+- Status 4
+- Status 8
+> Status 8 folgt bei der Ankunft am Transportziel, Status 2 bedeutet einsatzbereit auf der Wache.
+
+? Welchen Mindestabstand halten Sie als ersten Gefahrenbereich um einen unbekannten austretenden Gefahrstoff ein?
++ 50 Meter
+- 5 Meter
+- 10 Meter
+- 15 Meter
+> So gibt es die Feuerwehr-Dienstvorschrift FwDV 500 vor. Je nach Stoff und Wetter ist deutlich mehr Abstand nötig.
+
+? Auf der orangefarbenen Warntafel eines Tankwagens steht oben 33 und unten 1203. Was gibt die untere Zahl an?
++ Die UN-Nummer des Stoffes
+- Die Nummer zur Kennzeichnung der Gefahr
+- Die geladene Menge in Litern
+- Die Telefonnummer des Herstellers
+> Oben steht die Nummer zur Kennzeichnung der Gefahr (Kemlerzahl). 1203 ist Benzin.
+
+? Was bedeutet ein „X“ vor der Nummer zur Kennzeichnung der Gefahr?
++ Der Stoff reagiert gefährlich mit Wasser
+- Der Stoff ist völlig ungefährlich
+- Der Behälter ist leer und gereinigt
+- Der Stoff ist radioaktiv und strahlt stark
+> In diesem Fall darf Wasser nicht unbedacht eingesetzt werden.
+
+? Aus welcher Richtung nähern Sie sich möglichst einer Einsatzstelle mit austretendem Gefahrstoff?
++ Mit dem Wind im Rücken
+- Gegen den Wind von vorn
+- Von der tiefsten Stelle aus
+- Auf dem kürzesten Weg
+> Außerdem ausreichend Abstand halten und Senken meiden, in denen sich schwere Gase sammeln.
+
+? Welche Sichtungskategorie steht für vital bedrohte Patienten, die sofort behandelt werden müssen?
++ SK I (rot)
+- SK II (gelb)
+- SK III (grün)
+- EX (schwarz)
+> SK II: schwer verletzt, aufgeschobene Behandlungsdringlichkeit. SK III: leicht verletzt.
+
+? Was geschieht bei der Vorsichtung nach mSTaRT üblicherweise mit gehfähigen Verletzten?
++ Sie werden zunächst als grün eingestuft
+- Sie werden zunächst als rot eingestuft
+- Sie werden sofort nach Hause geschickt
+- Sie werden als erste in die Klinik gefahren
+> Sie müssen weiter beobachtet und später erneut gesichtet werden.
+
+? Welche Maßnahme ist während der Vorsichtung sinnvoll?
++ Eine starke Blutung sofort stillen lassen
+- Eine vollständige Anamnese samt Vorbefunden erheben
+- Ein Zwölf-Kanal-EKG ableiten
+- Jede Wunde sorgfältig verbinden
+> Nur kurze lebensrettende Sofortmaßnahmen unterbrechen die Vorsichtung.
+
+? Was bedeutet die Abkürzung CBRN?
++ Chemisch, biologisch, radiologisch, nuklear
+- Chirurgie, Beatmung, Rettung, Notfall
+- Chemie, Brand, Rauch, Nitrose Gase
+- Chaos, Blutung, Reanimation, Notfalltransport
+> Solche Lagen erfordern spezielle Schutzausrüstung und Dekontamination.
+
+?? Wer gehört bei einem Massenanfall von Verletzten typischerweise zur medizinischen Führung am Schadensort?
++ Leitender Notarzt
++ Organisatorischer Leiter Rettungsdienst
+- Ärztlicher Direktor der nächsten Klinik
+- Geschäftsführer der Krankenkasse
+- Vorsitzender der Ärztekammer
+> Beide arbeiten als Führungsteam mit der Einsatzleitung zusammen.
+
+?? Welche Grundsätze schützen vor ionisierender Strahlung?
++ Abstand halten
++ Aufenthaltszeit begrenzen
++ Abschirmung nutzen
+- Fenster zur Strahlenquelle öffnen
+- Kontaminierte Kleidung anbehalten
+> Merkhilfe sind die drei A.
+
+?? Was zeichnet das Verhalten bei einer Amok- oder Terrorlage aus?
++ Vorgehen in unsicheren Bereichen nur nach Freigabe der Polizei
++ Mit weiteren Anschlägen auf Einsatzkräfte rechnen
++ Lebensbedrohliche Blutungen früh stillen und Patienten rasch abtransportieren
+- Fahrzeuge unmittelbar vor dem Tatort abstellen
+- Fotos der Lage in sozialen Netzwerken teilen
+> Rückzugswege müssen jederzeit offen bleiben.
+
+?? Welche Aussagen zum digitalen BOS-Funk und zur Funkdisziplin sind richtig?
++ Kurz und sachlich sprechen
++ Personenbezogene Daten so weit wie möglich vermeiden
++ Vor dem Sprechen die Sprechtaste drücken und kurz warten
+- Private Gespräche sind in ruhigen Zeiten üblich
+- Höflichkeitsformeln verlängern jede Meldung
+> Der Digitalfunk in Deutschland nutzt den TETRA-Standard.
+
+?? Was beachten Sie beim Transport mit dem Tragestuhl über eine Treppe?
++ Patient angurten
++ Kommandos klar absprechen
++ Stolperstellen vorher beseitigen
+- Patient soll sich am Geländer festhalten
+- Die untere Person hält nur die Lehne
+> Greift der Patient zum Geländer, kann der Stuhl plötzlich kippen.
+
+?? Welche Angaben gehören in die erste Rückmeldung von einer Einsatzstelle mit vielen Verletzten?
++ Art des Schadensereignisses
++ Geschätzte Zahl der Betroffenen
++ Erkennbare Gefahren und nachzufordernde Kräfte
+- Namen und Geburtsdaten aller Betroffenen
+- Voraussichtliche Kosten des Einsatzes
+> Die frühe Lagemeldung entscheidet darüber, wie schnell Verstärkung eintrifft.
+
+T Nennen Sie die vier Schritte der GAMS-Regel. | 4
+= Gefahr erkennen | erkenn
+= Absperren | absperr | sperren | absicher
+= Menschenrettung durchführen | menschenr | menschen | personen
+= Spezialkräfte alarmieren | spezial | fachkräfte | nachforder | feuerwehr
+> Die Regel gilt für das erste Vorgehen bei Gefahrstoffen.
+
+T Die Merkhilfe AAAACEEEE fasst Gefahren der Einsatzstelle zusammen. Nennen Sie fünf davon. | 5
+= Atemgifte | atemgift | rauch
+= Angstreaktion | angst | panik
+= Ausbreitung | ausbreit
+= Atomare Strahlung | atom | strahl | radioaktiv
+= Chemische Stoffe | chemi
+= Erkrankung und Verletzung | erkrank | verletz | infekt
+= Explosion | explo
+= Einsturz | einsturz | absturz
+= Elektrizität | elektr | strom
+> Auch der fließende Verkehr ist eine typische Gefahr.
+
+T Nennen Sie die drei Sichtungskategorien SK I bis SK III mit ihren Farben. | 3
+= SK I: rot | rot
+= SK II: gelb | gelb
+= SK III: grün | grün
+> Tote werden schwarz gekennzeichnet.
+
+T Nennen Sie vier Hilfsmittel zum Retten, Umlagern oder Transportieren von Patienten. | 4
+= Schaufeltrage | schaufel
+= Vakuummatratze | vakuum
+= Spineboard | spine | spinal | brett
+= Tragetuch | tragetuch | rettungstuch
+= Tragestuhl | tragestuhl | stuhl
+= Fahrtrage | fahrtrage | krankentrage | rolltrage
+= Rettungskorsett (KED) | ked | korsett
+= Rollboard | rollboard | rutsch | gleit
+> Die Auswahl richtet sich nach Verletzung, Zustand und Rettungsweg.
+
+T Aus welchen zwei Strecken setzt sich der Anhalteweg eines Fahrzeugs zusammen? | 2
+= Reaktionsweg | reaktion
+= Bremsweg | brems
+> Während der Reaktionszeit fährt das Fahrzeug ungebremst weiter.
+
+T Nennen Sie drei Faktoren, die den Weg bis zum Stillstand beim Bremsen verlängern. | 3
+= Höhere Geschwindigkeit | geschwindigkeit | tempo | schnell
+= Nasse, glatte oder verschmutzte Fahrbahn | nass | nässe | glatt | glätte | eis | schnee | laub | fahrbahn
+= Abgefahrene Reifen | reifen | profil
+= Verzögerte Reaktion durch Müdigkeit, Ablenkung oder Alkohol | müdigkeit | ablenk | alkohol | reaktion | drogen
+= Hohes Fahrzeuggewicht oder Beladung | gewicht | belad | masse
+= Gefälle | gefälle | bergab
+= Defekte Bremsen oder Stoßdämpfer | defekt | stoßdämpf
+> Einsatzfahrten erhöhen zusätzlich die Belastung der Besatzung.
+
+T Nennen Sie drei Angaben einer strukturierten Übergabe in der Klinik. | 3
+= Person und Alter | alter | name | person | identi
+= Ereignis, Zeitpunkt und Hergang | ereignis | hergang | unfall | mechanismus | situation
+= Befunde und Vitalwerte | befund | vital | cabcde | zustand
+= Durchgeführte Maßnahmen und Medikamente | maßnahme | medikament | therapie
+= Vorerkrankungen, Allergien, Dauermedikation | vorerkrank | allergi | anamnese
+> Während der Übergabe spricht eine Person, die anderen hören zu.
+
+T Nennen Sie drei Aufgaben der ersten Rettungswagenbesatzung, die bei einem Massenanfall von Verletzten eintrifft. | 3
+= Lage erkunden und Gefahren erkennen | erkund | gefahr
+= Rückmeldung an die Leitstelle | rückmeld | leitstelle | lagemeld | meldung
+= Verstärkung nachfordern | nachforder | verstärkung | kräfte
+= Betroffene vorsichten und kennzeichnen | vorsichtung | vorsichten | sichtung | triage | kategor | kennzeich
+= Lebensrettende Sofortmaßnahmen veranlassen | sofortmaßnahm | lebensrettend | blutung | atemweg
+= Raumordnung festlegen | raumordnung | absperr | ablage | sammel
+> Die Behandlung einzelner Patienten steht zunächst zurück.
+
+T Welche Nummer zur Kennzeichnung der Gefahr steht für entzündbare flüssige Stoffe in der ersten Ziffer? | 1
+= 3 | 3
+> Weitere erste Ziffern: 2 Gas, 6 giftig, 7 radioaktiv, 8 ätzend. Eine verdoppelte Ziffer bedeutet erhöhte Gefahr.
+
+T Nennen Sie drei Stellen oder Organisationen, die neben dem Rettungsdienst bei Großschadenslagen mitwirken. | 3
+= Feuerwehr | feuerwehr
+= Polizei | polizei
+= Technisches Hilfswerk | thw | hilfswerk
+= Hilfsorganisationen im Katastrophenschutz | drk | rotes kreuz | johanniter | malteser | asb | dlrg | hilfsorgan
+= Krankenhäuser | krankenh | klinik
+= Notfallseelsorge und PSNV | seelsorge | psnv | kriseninterv
+= Bundeswehr | bundeswehr
+> Sie alle gehören zur nichtpolizeilichen oder polizeilichen Gefahrenabwehr.
+
+T Nennen Sie drei Dinge, die Sie vor dem Umlagern eines Patienten tun. | 3
+= Patient informieren | informier | erklär | aufklär | ankündig
+= Bremsen feststellen und Höhe der Trage anpassen | brems | arretier | höhe
+= Zugänge, Schläuche und Katheter sichern | zugang | zugänge | schlauch | schläuche | katheter | kabel | leitung
+= Kommandogeber und Ablauf absprechen | kommando | absprech | absprache
+= Genügend Helfer und Hilfsmittel organisieren | helfer | hilfsmittel | unterstützung
+= Weg und Umgebung frei machen | weg | platz | hindernis | stolper
+> Gute Vorbereitung schützt Patient und Rücken.

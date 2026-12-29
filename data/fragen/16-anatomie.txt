@@ -1,0 +1,260 @@
+# anatomie | Anatomie & Physiologie | Zelle, Blut, Haut, Skelett, Organe, Hormone, Fachsprache, Säure-Basen-Haushalt | B1–B4, C1
+
+? Welches Zellorganell liefert den größten Teil der Energie in Form von ATP?
++ Mitochondrium
+- Ribosom
+- Golgi-Apparat
+- Lysosom
+> In den Mitochondrien läuft die aerobe Energiegewinnung ab.
+
+? Wo befindet sich in einer menschlichen Körperzelle der überwiegende Teil der Erbinformation?
++ Im Zellkern
+- In der Zellmembran
+- In den Ribosomen
+- In den Lysosomen
+> Ein kleiner Teil liegt zusätzlich in den Mitochondrien.
+
+? Welche Blutbestandteile transportieren den Sauerstoff?
++ Erythrozyten
+- Leukozyten
+- Thrombozyten
+- Plasmaproteine
+> Der Sauerstoff ist an das Hämoglobin gebunden.
+
+? Welche Aufgabe haben die Thrombozyten?
++ Beteiligung an der Blutstillung
+- Abwehr von Krankheitserregern
+- Transport von Sauerstoff
+- Bildung von Antikörpern
+> Sie bilden den ersten Pfropf, die Gerinnungsfaktoren festigen ihn mit Fibrin.
+
+? Wie heißt der flüssige Anteil des Blutes ohne die Zellen?
++ Plasma
+- Lymphe
+- Liquor
+- Synovia
+> Plasma ohne Fibrinogen heißt Serum.
+
+? Welche Erythrozytenkonzentrate können im Notfall bei unbekannter Blutgruppe gegeben werden?
++ Blutgruppe 0 Rhesus-negativ
+- Blutgruppe AB Rhesus-positiv
+- Blutgruppe A Rhesus-positiv
+- Blutgruppe B Rhesus-negativ
+> Beim Plasma ist dagegen AB universell einsetzbar.
+
+? Was versteht man unter Homöostase?
++ Aufrechterhaltung eines stabilen inneren Milieus im Körper
+- Stillstand einer Blutung durch Bildung eines Gerinnsels
+- Wanderung weißer Blutkörperchen in entzündetes Gewebe
+- Teilung einer Körperzelle in zwei gleiche Tochterzellen
+> Geregelt werden zum Beispiel Temperatur, pH-Wert, Blutzucker und Wasserhaushalt. Die Blutstillung heißt Hämostase.
+
+? Wie viele Rippenpaare hat der Mensch in der Regel?
++ 12
+- 8
+- 10
+- 14
+> Die oberen sieben Paare sind direkt mit dem Brustbein verbunden.
+
+? Welcher Knochen bildet zusammen mit der Elle den Unterarm?
++ Speiche
+- Oberarmknochen
+- Wadenbein
+- Schienbein
+> Die Speiche (Radius) liegt auf der Daumenseite.
+
+? Was bedeutet die Lagebezeichnung „distal“?
++ Weiter vom Rumpf entfernt
+- Näher am Rumpf gelegen
+- Zur Körpermitte hin gelegen
+- Zum Rücken hin gelegen
+> Das Gegenteil ist proximal. Das Handgelenk liegt distal vom Ellenbogen.
+
+? Was bedeutet „ventral“?
++ Bauchwärts
+- Rückenwärts
+- Kopfwärts
+- Fußwärts
+> Rückenwärts heißt dorsal, kopfwärts kranial, fußwärts kaudal.
+
+? In welche Teile gliedert eine Sagittalebene den Körper?
++ In einen rechten und einen linken Anteil
+- In einen vorderen und einen hinteren Anteil
+- In einen oberen und einen unteren Anteil
+- In einen inneren und einen äußeren Anteil
+> Die Frontalebene trennt vorn von hinten, die Transversalebene oben von unten.
+
+? Was bedeutet die Endung „-itis“ in medizinischen Fachbegriffen?
++ Entzündung
+- Geschwulst
+- Verengung
+- Blutung
+> Beispiele: Bronchitis, Gastritis. „-om“ steht für eine Geschwulst, „-stenose“ für eine Verengung.
+
+? Welches Hormon senkt den Blutzuckerspiegel?
++ Insulin
+- Glukagon
+- Adrenalin
+- Kortisol
+> Es wird in den Inselzellen der Bauchspeicheldrüse gebildet.
+
+? Wo wird Adrenalin überwiegend gebildet?
++ Im Nebennierenmark
+- In der Schilddrüse
+- In der Bauchspeicheldrüse
+- In der Nebenschilddrüse
+> Es steigert unter Stress Herzfrequenz, Blutdruck und Blutzucker und erweitert die Bronchien.
+
+? Wo im Verdauungstrakt wird der größte Teil der Nährstoffe aufgenommen?
++ Im Dünndarm
+- Im Magen
+- Im Dickdarm
+- In der Speiseröhre
+> Zotten vergrößern die Oberfläche. Im Dickdarm wird vor allem Wasser zurückgewonnen.
+
+? Wie heißt die kleinste Funktionseinheit der Niere?
++ Nephron
+- Neuron
+- Alveole
+- Sarkomer
+> Jede Niere enthält rund eine Million Nephrone.
+
+? In welchem Bereich liegt der normale pH-Wert des arteriellen Blutes?
++ 7,35 bis 7,45
+- 6,80 bis 7,00
+- 7,70 bis 7,90
+- 5,50 bis 6,50
+> Darunter spricht man von Azidose, darüber von Alkalose.
+
+? Was entsteht, wenn ein Patient stark hyperventiliert?
++ Respiratorische Alkalose
+- Respiratorische Azidose
+- Metabolische Azidose
+- Metabolische Alkalose
+> Es wird zu viel CO2 abgeatmet. Kribbeln und Pfötchenstellung können folgen.
+
+? Welche Muskulatur arbeitet willkürlich?
++ Die quergestreifte Skelettmuskulatur
+- Die glatte Muskulatur der Darmwand
+- Die glatte Muskulatur der Gefäßwände
+- Die Muskulatur des Herzens
+> Die Herzmuskulatur ist zwar quergestreift, arbeitet aber unwillkürlich.
+
+?? Welche Organe gehören zum lymphatischen System?
++ Milz
++ Lymphknoten
++ Gaumenmandeln
+- Schilddrüse
+- Harnblase
+> Dazu gehören auch Thymus und Knochenmark. Das System dient der Abwehr und führt Gewebsflüssigkeit in den Blutkreislauf zurück.
+
+?? Welche Aufgaben erfüllt die Haut?
++ Schutz vor Krankheitserregern
++ Temperaturregulation
++ Sinneswahrnehmung
+- Bildung von Insulin
+- Bildung roter Blutkörperchen
+> Außerdem schützt sie vor Flüssigkeitsverlust und bildet Vitamin D.
+
+?? Welche Knochen gehören zum Becken bzw. Beckenring?
++ Darmbein
++ Sitzbein
++ Kreuzbein
+- Schlüsselbein
+- Schulterblatt
+> Dazu gehört auch das Schambein. Vorn verbindet die Symphyse beide Hälften.
+
+?? Welche Aufgaben haben die Nieren?
++ Regulation des Wasser- und Salzhaushalts
++ Ausscheidung harnpflichtiger Stoffe
++ Beteiligung am Säure-Basen-Haushalt
+- Produktion der Galle
+- Bildung der Blutplättchen
+> Sie bilden außerdem Erythropoetin und beeinflussen den Blutdruck über Renin.
+
+?? Welche Aufgaben hat die Leber?
++ Entgiftung
++ Bildung von Gerinnungsfaktoren
++ Speicherung von Glykogen
+- Bildung von Insulin
+- Filtration des Harns
+> Sie bildet auch Galle und viele Plasmaeiweiße.
+
+?? Welche Organe gehören zum Verdauungssystem?
++ Speiseröhre
++ Zwölffingerdarm
++ Bauchspeicheldrüse
+- Harnleiter
+- Nebennieren
+> Auch Leber und Gallenblase gehören dazu.
+
+T Nennen Sie die drei Schichten der Haut. | 3
+= Oberhaut (Epidermis) | oberhaut | epiderm
+= Lederhaut (Dermis) | lederhaut | corium | korium | dermis
+= Unterhaut (Subcutis) | unterhaut | subcut | subkut
+> Die Schichten sind für die Einteilung von Verbrennungen wichtig.
+
+T Nennen Sie drei Knochen des Schultergürtels und des Arms. | 3
+= Schlüsselbein (Clavicula) | schlüsselbein | clavic | klavik
+= Schulterblatt (Scapula) | schulterblatt | scapul | skapul
+= Oberarmknochen (Humerus) | oberarm | humerus
+= Speiche (Radius) | speiche | radius | radii
+= Elle (Ulna) | elle | ulna
+> Zum Schultergürtel gehören Schlüsselbein und Schulterblatt.
+
+T Nennen Sie die drei Arten von Muskelgewebe. | 3
+= Quergestreifte Skelettmuskulatur | skelett | quergestr
+= Glatte Muskulatur | glatt
+= Herzmuskulatur | herz | myokard
+> Nur die Skelettmuskulatur ist willkürlich steuerbar. Glatte Muskulatur findet sich etwa in Darm, Gefäßen und Bronchien.
+
+T Was bedeuten die Vorsilben „hyper-“ und „hypo-“? Nennen Sie beide Bedeutungen. | 2
+= hyper: über, zu viel | über | viel | mehr | hoch | erhöht
+= hypo: unter, zu wenig | unter | wenig | niedrig | erniedrigt
+> Beispiele: Hypertonie und Hypotonie.
+
+T Was bedeuten die medizinischen Endungen „-ämie“ und „-urie“? Nennen Sie beide Bedeutungen. | 2
+= -ämie: im Blut | blut
+= -urie: im Urin bzw. Harn | urin | harn
+> Beispiele: Hyperglykämie und Glukosurie.
+
+T Wie heißt der rote Blutfarbstoff, der Sauerstoff bindet? | 1
+= Hämoglobin | hämoglobin | hb
+> Er enthält Eisen.
+
+T Nennen Sie die drei Hauptbestandteile des zellulären Blutes (deutsch oder Fachbegriff). | 3
+= Rote Blutkörperchen (Erythrozyten) | erythro | rote
+= Weiße Blutkörperchen (Leukozyten) | leuko | weiße
+= Blutplättchen (Thrombozyten) | thrombo | plättchen
+> Der flüssige Anteil heißt Plasma.
+
+T Nennen Sie drei Drüsen oder Organe, die Hormone bilden. | 3
+= Schilddrüse | schilddrüse
+= Nebennieren | nebenniere
+= Bauchspeicheldrüse | pankreas | bauchspeichel
+= Hirnanhangsdrüse | hypophys | hirnanhang
+= Hypothalamus | hypothalam
+= Eierstöcke | eierstock | eierstöck | ovar
+= Hoden | hoden | testik
+= Nebenschilddrüsen | nebenschild
+= Zirbeldrüse | zirbel | epiphys
+= Thymus | thymus
+= Plazenta | plazenta
+> Hormone wirken als Botenstoffe über das Blut.
+
+T Auf welchen Wegen hält der Körper den pH-Wert des Blutes konstant? Nennen Sie zwei. | 2
+= Lunge (Abatmen von CO2) | lunge | atmung | co2
+= Niere (Ausscheidung von Säuren) | niere
+= Chemische Puffersysteme (Bicarbonat) | puffer | bicarbonat | bikarbonat
+> Die Puffer wirken sofort, die Lunge in Minuten, die Niere in Stunden bis Tagen.
+
+T Wie heißt der Muskel, der den Brustraum vom Bauchraum trennt und der wichtigste Atemmuskel ist? | 1
+= Zwerchfell (Diaphragma) | zwerchfell | diaphragma
+> Er wird vom Nervus phrenicus versorgt.
+
+T Nennen Sie drei Knochen des Beins. | 3
+= Oberschenkelknochen (Femur) | femur | oberschenkel
+= Schienbein (Tibia) | schienbein | tibia
+= Wadenbein (Fibula) | wadenbein | fibula
+= Kniescheibe (Patella) | kniescheibe | patella
+> Der Femur ist der längste Röhrenknochen des Körpers.

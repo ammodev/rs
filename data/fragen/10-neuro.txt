@@ -1,0 +1,282 @@
+# neuro | Neurologie & Bewusstsein | Gehirn, Schlaganfall, Krampfanfall, Meningitis, SHT, Synkope, Lagerung | B4
+
+? Welche Strukturen bilden zusammen das zentrale Nervensystem?
++ Gehirn und Rückenmark
+- Gehirn und Hirnnerven
+- Rückenmark und Spinalnerven
+- Sympathikus und Parasympathikus
+> Hirnnerven und Spinalnerven gehören zum peripheren Nervensystem.
+
+? Welcher Hirnabschnitt ist vor allem für Gleichgewicht und Bewegungskoordination zuständig?
++ Das Kleinhirn
+- Das Zwischenhirn
+- Der Hirnstamm
+- Das Großhirn
+> Störungen des Kleinhirns zeigen sich oft durch Schwindel, Gangunsicherheit und ungezielte Bewegungen.
+
+? Wo liegt das lebenswichtige Atem- und Kreislaufzentrum?
++ Im verlängerten Mark des Hirnstamms
+- In der Rinde des Stirnlappens
+- In den Windungen des Kleinhirns
+- Im unteren Abschnitt des Rückenmarks
+> Deshalb ist eine Einklemmung des Hirnstamms bei steigendem Hirndruck unmittelbar lebensbedrohlich.
+
+? Welche Schicht der Hirnhäute liegt direkt dem Gehirn an?
++ Die weiche Hirnhaut (Pia mater)
+- Die harte Hirnhaut (Dura mater)
+- Die Spinnwebenhaut (Arachnoidea)
+- Die Knochenhaut (Periost)
+> Von außen nach innen: Dura mater, Arachnoidea, Pia mater. Zwischen den beiden letzten fließt der Liquor.
+
+? Ein Patient hat einen Schlaganfall in der linken Großhirnhälfte. Auf welcher Körperseite erwarten Sie typischerweise eine Lähmung?
++ Auf der rechten Körperseite
+- Auf der linken Körperseite
+- Immer auf beiden Körperseiten
+- Nur unterhalb des Bauchnabels
+> Die motorischen Bahnen kreuzen im Hirnstamm auf die Gegenseite.
+
+? Wofür steht das „B“ im BE-FAST-Schema?
++ Balance (Gleichgewicht)
+- Breathing (Atmung)
+- Bleeding (Blutung)
+- Behaviour (Verhalten)
+> BE-FAST: Balance, Eyes, Face, Arms, Speech, Time.
+
+? Welche Angabe ist beim Verdacht auf Schlaganfall für die Klinik besonders wichtig?
++ Zeitpunkt, zu dem der Patient zuletzt gesund war
+- Zeitpunkt der letzten Vorsorge beim Hausarzt
+- Uhrzeit, zu der der Patient sonst schlafen geht
+- Anzahl der Stockwerke bis zum Fahrzeug
+> Das Zeitfenster entscheidet mit über Lysetherapie und Thrombektomie.
+
+? Welcher Messwert muss bei neurologischen Ausfällen immer früh bestimmt werden, um eine häufige Verwechslung auszuschließen?
++ Der Blutzucker
+- Die Körpergröße
+- Das Körpergewicht
+- Der Bauchumfang
+> Eine Unterzuckerung kann Lähmungen und Sprachstörungen wie bei einem Schlaganfall auslösen.
+
+? Was kennzeichnet eine transitorische ischämische Attacke (TIA)?
++ Die Ausfälle bilden sich wieder vollständig zurück
+- Die Ausfälle bleiben in jedem Fall lebenslang bestehen
+- Sie wird stets durch eine Hirnblutung ausgelöst
+- Sie tritt ausschließlich bei Kindern auf
+> Die Beschwerden dauern meist nur Minuten. Die TIA ist ein Warnzeichen für einen Schlaganfall und muss sofort abgeklärt werden.
+
+? Warum wird bei Verdacht auf Schlaganfall im Rettungsdienst keine Acetylsalicylsäure gegeben?
++ Weil eine Hirnblutung nicht ausgeschlossen ist
+- Weil sie den Blutzucker gefährlich stark senkt
+- Weil sie regelmäßig Krampfanfälle auslöst
+- Weil sie die Pupillenreaktion dauerhaft aufhebt
+> Blutung und Gefäßverschluss lassen sich erst durch die Bildgebung in der Klinik unterscheiden.
+
+? Eine Patientin klagt über plötzlich einsetzende, stärkste Kopfschmerzen, wie sie sie noch nie erlebt hat. Woran denken Sie zuerst?
++ Subarachnoidalblutung
+- Spannungskopfschmerz
+- Nebenhöhlenentzündung
+- Lagerungsschwindel
+> Der „Vernichtungskopfschmerz“ ist oft von Übelkeit, Nackensteife oder Bewusstseinsstörung begleitet.
+
+? Wie verhalten Sie sich während eines generalisierten Krampfanfalls richtig?
++ Verletzungsgefahren wegräumen und die Zeit messen
+- Arme und Beine mit aller Kraft am Boden festhalten
+- Einen Beißkeil zwischen die Zahnreihen schieben
+- Den Patienten sofort aufsetzen und zum Trinken anhalten
+> Festhalten und Gegenstände im Mund führen zu Verletzungen.
+
+? Ab welcher Dauer eines generalisierten tonisch-klonischen Anfalls spricht man von einem Status epilepticus?
++ Ab 5 Minuten
+- Ab 30 Sekunden
+- Ab 1 Minute
+- Ab 60 Minuten
+> Auch mehrere Anfälle ohne Wiedererlangen des Bewusstseins dazwischen zählen dazu. Ein Notarzt ist erforderlich.
+
+? In welchem Alter treten Fieberkrämpfe typischerweise auf?
++ Etwa 6 Monate bis 5 Jahre
+- Nur in der ersten Lebenswoche
+- Etwa 10 bis 15 Jahre
+- Vor allem ab 65 Jahren
+> Trotz des meist gutartigen Verlaufs gehört ein erster Fieberkrampf ärztlich abgeklärt.
+
+? Welche Kombination von Zeichen spricht besonders für eine Meningitis?
++ Fieber, Kopfschmerz und Nackensteifigkeit
+- Niesen, Juckreiz und tränende Augen
+- Sodbrennen, Aufstoßen und Völlegefühl
+- Wadenschmerz, Rötung und Beinschwellung
+> Hinzu kommen oft Lichtscheu und Bewusstseinsstörungen. Nicht wegdrückbare punktförmige Hautblutungen sprechen für eine Meningokokkensepsis; Mund-Nasen-Schutz bzw. FFP2-Maske tragen.
+
+? Was bedeutet der Fachbegriff Aphasie?
++ Sprachstörung durch eine Schädigung des Gehirns
+- Schluckstörung durch eine Schädigung des Gehirns
+- Vollständige Lähmung einer Körperhälfte
+- Ausfall einer Hälfte des Gesichtsfelds
+> Betroffene finden keine Wörter oder verstehen Gesagtes nicht. Die Schluckstörung heißt Dysphagie, die Halbseitenlähmung Hemiplegie, der halbseitige Gesichtsfeldausfall Hemianopsie.
+
+? Woraus besteht die Cushing-Trias als Zeichen eines stark erhöhten Hirndrucks?
++ Blutdruckanstieg, Bradykardie, Atemstörung
+- Blutdruckabfall, Tachykardie, Fieber
+- Blutdruckabfall, Bradykardie, Hautrötung
+- Blutdruckanstieg, Tachykardie, Schwitzen
+> Die Cushing-Trias ist ein Spätzeichen und kündigt eine Einklemmung an.
+
+? Nach einem Sturz war ein Mann kurz bewusstlos, war dann unauffällig und trübt nun wieder ein. Woran denken Sie vor allem?
++ Epidurale Blutung
+- Vasovagale Synkope
+- Migräneanfall
+- Fieberkrampf
+> Das „freie Intervall“ ist typisch für das Epiduralhämatom, muss aber nicht vorhanden sein.
+
+? Wie lagern Sie einen kreislaufstabilen Patienten mit isoliertem Schädel-Hirn-Trauma ohne Gegenanzeigen?
++ Oberkörper etwa 30 Grad erhöht, Kopf gerade
+- Kopftieflage mit stark gebeugtem Hals
+- Schocklage mit hoch angehobenen Beinen
+- Bauchlage mit zur Seite gedrehtem Kopf
+> Das erleichtert den venösen Abfluss aus dem Kopf. Die Wirbelsäule wird dabei mit beachtet.
+
+? Aus Nase und Ohr eines Verletzten tritt klare, mit Blut vermischte Flüssigkeit aus. Was tun Sie?
++ Locker steril abdecken und Abfluss zulassen
+- Gehörgang und Nasenloch fest austamponieren
+- Den Patienten kräftig schnäuzen lassen
+- Die Öffnungen mit Kochsalzlösung ausspülen
+> Es kann sich um Liquor bei einem Schädelbasisbruch handeln.
+
+? Was ist eine Synkope?
++ Kurzer Bewusstseinsverlust durch verminderte Hirndurchblutung
+- Anhaltende Bewusstlosigkeit durch eine schwere Vergiftung
+- Unwillkürliches Zucken einzelner Muskeln bei wachem Zustand
+- Vorübergehender Sprachverlust bei voll erhaltenem Bewusstsein
+> Typisch sind rascher Beginn, kurze Dauer und spontane, vollständige Erholung.
+
+?? Welche Faktoren erhöhen das Risiko für einen Schlaganfall?
++ Vorhofflimmern
++ Bluthochdruck
++ Rauchen
+- Regelmäßiger Ausdauersport
+- Blutspenden vor mehreren Monaten
+> Bei Vorhofflimmern können sich im linken Vorhof Gerinnsel bilden und ins Gehirn verschleppt werden. Auch Diabetes und Alter zählen zu den Risikofaktoren.
+
+?? Welche Wirkungen hat eine Aktivierung des Sympathikus?
++ Anstieg der Herzfrequenz
++ Erweiterung der Pupillen
++ Erweiterung der Bronchien
+- Anregung der Darmtätigkeit
+- Verengung der Pupillen
+> Der Sympathikus bereitet auf Leistung vor, der Parasympathikus dient der Erholung.
+
+?? Welche Befunde können auf einen steigenden Hirndruck hinweisen?
++ Zunehmende Eintrübung
++ Erbrechen ohne Vorwarnung
++ Seitendifferente Pupillen
+- Juckreiz an den Händen
+- Gesteigerter Appetit
+> Auch Kopfschmerzen, Streckkrämpfe und Atemstörungen gehören dazu. Deshalb wird engmaschig kontrolliert.
+
+?? Welche Hinweise sprechen für einen durchgemachten generalisierten Krampfanfall?
++ Seitlicher Zungenbiss
++ Verwirrtheit nach dem Ereignis
++ Unfreiwilliger Urinabgang
+- Sofort vollständig klare Orientierung
+- Einseitige Beinschwellung
+> Keines dieser Zeichen beweist den Anfall allein.
+
+?? Welche Maßnahmen sind bei einem wachen Patienten mit akutem Schlaganfallverdacht richtig?
++ Zügiger Transport mit Voranmeldung auf eine Stroke Unit
++ Gelähmte Gliedmaßen weich und sicher lagern
++ Nichts essen oder trinken lassen
+- Den Patienten zur Übung selbst zum Fahrzeug laufen lassen
+- Einen erhöhten Blutdruck rasch auf Normalwerte senken
+> Der Schluckreflex kann gestört sein. Ein erhöhter Blutdruck kann die Durchblutung um das Infarktgebiet stützen.
+
+?? Welche Umstände einer Synkope sind Warnzeichen für eine ernste, möglicherweise kardiale Ursache?
++ Auftreten während körperlicher Belastung
++ Vorausgehendes Herzrasen
++ Plötzlicher Herztod in der Familie
+- Auslösung durch den Anblick von Blut
+- Langes Stehen in warmer Umgebung
+> Die beiden letzten Umstände sprechen eher für eine reflexvermittelte Synkope.
+
+T Wofür stehen die Buchstaben BE-FAST? Nennen Sie mindestens fünf Begriffe. | 5
+= Balance (Gleichgewicht) | balance | gleichgewicht
+= Eyes (Sehen) | eyes | auge | sehen | sehstör | sehkraft | gesichtsfeld
+= Face (Gesicht) | face | gesicht | mundwinkel | fazialis
+= Arms (Arme) | arm | arme | arms | armhalte | armkraft
+= Speech (Sprache) | speech | sprach | sprech
+= Time (Zeit) | time | zeit
+> Jedes neu aufgetretene Zeichen begründet den Verdacht auf einen Schlaganfall.
+
+T Nennen Sie die beiden grundlegenden Ursachenarten eines Schlaganfalls. | 2
+= Ischämie durch Gefäßverschluss | ischäm | verschluss | infarkt | thromb | embol | minderdurchblut | mangeldurchblut
+= Hirnblutung | blutung | hämorrhag
+> Etwa 80 bis 85 Prozent sind ischämisch.
+
+T Nennen Sie die drei Hirnhäute. | 3
+= Dura mater (harte Hirnhaut) | dura | harte
+= Arachnoidea (Spinnwebenhaut) | arachno | spinnweb
+= Pia mater (weiche Hirnhaut) | pia | weiche
+> Blutungen werden unter anderem nach ihrer Lage zu diesen Häuten benannt.
+
+T Ein Patient krampft. Nennen Sie drei Maßnahmen während und unmittelbar nach dem Anfall. | 3
+= Vor Verletzungen schützen | schutz | schütz | verletz | wegräum | entfern | polster
+= Dauer messen | zeit mess | zeit nehm | zeit stopp | zeitdauer | dauer | uhr
+= Atemwege frei halten / stabile Seitenlage | seitenlage | atemw
+= Vitalwerte und Blutzucker messen | blutzucker | bz | vital | sauerstoff
+= Notarzt rechtzeitig nachfordern | notarzt
+> Während des Anfalls wird weder festgehalten noch etwas in den Mund geschoben.
+
+T Nennen Sie drei mögliche Ursachen eines Krampfanfalls. | 3
+= Epilepsie | epilep
+= Fieber (bei Kindern) | fieber
+= Unterzuckerung | unterzucker | hypogly | blutzucker
+= Schädel-Hirn-Trauma | trauma | sht | kopfverletz
+= Schlaganfall oder Hirnblutung | schlaganfall | hirnblut | apoplex
+= Vergiftung oder Entzug | vergift | intox | entzugs | alkohol | drogen
+= Sauerstoffmangel | sauerstoffmang | hypox
+= Eklampsie | eklamp
+= Elektrolytstörung | elektrolyt | natrium
+= Entzündung oder Tumor des Gehirns | tumor | mening | enzephal | entzünd
+> Ein Anfall ist ein Symptom; die Ursache muss gesucht werden.
+
+T Nennen Sie drei Symptome einer Meningitis. | 3
+= Fieber | fieber | temperatur
+= Kopfschmerzen | kopfschm | cephal | kopfweh
+= Nackensteifigkeit | nacken | meningism
+= Lichtscheu | licht | photophob
+= Übelkeit und Erbrechen | übel | erbrech
+= Bewusstseinsstörung | bewusst | verwirr | benomm | somnol
+= Punktförmige Hautblutungen | petech | hautblut
+> Bei Säuglingen sind die Zeichen oft unspezifisch.
+
+T Welche Angaben zu einem Schlaganfallpatienten sind für die Klinik bei Voranmeldung und Übergabe wichtig? Nennen Sie drei. | 3
+= Zeitpunkt des Symptombeginns bzw. zuletzt gesund gesehen | zeit | beginn | zuletzt | seit wann | uhr
+= Art der neurologischen Ausfälle | ausfäll | ausfall | symptom | lähm | be-fast | befast | neurolog
+= Blutzucker | blutzucker | bz
+= Gerinnungshemmende und andere Medikamente | medik | gerinn | antikoag | blutverdünn
+= Vitalwerte | vital | blutdruck
+= Bewusstseinslage | bewusst | gcs
+= Vorerkrankungen | vorerkr | vorgeschicht | anamnese
+> Auch die Telefonnummer von Angehörigen oder Zeugen hilft der Klinik bei Rückfragen.
+
+T Nennen Sie zwei Dinge, die Sie bei einem Schädel-Hirn-Trauma unbedingt vermeiden bzw. rasch beheben müssen, um Folgeschäden am Gehirn zu begrenzen. | 2
+= Sauerstoffmangel | hypox | sauerstoff
+= Niedriger Blutdruck | hypoton | hypotens | blutdruckabf | niedriger blutdr | niedrigen blutdr | blutverlust | schock
+= Zu schnelle oder zu langsame Beatmung (CO₂-Entgleisung) | hyperventil | hypoventil | hyperkapn | hypokapn | co2
+= Anstieg des Hirndrucks | hirndruck
+= Unterzuckerung | unterzuck | hypogly
+= Auskühlung | unterkühl | auskühl | hypotherm
+> Sekundäre Hirnschäden verschlechtern die Prognose erheblich.
+
+T Ein Patient hat eine einfache Synkope und liegt am Boden. Wie lagern Sie den wachen Patienten zunächst? | 2
+= Flach auf den Rücken | flach | rücken | schocklag
+= Beine hochlagern | bein | schocklag
+> Danach wird nach der Ursache und nach Sturzverletzungen gesucht.
+
+T Wie heißt die Lagerung für einen bewusstlosen Patienten mit ausreichender Atmung ohne Traumaverdacht? | 1
+= Stabile Seitenlage | seitenlage
+> Sie hält die Atemwege frei und lässt Erbrochenes abfließen. Die Atmung wird weiter überwacht.
+
+T Nennen Sie drei Aspekte, die Sie bei der Pupillenkontrolle beurteilen. | 3
+= Größe / Weite | größe | weite | groß | weit | eng | enge | durchmesser
+= Seitengleichheit | seiten | gleich | anisokor | isokor
+= Lichtreaktion | licht | reaktion | reagier
+= Form | form | rund | entrundet
+> Seitenunterschiede nach Kopfverletzung sind ein Alarmzeichen.

@@ -1,0 +1,281 @@
+# herz | Herz, Kreislauf & Schock | Anatomie, EKG, Herz- und Gefäßnotfälle, Schockformen, Anaphylaxie | B3
+
+? Aus welcher Herzkammer wird das Blut in den Körperkreislauf gepumpt?
++ Aus der linken Kammer
+- Aus der rechten Kammer
+- Aus dem linken Vorhof
+- Aus dem rechten Vorhof
+> Die linke Kammer hat deshalb die dickste Muskelwand. Die rechte Kammer versorgt den Lungenkreislauf.
+
+? Welche Herzklappe liegt zwischen linkem Vorhof und linker Kammer?
++ Die Mitralklappe
+- Die Trikuspidalklappe
+- Die Aortenklappe
+- Die Pulmonalklappe
+> Rechts liegt an dieser Stelle die Trikuspidalklappe.
+
+? Wodurch wird der Herzmuskel selbst mit sauerstoffreichem Blut versorgt?
++ Durch die Herzkranzarterien
+- Durch die Lungenarterien
+- Durch die Lungenvenen
+- Durch die Halsschlagadern
+> Die Koronararterien entspringen direkt am Anfang der Aorta.
+
+? Welche Struktur ist der normale Taktgeber des Herzens?
++ Der Sinusknoten
+- Der AV-Knoten
+- Das His-Bündel
+- Die Purkinje-Fasern
+> Er liegt im rechten Vorhof und erzeugt in Ruhe etwa 60 bis 100 Erregungen pro Minute.
+
+? Was stellt die P-Welle im EKG dar?
++ Die Erregung der Vorhöfe
+- Die Erregung der Kammern
+- Die Rückbildung in den Kammern
+- Die Kontraktion der Herzklappen
+> Der QRS-Komplex zeigt die Kammererregung, die T-Welle deren Rückbildung.
+
+? Wohin gehört beim Extremitäten-EKG die rote Elektrode nach dem Ampelschema?
++ An den rechten Arm
+- An den linken Arm
+- An das linke Bein
+- An das rechte Bein
+> Im Uhrzeigersinn folgen gelb (linker Arm), grün (linkes Bein) und schwarz (rechtes Bein).
+
+? Wo wird die Brustwandelektrode V1 angelegt?
++ 4. Zwischenrippenraum rechts neben dem Brustbein
+- 4. Zwischenrippenraum links neben dem Brustbein
+- 5. Zwischenrippenraum in der linken Schlüsselbeinlinie
+- 2. Zwischenrippenraum rechts neben dem Brustbein
+> V2 liegt auf gleicher Höhe links neben dem Brustbein, V4 im 5. Zwischenrippenraum in der Medioklavikularlinie.
+
+? Was versteht man unter einer Bradykardie beim Erwachsenen?
++ Eine Herzfrequenz unter 60 pro Minute
+- Eine Herzfrequenz unter 90 pro Minute
+- Eine Herzfrequenz über 100 pro Minute
+- Einen Blutdruck unter 100 mmHg
+> Bei Ausdauersportlern kann eine niedrige Frequenz normal sein. Entscheidend sind Beschwerden und Kreislaufzeichen.
+
+? Welche Lagerung ist beim wachen, kreislaufstabilen Patienten mit akutem Koronarsyndrom richtig?
++ Oberkörper erhöht, möglichst bequem
+- Flach mit deutlich angehobenen Beinen
+- Stabile Seitenlage auf der linken Seite
+- Kopftieflage mit angehobenem Becken
+> Der Patient soll nicht mehr selbst laufen. Anstrengung erhöht den Sauerstoffbedarf des Herzens.
+
+? Welche Einnahme muss vor der Gabe von Nitroglycerin unbedingt erfragt werden?
++ Potenzmittel vom Typ PDE-5-Hemmer
+- Vitaminpräparate aus der Drogerie
+- Abschwellende Nasensprays vom Vortag
+- Medikamente gegen Sodbrennen
+> Zusammen mit Nitraten kann es zu einem gefährlichen Blutdruckabfall kommen.
+
+? Welches Zeichen spricht vor allem für eine Rechtsherzinsuffizienz?
++ Beinödeme und gestaute Halsvenen
+- Brodelnde Atmung und schaumiger Auswurf
+- Plötzliche Lähmung einer Körperhälfte
+- Blasses, kaltes und pulsloses Bein
+> Das Blut staut sich vor dem rechten Herzen im Körperkreislauf. Bei Linksherzinsuffizienz staut es sich in die Lunge.
+
+? Was unterscheidet den hypertensiven Notfall von einer bloßen Blutdruckentgleisung?
++ Zeichen einer akuten Organschädigung
+- Eine bekannte Bluthochdruckerkrankung
+- Ein Puls von mehr als 80 pro Minute
+- Ein Alter von über 65 Jahren
+> Dazu zählen neurologische Ausfälle, Brustschmerz, Atemnot oder Sehstörungen. Der Druck darf nur behutsam gesenkt werden.
+
+? Wie wird der Schockindex berechnet?
++ Puls geteilt durch systolischen Blutdruck
+- Systolischer Blutdruck geteilt durch Puls
+- Puls multipliziert mit Atemfrequenz
+- Systolischer minus diastolischer Blutdruck
+> Werte über 1 weisen auf einen Schock hin. Bei Betablockern, Kindern oder Schwangeren kann er täuschen.
+
+? Zu welcher Schockform gehört eine Herzbeuteltamponade?
++ Obstruktiver Schock
+- Hypovolämischer Schock
+- Distributiver Schock
+- Neurogener Schock
+> Das Blut kann nicht ausreichend in das Herz einströmen. Auch Spannungspneumothorax und große Lungenembolie zählen dazu.
+
+? Was kennzeichnet eine instabile Angina pectoris gegenüber einer stabilen?
++ Neue oder zunehmende Beschwerden, auch in Ruhe
+- Beschwerden nur bei starker körperlicher Belastung
+- Beschwerden, die in Ruhe rasch und sicher enden
+- Seit Jahren unverändertes Beschwerdemuster
+> Die instabile Angina pectoris gehört zum akuten Koronarsyndrom.
+
+? Welche Lagerung wählen Sie beim kardiogenen Schock eines wachen Patienten?
++ Oberkörper angehoben, Beine nicht hochlegen
+- Flach mit angehobenen Beinen
+- Kopftieflage auf der Trage
+- Bauchlage mit seitlich gedrehtem Kopf
+> Zusätzliches Blut aus den Beinen würde das schwache Herz weiter belasten.
+
+? Wann ist bei anhaltender Anaphylaxie eine zweite intramuskuläre Adrenalingabe vorgesehen?
++ Nach etwa 5 Minuten ohne Besserung
+- Nach etwa 30 Minuten ohne Besserung
+- Frühestens nach zwei Stunden
+- Erst nach Aufnahme in der Klinik
+> Die Erstgabe erfolgt in den seitlichen Oberschenkel. Puls, Druck und Atmung werden engmaschig kontrolliert.
+
+? Wie lagern Sie ein Bein bei Verdacht auf einen akuten arteriellen Gefäßverschluss?
++ Tief und locker gepolstert
+- Hoch auf mehreren Kissen
+- Angewinkelt über eine Knierolle
+- Straff gewickelt und erhöht
+> Die Schwerkraft verbessert die Restdurchblutung. Keine Wärme und keine Kälte anwenden.
+
+? Wodurch ist eine orthostatische Synkope typischerweise ausgelöst?
++ Rasches Aufstehen mit Versacken des Blutes in den Beinen
+- Verschluss eines Herzkranzgefäßes durch ein Blutgerinnsel
+- Anhaltendes Kammerflimmern ohne messbaren Blutdruck
+- Allergische Schwellung der Schleimhaut im Kehlkopf
+> Die Bewusstlosigkeit ist kurz. Ursachen und Sturzfolgen müssen trotzdem abgeklärt werden.
+
+? In welche Richtung führen die Arterien das Blut?
++ Vom Herzen weg
+- Zum Herzen hin
+- Nur zur Lunge hin
+- Nur zur Leber hin
+> Venen führen zum Herzen. Im Lungenkreislauf sind die Arterien deshalb sauerstoffarm.
+
+?? Welche Beschwerden können zu einem akuten Koronarsyndrom passen?
++ Druck oder Enge hinter dem Brustbein
++ Ausstrahlung in Arm, Kiefer oder Oberbauch
++ Kaltschweißigkeit und Übelkeit
+- Schmerz nur beim Bewegen eines Fingers
+- Juckender Ausschlag an beiden Händen
+> Frauen, ältere Menschen und Diabetiker haben häufiger untypische Beschwerden.
+
+?? Welche Maßnahmen sind bei Verdacht auf ein akutes Koronarsyndrom richtig?
++ Frühzeitig ein 12-Kanal-EKG schreiben
++ Notarzt nachfordern
++ Defibrillator bereithalten
+- Den Patienten zum Fahrzeug laufen lassen
+- Ohne Messung sofort 15 l/min Sauerstoff geben
+> Sauerstoff wird vor allem bei einer Sättigung unter 90 Prozent gegeben.
+
+?? Welche Zeichen passen zu einem hypovolämischen Schock?
++ Tachykardie
++ Blasse, kaltschweißige Haut
++ Verlängerte Rekapillarisierungszeit
+- Gerötete, trockene und heiße Haut
+- Langsamer, kräftiger Puls bei hohem Druck
+> Der Blutdruck kann durch die Gegenregulation lange normal bleiben.
+
+?? Welche Schockformen zählen zum distributiven Schock?
++ Septischer Schock
++ Anaphylaktischer Schock
++ Neurogener Schock
+- Kardiogener Schock
+- Hämorrhagischer Schock
+> Beim distributiven Schock sind die Gefäße weitgestellt, das Blut ist falsch verteilt.
+
+?? Welche Befunde sprechen für eine Anaphylaxie, die sofort behandelt werden muss?
++ Schwellung von Zunge oder Rachen
++ Giemen und Atemnot
++ Blutdruckabfall mit schnellem Puls
+- Einzelne kleine Rötung am Stich ohne Beschwerden
+- Seit Wochen bestehende trockene Haut
+> Hautzeichen können auch fehlen. Zuerst wird die Allergenzufuhr gestoppt.
+
+?? Welche Zeichen sprechen für eine tiefe Beinvenenthrombose?
++ Einseitige Schwellung
++ Wärmegefühl und bläulich-rote Verfärbung
++ Spannungsschmerz in der Wade
+- Blasses, kühles Bein ohne tastbaren Puls
+- Beidseitiger Juckreiz an den Fußsohlen
+> Nicht massieren und nicht laufen lassen, es droht eine Lungenembolie.
+
+T Nennen Sie in der richtigen Reihenfolge vier Stationen der Erregungsleitung des Herzens. | 4
+= Sinusknoten | sinus
+= AV-Knoten | av-knoten | av knoten | atrioventrik
+= His-Bündel | his-bündel | hisbündel | his bündel
+= Tawara-Schenkel (Kammerschenkel) | schenkel | tawara
+= Purkinje-Fasern | purkinje
+> Die kurze Verzögerung im AV-Knoten erlaubt die Füllung der Kammern.
+
+T Welche Farben kleben Sie beim 4-poligen Extremitäten-EKG an linken Arm, linkes Bein und rechtes Bein? | 3
+= Linker Arm: gelb | gelb
+= Linkes Bein: grün | grün
+= Rechtes Bein: schwarz | schwarz
+> Am rechten Arm sitzt die rote Elektrode.
+
+T Nennen Sie vier Schockformen. | 4
+= Hypovolämischer Schock | hypovol | volumenmang | hämorrh | blutung
+= Kardiogener Schock | kardiogen | cardiogen
+= Obstruktiver Schock | obstrukt
+= Anaphylaktischer Schock | anaphyl | allerg
+= Septischer Schock | septisch | sepsis
+= Neurogener Schock | neurogen | spinal
+= Distributiver Schock (Oberbegriff) | distribut | vasodilat
+> Anaphylaktischer, septischer und neurogener Schock werden als distributive Schockformen zusammengefasst.
+
+T Nennen Sie fünf der sechs „P“ nach Pratt beim akuten arteriellen Gefäßverschluss (deutsch oder englisch). | 5
+= Schmerz (Pain) | schmerz | pain
+= Blässe (Pallor) | bläss | blass | pallor
+= Pulslosigkeit (Pulselessness) | pulslos | kein puls | keine pulse | fehlender puls | pulseless
+= Gefühlsstörung (Paraesthesia) | gefühl | sensib | parästh | paresth | taub | kribbel
+= Bewegungsunfähigkeit (Paralysis) | lähm | paraly | beweg
+= Schock (Prostration) | schock | prostration | erschöpf
+> Der Verschluss ist zeitkritisch: Der Patient muss rasch in eine Klinik mit Gefäßchirurgie.
+
+T Nennen Sie drei Ursachen für einen hypovolämischen Schock. | 3
+= Blutung nach außen oder innen | blut
+= Starkes Erbrechen oder Durchfall | erbrech | durchfall | diarrh
+= Großflächige Verbrennung | verbrenn
+= Flüssigkeitsmangel / Exsikkose | exsikk | dehydr | trinken | hitze | flüssigkeitsmang | schwitz
+> Es fehlt Volumen im Gefäßsystem.
+
+T Nennen Sie drei Maßnahmen bei Anaphylaxie. | 3
+= Allergenzufuhr stoppen | allergen | auslöser | stopp | entfern
+= Adrenalin in den Oberschenkelmuskel | adrenalin | epinephrin | autoinjektor | pen
+= Sauerstoff geben | sauerstoff | o2
+= Notarzt nachfordern | notarzt
+= Passende Lagerung | lager | flach | sitz
+= Volumengabe vorbereiten | volumen | infusion | zugang
+= Überwachung und Reanimationsbereitschaft | monitor | überwach | reanimation | vitalw
+> Auch nach Besserung ist eine Überwachung in der Klinik nötig, weil eine zweite Reaktion folgen kann.
+
+T Nennen Sie drei Zeichen einer akuten Linksherzinsuffizienz. | 3
+= Atemnot, besonders im Liegen | atemnot | luftnot | dyspn | orthopn
+= Brodelnde oder rasselnde Atemgeräusche | brodel | rassel | feucht
+= Schaumiger Auswurf | schaum | auswurf
+= Zyanose | zyano | blau
+= Husten | husten
+= Schneller Puls | tachykard | puls
+= Unruhe, Angst, Kaltschweißigkeit | unruh | angst | kaltschw
+> Das Blut staut sich in die Lunge zurück.
+
+T Nennen Sie drei Risikofaktoren für eine koronare Herzkrankheit. | 3
+= Rauchen | rauch | nikotin
+= Bluthochdruck | hochdruck | hypertonie
+= Diabetes mellitus | diabet | zucker
+= Erhöhte Blutfette | blutfett | cholesterin | lipid
+= Übergewicht | übergewicht | adipos
+= Bewegungsmangel | bewegungsm | wenig bewegung | sportmang
+= Familiäre Vorbelastung | famil | erblich | genet
+= Alter und männliches Geschlecht | alter | männlich | geschlecht
+> Mehrere Faktoren verstärken sich gegenseitig.
+
+T Welche zwei Größen ergeben multipliziert das Herzzeitvolumen? | 2
+= Herzfrequenz | frequenz | puls
+= Schlagvolumen | schlagvol
+> In Ruhe sind das beim Erwachsenen etwa 5 Liter pro Minute.
+
+T Nennen Sie drei allgemeine Maßnahmen bei einem Patienten im Schock. | 3
+= Ursache beheben, z. B. Blutung stillen | ursache | blutstill | blutung | druckverband | tourniquet
+= Situationsgerechte Lagerung | lager
+= Sauerstoffgabe | sauerstoff | o2
+= Wärmeerhalt | wärm | decke | auskühl
+= Notarzt nachfordern | notarzt
+= Vitalwerte überwachen | vitalw | überwach | monitor
+= Beruhigen und betreuen | beruhig | betreu
+= Zugang und Infusion vorbereiten | infusion | zugang
+> Die Lagerung richtet sich nach der Schockform und dem Bewusstsein.
+
+T Wie heißen die zwei Blutkreisläufe des Körpers? | 2
+= Großer Kreislauf (Körperkreislauf) | körperkreis | groß
+= Kleiner Kreislauf (Lungenkreislauf) | lunge | klein
+> Beide sind hintereinandergeschaltet und werden vom Herzen angetrieben.

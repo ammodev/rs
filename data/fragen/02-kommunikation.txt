@@ -1,0 +1,212 @@
+# psyche | Psyche, PSNV & Kommunikation | Teamarbeit, psychiatrische Notfälle, Belastungsreaktionen | A3, C8, D1–D4
+
+? Was bedeutet „Closed-Loop-Kommunikation“ im Team?
++ Der Empfänger wiederholt die Ansage und meldet die Ausführung zurück
+- Alle sprechen gleichzeitig, damit nichts verloren geht
+- Anweisungen werden nur schriftlich erteilt
+- Nur der Teamführer darf sprechen
+> Beispiel: „Bitte Sauerstoff 15 Liter.“ – „Sauerstoff 15 Liter“ – „Sauerstoff läuft mit 15 Litern.“
+
+? Was ist das Ziel des „10-für-10-Prinzips“?
++ Kurz innehalten, um die nächsten Minuten im Team zu planen
+- Alle 10 Minuten eine Pause einlegen
+- Genau 10 Maßnahmen gleichzeitig durchführen
+- Den Einsatz in 10 Minuten beenden
+> Zehn Sekunden Teambesprechung für die nächsten zehn Minuten: Problem, Fakten, Plan, Aufgaben.
+
+? Was beschreibt CRM (Crew Resource Management) im Rettungsdienst?
++ Leitsätze für Teamarbeit, die Fehler durch menschliche Faktoren verringern
+- Eine Software für Personalplanung
+- Eine Methode zur Berechnung des Medikamentenbedarfs
+- Eine Sichtungskategorie beim MANV
+> Dazu gehören: Hilfe früh anfordern, Führung klären, Aufgaben verteilen, kommunizieren, ständig neu bewerten.
+
+? Sie stellen fest, dass Ihr Teamführer ein falsches Medikament aufziehen lässt. Was tun Sie?
++ Den Zweifel sofort und klar aussprechen
+- Schweigen, weil der Teamführer die Verantwortung trägt
+- Nach dem Einsatz eine E-Mail schreiben
+- Die Spritze heimlich entsorgen
+> Sicherheitsbedenken anzusprechen ist Pflicht aller, unabhängig von der Hierarchie.
+
+? Woran erkennen Sie typischerweise eine Panikattacke?
++ Plötzliche starke Angst mit Herzrasen, Zittern, Luftnot und Kribbeln
+- Langsam zunehmende einseitige Lähmung
+- Blutdruckabfall mit Quaddeln
+- Einseitig aufgehobenes Atemgeräusch
+> Körperliche Ursachen wie Herzinfarkt, Lungenembolie oder Unterzuckerung müssen zuerst ausgeschlossen werden.
+
+? Welche vier Seiten hat eine Nachricht nach dem Kommunikationsmodell von Schulz von Thun?
++ Sachinhalt, Selbstkundgabe, Beziehung und Appell
+- Sender, Empfänger, Kanal und Störung
+- Frage, Antwort, Rückfrage und Bestätigung
+- Sprache, Mimik, Gestik und Körperhaltung
+> „Kommt denn endlich mal jemand?“ enthält neben der Sachfrage auch Angst und eine Aufforderung. Wer das heraushört, kann besser beruhigen.
+
+? Wie sprechen Sie mit einem Patienten, der an einer fortgeschrittenen Demenz leidet?
++ Blickkontakt aufnehmen und in kurzen, einfachen Sätzen sprechen
+- Mehrere Fragen hintereinander stellen, um Zeit zu sparen
+- Falsche Aussagen jedes Mal deutlich korrigieren
+- Ausschließlich mit den Angehörigen über ihn sprechen
+> Ruhe, Wertschätzung und vertraute Bezugspersonen geben Sicherheit. Eine plötzliche Verschlechterung spricht für ein Delir und muss abgeklärt werden.
+
+? Ein Patient äußert konkrete Suizidabsichten. Welche Aussage ist richtig?
++ Suizidgedanken offen ansprechen und den Patienten nicht allein lassen
+- Das Thema meiden, weil Nachfragen einen Suizid auslöst
+- Den Patienten zur Beruhigung kurz allein lassen
+- Die Aussage nicht ernst nehmen, wenn er sie öfter macht
+> Nachfragen erhöht das Risiko nicht. Suizidäußerungen sind immer ernst zu nehmen.
+
+? Welches Gesetz regelt in NRW die Unterbringung psychisch Kranker gegen ihren Willen bei akuter Gefahr?
++ PsychKG NRW
+- Infektionsschutzgesetz
+- Arbeitsschutzgesetz
+- Betäubungsmittelgesetz
+> Die sofortige Unterbringung ordnet die örtliche Ordnungsbehörde an, in der Regel mit ärztlichem Zeugnis. Danach entscheidet das Gericht.
+
+? Wer darf in der Regel unmittelbaren Zwang gegen einen Patienten ausüben?
++ Polizei und Ordnungsbehörde
+- Der Rettungssanitäter nach eigenem Ermessen
+- Die Angehörigen
+- Der Disponent der Leitstelle
+> Dem Rettungsdienst bleiben Notwehr und Notstand. Bei aggressiven Patienten geht Eigenschutz vor.
+
+? Was ist typisch für ein Delir?
++ Akut beginnende, schwankende Verwirrtheit mit Störung der Aufmerksamkeit
+- Über Jahre langsam fortschreitender Gedächtnisverlust
+- Dauerhaft gedrückte Stimmung ohne Bewusstseinsstörung
+- Isolierte Angst vor großen Höhen
+> Ein Delir hat meist eine körperliche Ursache, etwa Infekt, Alkoholentzug, Unterzuckerung oder Medikamente. Es ist ein Notfall.
+
+? Wann spricht man von einer akuten Belastungsreaktion?
++ Bei Symptomen unmittelbar nach einem belastenden Ereignis, die nach Stunden bis Tagen abklingen
+- Erst nach mehreren Monaten anhaltender Symptome
+- Nur bei Patienten mit psychischer Vorerkrankung
+- Nur wenn der Betroffene körperlich verletzt ist
+> Halten Symptome länger als etwa einen Monat an, kommt eine posttraumatische Belastungsstörung in Betracht.
+
+? Was sind Flashbacks?
++ Sich aufdrängendes Wiedererleben eines belastenden Ereignisses
+- Lichtblitze beim Augeninnendruck
+- Kurze Aussetzer des Herzschlags
+- Erinnerungslücken durch Alkohol
+> Flashbacks gehören zu den Kernsymptomen der PTBS, ebenso Vermeidung und Übererregung.
+
+? Wofür steht die Abkürzung PSNV?
++ Psychosoziale Notfallversorgung
+- Patientensicherheit und Notfallverwaltung
+- Psychiatrische Notaufnahme und Verlegung
+- Persönliche Schutzausrüstung bei Nachtverkehr
+> PSNV-B richtet sich an Betroffene, PSNV-E an Einsatzkräfte.
+
+? Wie gehen Sie am besten mit einem trauernden Angehörigen nach erfolgloser Reanimation um?
++ Ruhig bleiben, da sein, klare Worte wählen und Unterstützung organisieren
+- Umschreibungen wie „Er ist eingeschlafen“ verwenden und schnell gehen
+- Den Angehörigen ermahnen, sich zusammenzureißen
+- Alle Fragen an die Polizei verweisen und schweigen
+> Umschreibungen führen zu Missverständnissen. Notfallseelsorge oder Krisenintervention wird über die Leitstelle angefordert.
+
+? Welcher Abstand ist gegenüber einem angespannten, möglicherweise aggressiven Patienten sinnvoll?
++ Mindestens zwei Armlängen, mit freiem Fluchtweg
+- Möglichst nah, um Vertrauen zu zeigen
+- Direkt hinter dem Patienten, außerhalb seines Sichtfelds
+- In der Ecke des Raumes, weit weg von der Tür
+> Der Patient sollte den Weg zur Tür nicht versperren und sich selbst nicht eingeengt fühlen.
+
+?? Welche Verhaltensweisen wirken deeskalierend?
++ Ruhig und mit fester Stimme sprechen
++ Einen Ansprechpartner festlegen
++ Abstand halten
+- Mit Konsequenzen drohen
+- Wahnvorstellungen heftig widersprechen
+> Einem Wahn wird weder zugestimmt noch widersprochen. Hilfreich ist es, das Gefühl anzusprechen.
+
+?? Welche Symptome sprechen für ein Alkoholentzugsdelir?
++ Zittern und Schwitzen
++ Halluzinationen
++ Unruhe und Desorientierung
+- Langsamer Puls und trockene Haut
+- Enge Pupillen und Atemstillstand
+> Das Delirium tremens ist lebensbedrohlich. Krampfanfälle sind häufig.
+
+?? Welche Symptome sind bei einer akuten Stressreaktion möglich?
++ Zittern
++ Weinen oder Teilnahmslosigkeit
++ Schneller Herzschlag
+- Einseitige Pupillenerweiterung
+- Fieber über 40 °C
+> Solche Reaktionen sind normale Reaktionen auf ein unnormales Ereignis. Eine einseitig weite Pupille ist ein neurologisches Warnzeichen.
+
+?? Welche Strategien helfen Einsatzkräften bei der Verarbeitung belastender Einsätze?
++ Gespräch mit Kollegen
++ Sport und ausreichend Schlaf
++ Angebote der PSNV-E nutzen
+- Regelmäßiger Alkoholkonsum
+- Belastung grundsätzlich verschweigen
+> Alkohol verschlechtert Schlaf und Verarbeitung.
+
+?? Was gehört zur persönlichen Schutzausrüstung im Rettungsdienst?
++ Sicherheitsschuhe
++ Warnschutzkleidung
++ Schutzhandschuhe
+- Armbanduhr
+- Privates Halstuch
+> Je nach Lage kommen Helm, Schutzbrille, FFP2-Maske oder Infektionsschutzanzug dazu.
+
+T Nennen Sie drei der vier S-Regeln der psychischen Ersten Hilfe (nach Lasogga und Gasch). | 3
+= Sagen, dass man da ist und etwas geschieht | sage | da ist | da bin | da sind | anwesen
+= Abschirmen vor Zuschauern | schirm | zuschauer | schaulust | gaffer
+= Vorsichtigen Körperkontakt suchen | körperkontakt | berühr | hand halten | hand auf
+= Sprechen und zuhören | sprech | sprich | zuhör | hör zu | höre zu | reden
+> Merkhilfe: Sagen, abschirmen, Körperkontakt, sprechen und zuhören.
+
+T Nennen Sie vier Maßnahmen zum Eigenschutz bei einem aggressiven Patienten. | 4
+= Abstand halten | abstand | distanz
+= Rückzugsweg freihalten | rückzug | fluchtweg | tür
+= Polizei nachfordern | polizei
+= Nicht allein vorgehen | allein | zu zweit | team | partner
+= Gefährliche Gegenstände entfernen oder beachten | gegenst | waffe | messer
+= Ruhig sprechen, deeskalieren | ruhig | deeskal
+> Im Zweifel ziehen Sie sich zurück und warten auf die Polizei.
+
+T Welche drei Symptomgruppen kennzeichnen eine posttraumatische Belastungsstörung? | 3
+= Wiedererleben (Flashbacks, Albträume) | wiedererleb | flashback | alptr | albtr | intrus
+= Vermeidung | vermeid | rückzug
+= Übererregung | übererreg | schreckhaft | schlafst | reizbar | hyperarousal
+> Die Symptome bestehen länger als etwa einen Monat und beeinträchtigen den Alltag.
+
+T Nennen Sie drei körperliche Ursachen, die einen psychiatrischen Notfall vortäuschen können. | 3
+= Unterzuckerung | unterzuck | hypoglyk | blutzucker
+= Sauerstoffmangel | sauerstoff | hypox
+= Schlaganfall | schlaganf | apopl
+= Schädel-Hirn-Trauma | schädel | hirn | sht
+= Vergiftung / Entzug | vergift | intox | drogen | alkohol | entzug
+= Infektion / Sepsis | infekt | sepsis | fieber | mening | enzephal
+= Krampfanfall / Nachschlafphase | epilep | krampf | postiktal
+= Flüssigkeitsmangel / Elektrolytstörung | dehydr | exsikk | elektrolyt | flüssigkeitsm
+= Schilddrüsenüberfunktion | schilddr
+> Deshalb gehören Sättigung, Blutzucker und Temperatur auch bei psychisch auffälligen Patienten zur Untersuchung.
+
+T Wen fordern Sie über die Leitstelle an, wenn Angehörige nach einem Todesfall Betreuung brauchen? | 1
+= Notfallseelsorge / Krisenintervention (PSNV) | seelsorg | krisenintervention | psnv | kit | notfallbegleit
+> Bis das Team eintrifft, bleibt nach Möglichkeit jemand bei den Angehörigen.
+
+T Nennen Sie vier CRM-Leitsätze. | 4
+= Hilfe früh anfordern | hilfe früh | hilfe anf | hilfe hol | hilfe ruf | früh hilfe | frühzeitig hilfe | rechtzeitig hilfe | um hilfe | unterstützung
+= Führung übernehmen / Teammitglied sein | führ | leader
+= Aufgaben verteilen | verteil | deleg | arbeitsbelast
+= Sicher kommunizieren | kommuniz
+= Antizipieren und vorausplanen | plan | antizip | voraus
+= Regelmäßig neu bewerten | reeval | bewert | überprüf
+= Umgebung und Ressourcen kennen | umgebung | ressourc
+= Fixierungsfehler vermeiden | fixier
+= Merkhilfen nutzen | merkhilf | checklist | nachschlag
+> Insgesamt gibt es 15 Leitsätze nach Rall und Gaba.
+
+T Nennen Sie drei Reaktionen, die Angehörige nach einer Todesnachricht typischerweise zeigen können. | 3
+= Verleugnen, Nicht-wahrhaben-Wollen | verleug | leugn | wahrhaben | nicht glauben
+= Wut / Aggression | wut | aggress | zorn
+= Weinen / Verzweiflung | wein | verzweif | trau
+= Erstarrung / Teilnahmslosigkeit | erstarr | teilnahms | apath | stumm | schock
+= Schuldgefühle | schuld
+= Unruhe / Überaktivität | unruh | überaktiv | umherlauf
+> Alle diese Reaktionen sind normal. Wut richtet sich selten gegen Sie persönlich.

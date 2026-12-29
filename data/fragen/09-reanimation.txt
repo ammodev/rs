@@ -1,0 +1,271 @@
+# reanimation | Reanimation | Basismaßnahmen, AED, Team, reversible Ursachen, Todeszeichen, ROSC | B3
+
+? Woran erkennen Sie einen Kreislaufstillstand beim Erwachsenen?
++ Keine Reaktion und keine normale Atmung
+- Keine Reaktion bei ruhiger, normaler Atmung
+- Schwacher Puls bei erhaltenem Bewusstsein
+- Weite Pupillen bei regelmäßiger Atmung
+> Schnappatmung ist keine normale Atmung. Auch kurze krampfartige Bewegungen können am Anfang auftreten.
+
+? Wie beurteilen Sie eine Schnappatmung bei einem reaktionslosen Patienten?
++ Als Zeichen des Kreislaufstillstands, Reanimation beginnen
+- Als ausreichende Atmung, stabile Seitenlage durchführen
+- Als Hyperventilation, den Patienten beruhigen
+- Als Aufwachzeichen, zunächst nur abwarten
+> Die Atemkontrolle dauert höchstens 10 Sekunden. Im Zweifel wird reanimiert.
+
+? Welche Drucktiefe gilt bei der Thoraxkompression eines Erwachsenen?
++ 5 bis 6 cm
+- 2 bis 3 cm
+- 3 bis 4 cm
+- 8 bis 9 cm
+> Nach jedem Druck wird der Brustkorb vollständig entlastet, ohne die Hände abzuheben.
+
+? Welche Kompressionsfrequenz wird bei der Reanimation empfohlen?
++ 100 bis 120 pro Minute
+- 60 bis 80 pro Minute
+- 80 bis 90 pro Minute
+- 140 bis 160 pro Minute
+> Bei höherem Tempo leiden Drucktiefe und Entlastung.
+
+? Welches Verhältnis von Kompressionen zu Beatmungen gilt beim Erwachsenen ohne gesicherten Atemweg?
++ 30 : 2
+- 15 : 2
+- 5 : 1
+- 50 : 5
+> Die Pause für die beiden Beatmungen soll so kurz wie möglich sein.
+
+? Wo liegt der Druckpunkt beim Erwachsenen?
++ In der Mitte des Brustkorbs, untere Brustbeinhälfte
+- Links neben dem Brustbein über der Herzspitze
+- Am oberen Ende des Brustbeins unter dem Hals
+- Im Oberbauch direkt unter dem Schwertfortsatz
+> Die Unterlage soll möglichst fest sein, ohne dass der Beginn dadurch verzögert wird.
+
+? Wie oft sollte sich die Person an der Thoraxkompression ablösen lassen?
++ Etwa alle 2 Minuten
+- Etwa alle 6 Minuten
+- Etwa alle 10 Minuten
+- Erst bei völliger Erschöpfung
+> Der Wechsel wird vorbereitet und passt zur Rhythmusanalyse, damit die Pause kurz bleibt.
+
+? Welche Herzrhythmen sind defibrillierbar?
++ Kammerflimmern und pulslose Kammertachykardie
+- Asystolie und pulslose elektrische Aktivität
+- Sinusbradykardie und Asystolie
+- Vorhofflimmern mit Puls und AV-Block
+> Bei Asystolie und pulsloser elektrischer Aktivität wird nicht geschockt, sondern weiter reanimiert.
+
+? Was tun Sie unmittelbar nach einer Schockabgabe?
++ Sofort die Thoraxkompressionen fortsetzen
+- Zuerst ausgiebig den Puls suchen
+- Eine Minute auf die Atmung achten
+- Die Elektroden wieder entfernen
+> Erst nach etwa 2 Minuten folgt die nächste Analyse, sofern keine sicheren Lebenszeichen auftreten.
+
+? Wo werden die AED-Elektroden beim Erwachsenen üblicherweise aufgeklebt?
++ Rechts unter dem Schlüsselbein und links seitlich am Brustkorb
+- Links unter dem Schlüsselbein und rechts neben dem Bauchnabel
+- Beide nebeneinander mittig auf das Brustbein
+- Je eine an der Innenseite der beiden Oberarme
+> Die seitliche Elektrode liegt in der mittleren Achsellinie. Die Abbildungen auf den Pads helfen.
+
+? Ein Patient hat einen Herzschrittmacher unter der Haut am Brustkorb. Was beachten Sie beim AED?
++ Die Elektrode nicht direkt über das Aggregat kleben
+- Bei diesem Patienten auf den AED verzichten
+- Die Elektrode genau auf das Aggregat kleben
+- Nur eine der beiden Elektroden verwenden
+> Ein Schrittmacher ist keine Gegenanzeige für die Defibrillation.
+
+? Der Brustkorb des Patienten ist nass. Was tun Sie vor dem Aufkleben der Elektroden?
++ Die Haut rasch trocken wischen
+- Kontaktgel großflächig verteilen
+- Die Elektroden über die Kleidung kleben
+- Auf die Defibrillation ganz verzichten
+> Feuchtigkeit verschlechtert die Haftung und kann den Strom über die Haut ableiten.
+
+? Wie wird nach Einlage eines gesicherten Atemwegs während der Reanimation beatmet?
++ Etwa 10-mal pro Minute bei fortlaufender Kompression
+- Etwa 30-mal pro Minute bei fortlaufender Kompression
+- Etwa 2-mal pro Minute in langen Druckpausen
+- Weiterhin streng 15 : 2 mit jeweils langer Pause
+> Bei supraglottischen Hilfen mit starkem Leck wird mit Pausen 30 : 2 weitergearbeitet.
+
+? Was kann ein plötzlicher deutlicher Anstieg des endtidalen CO₂ während der Reanimation anzeigen?
++ Die Rückkehr eines Spontankreislaufs
+- Das Ablösen der Defibrillationselektroden
+- Den Beginn einer Totenstarre
+- Eine leere Sauerstoffflasche
+> Die Reanimation wird deshalb nicht allein darauf beendet, sondern bei der nächsten Kontrolle geprüft.
+
+? Was bedeutet die Abkürzung ROSC?
++ Rückkehr eines Spontankreislaufs
+- Rückkehr des vollen Bewusstseins
+- Rettung ohne sofortige Komplikationen
+- Reanimation ohne Schockabgabe
+> Return of Spontaneous Circulation. Der Patient bleibt kritisch und wird engmaschig überwacht.
+
+? Welche Zielsättigung wird nach ROSC angestrebt, sobald sie zuverlässig messbar ist?
++ 94 bis 98 Prozent
+- 75 bis 80 Prozent
+- 82 bis 86 Prozent
+- Dauerhaft 100 Prozent
+> Bis zu einer verlässlichen Messung wird mit hoher Sauerstoffkonzentration beatmet.
+
+? Welche Besonderheit gilt für die Reanimation nach einem Ertrinkungsunfall?
++ Mit 5 initialen Beatmungen beginnen
+- Zuerst das Wasser aus der Lunge drücken
+- Ausschließlich Kompressionen ohne Beatmung
+- Erst den Patienten vollständig aufwärmen
+> Beim Ertrinken steht der Sauerstoffmangel im Vordergrund. Der Eigenschutz bei der Rettung geht vor.
+
+? Was tun Sie bei einer hochschwangeren Patientin mit Kreislaufstillstand zusätzlich zur normalen Reanimation?
++ Die Gebärmutter manuell nach links verlagern
+- Die Beine gestreckt senkrecht anheben
+- Den Druckpunkt auf den Oberbauch verlegen
+- Die Patientin in Bauchlage drehen
+> So wird die untere Hohlvene entlastet. Geburtshilfliche Unterstützung wird sofort angefordert.
+
+? Ein Patient mit starker Unterkühlung ist leblos und hat keine sicheren Todeszeichen. Was gilt?
++ Reanimieren und in ein geeignetes Zentrum bringen
+- Sofort den Tod annehmen und nicht reanimieren
+- Erst vor Ort vollständig aufwärmen, dann drücken
+- Nur beatmen und auf Kompressionen verzichten
+> Niedrige Temperatur schützt das Gehirn. Ein gutes Überleben ist auch nach langer Reanimation möglich.
+
+? Wie lange soll eine einzelne Beatmung während der Reanimation ungefähr dauern?
++ Etwa 1 Sekunde
+- Etwa 4 Sekunden
+- Etwa 6 Sekunden
+- Etwa 10 Sekunden
+> Beatmet wird nur so viel, dass sich der Brustkorb sichtbar hebt.
+
+?? Welche Merkmale kennzeichnen eine gute Thoraxkompression?
++ Vollständige Entlastung nach jedem Druck
++ Möglichst kurze Unterbrechungen
++ Arme gestreckt, Schultern senkrecht über dem Druckpunkt
+- Hände bei jeder Entlastung vom Brustkorb abheben
+- Druckpausen von 30 Sekunden zur Kontrolle
+> Feedbackgeräte können Tiefe und Frequenz anzeigen.
+
+?? Welche Zeichen sind sichere Todeszeichen?
++ Totenflecke
++ Totenstarre
++ Fäulnis
+- Weite, lichtstarre Pupillen
+- Kalte Haut ohne tastbaren Puls
+> Auch mit dem Leben nicht vereinbare Verletzungen rechtfertigen den Verzicht. Den Tod stellt ein Arzt fest.
+
+?? Welche Punkte sind beim Auslösen eines Schocks zu beachten?
++ Alle Beteiligten berühren den Patienten nicht
++ Vorher laut warnen und Blickkontrolle durchführen
++ Offene Sauerstoffquellen vom Brustkorb entfernen
+- Eine Person hält die Elektroden mit der Hand fest
+- Die Person am Kopf hält den Patienten an den Schultern
+> Die Kompressionspause rund um den Schock soll so kurz wie möglich sein.
+
+?? Welche Maßnahmen gehören zur Versorgung nach ROSC?
++ Strukturierte Untersuchung nach cABCDE
++ 12-Kanal-EKG schreiben
++ Elektroden des Defibrillators kleben lassen
+- Patienten zur Kontrolle aufstehen lassen
+- Absichtlich stark hyperventilieren
+> Außerdem Blutdruck, Blutzucker und Temperatur überwachen und eine geeignete Zielklinik wählen. Direkt nach ROSC kann das EKG noch trügen, deshalb wird es nach etwa 8 bis 10 Minuten wiederholt.
+
+?? Welche Aussagen zur Teamarbeit bei der Reanimation sind richtig?
++ Eine Person übernimmt erkennbar die Führung
++ Aufträge werden an eine bestimmte Person gerichtet
++ Empfangene Aufträge werden bestätigt und zurückgemeldet
+- Bedenken werden erst nach dem Einsatz geäußert
+- Alle arbeiten still, ohne Absprachen zu treffen
+> Diese Regeln stammen aus dem Crisis Resource Management (CRM).
+
+?? Welche Aussagen zur Reanimation von Kindern sind richtig?
++ Die Drucktiefe beträgt etwa ein Drittel des Brustkorbdurchmessers
++ Beim Säugling wird mit der Zwei-Daumen-Technik gedrückt
++ Bei erkanntem Stillstand wird schon vor den Beatmungen alarmiert
+- Auf Beatmungen kann bei Kindern verzichtet werden
+- Die Kompressionsfrequenz beträgt 60 bis 80 pro Minute
+> Die Ursache ist bei Kindern häufig Sauerstoffmangel, deshalb sind Beatmungen besonders wichtig.
+
+T Nennen Sie die vier reversiblen Ursachen des Kreislaufstillstands, die mit „H“ beginnen. | 4
+= Hypoxie | hypox | sauerstoffmang
+= Hypovolämie | hypovol | volumenmang
+= Hypo- oder Hyperkaliämie und andere Stoffwechselstörungen | kali | metabol | elektrolyt | hypogly | azidose
+= Hypothermie | hypotherm | unterkühl
+> Diese „4 H“ werden während der Reanimation gezielt gesucht.
+
+T Nennen Sie die vier reversiblen Ursachen des Kreislaufstillstands aus der Gruppe „HITS“. | 4
+= Herzbeuteltamponade | tamponade | herzbeutel | perikard | herztamp
+= Intoxikation | intox | vergift
+= Thrombose (Herzinfarkt oder Lungenembolie) | thrombo | embol | infarkt
+= Spannungspneumothorax | spannung | pneumothor
+> Neben den 4 H sind das die wichtigsten behandelbaren Ursachen.
+
+T In welchen Situationen beginnen Sie bei einem leblosen Patienten keine Reanimation? Nennen Sie zwei. | 2
+= Sichere Todeszeichen | todeszeichen | totenfleck | leichenfleck | totenstarre | leichenstarre | fäulnis | verwesung
+= Mit dem Leben nicht vereinbare Verletzung | nicht vereinbar | unvereinbar | enthaupt | dekapit | abgetrennter kopf
+= Gültige Patientenverfügung bzw. bekannter Wille gegen die Reanimation | verfügung | dnr | patientenwille | ablehn
+= Unzumutbare Eigengefährdung | eigenschutz | eigengef | gefahr | gefährd
+> Totenflecke sind meist nach 20 bis 30 Minuten sichtbar, die Starre beginnt nach etwa 2 bis 4 Stunden. Im Zweifel wird begonnen; den Tod stellt ein Arzt fest.
+
+T Nennen Sie drei Glieder der Überlebenskette. | 3
+= Vorbeugen, frühes Erkennen und Notruf | erkenn | notruf | alarm | hilfe rufen | 112 | vorbeug | präven
+= Frühe Wiederbelebung und frühe Defibrillation | hlw | cpr | reanim | herzdruck | wiederbeleb | kompress | defi | aed
+= Erweiterte Maßnahmen und spezialisierte Versorgung | erweitert | weiterführ | klinik | rettungsdienst | postrean | spezial
+= Erholung, Rehabilitation und Unterstützung der Betroffenen | erhol | reha | nachsorg | unterstütz
+> So gliedert der ERC die Kette seit 2025. In der älteren Darstellung waren Wiederbelebung und Defibrillation zwei getrennte Glieder.
+
+T Nennen Sie zwei Verletzungen, die durch Thoraxkompressionen beim Patienten entstehen können. | 2
+= Rippenbrüche | rippe
+= Brustbeinbruch | brustbein | sternum
+= Pneumothorax | pneumothor
+= Verletzung innerer Organe (Lunge, Leber, Milz) | leber | milz | lungenverl | lungenquetsch | herzverl | organ | innere blutung
+> Solche Verletzungen sind kein Grund, die Kompressionen zu beenden. Druckpunkt und Technik werden dann kurz überprüft.
+
+T Wie kann die Leitstelle bei einem Kreislaufstillstand die Laienhilfe vor Eintreffen des Rettungsdienstes fördern? Nennen Sie zwei Wege. | 2
+= Telefonische Anleitung zur Wiederbelebung | telefon | anleit | wiederbeleb | reanim | herzdruck | kompress
+= Holen bzw. Auffinden eines AED | aed | defi
+= Alarmierung registrierter Ersthelfer per App | app | alarmier | mobile retter | first respon | helfer vor ort
+> Die Telefonreanimation erhöht die Quote der Laienreanimation deutlich.
+
+T Ein AED wird eingesetzt. Nennen Sie drei Dinge, auf die Sie beim Aufkleben der Elektroden achten. | 3
+= Haut trocknen | trock | nass | feucht
+= Starke Behaarung rasieren, wenn nötig | rasier | haar
+= Medikamentenpflaster entfernen | pflaster
+= Nicht direkt über Schrittmacher oder implantiertem Defibrillator | schrittmacher | implant | aggregat
+= Schmuck und Piercings meiden | schmuck | piercing | metall | kette
+= Richtige Position auf nackter Haut | position | nackt | oberkörper frei | entkleid | kleidung
+= Fest und ohne Luftblasen andrücken | andrück | luftblase | glatt | fest auf
+= Kompressionen dabei nicht unterbrechen | unterbrech | weiterdrück | weiter drück
+> Die Kompressionen laufen währenddessen möglichst weiter.
+
+T Unter welchen Umständen darf eine begonnene Reanimation ohne Arzt durch Ersthelfer oder Rettungsfachpersonal unterbrochen oder beendet werden? Nennen Sie zwei. | 2
+= Rückkehr deutlicher Lebenszeichen / ROSC | lebenszeichen | rosc | atmet | atmung | kreislauf
+= Völlige Erschöpfung der Helfer | erschöpf | kraft
+= Unzumutbare Eigengefährdung | gefahr | gefährd | eigenschutz
+= Übernahme durch andere Helfer oder ärztliche Entscheidung | übernahme | übernimmt | ablös | übergabe | entscheid | anordnung
+> Die eigentliche Abbruchentscheidung bei fehlendem Erfolg trifft der Arzt.
+
+T Nennen Sie drei Informationen, die für die Übergabe nach einer Reanimation wichtig sind. | 3
+= Zeitpunkt des Kollapses | zeit | kollaps | uhr
+= Beobachtet oder unbeobachtet | beobacht | zeuge
+= Laienreanimation | laien | ersthelfer
+= Erster Herzrhythmus | rhythm | flimmern | asystol
+= Anzahl der Schocks | schock | defi
+= Gegebene Medikamente | medik | adrenalin | amiodaron
+= Atemwegssicherung und Beatmung | atemweg | beatm | intub | larynx
+= Vermutete Ursache | ursache
+= Zeitpunkt des ROSC | rosc
+= Vorerkrankungen | vorerkr | anamnese
+> Gute Zeitangaben helfen der Klinik bei weiteren Entscheidungen.
+
+T Welches Medikament wird bei der erweiterten Reanimation regelmäßig alle 3 bis 5 Minuten gegeben, und wie viel Milligramm beträgt die Einzeldosis beim Erwachsenen? | 2
+= Adrenalin (Epinephrin) | adrenalin | epinephrin | suprarenin
+= 1 mg | 1 | 1mg | 1,0 | ein milligramm | ein mg
+> Die Gabe erfolgt durch dazu befugtes Personal, der Rettungssanitäter assistiert.
+
+T Nennen Sie die zwei Rhythmen, bei denen der AED keinen Schock empfiehlt, obwohl ein Kreislaufstillstand vorliegt. | 2
+= Asystolie | asystol | nulllinie
+= Pulslose elektrische Aktivität (PEA) | pea | elektrische aktiv | elektromechan
+> Hier sind gute Kompressionen und die Suche nach behandelbaren Ursachen entscheidend.

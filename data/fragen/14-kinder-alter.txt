@@ -1,0 +1,298 @@
+# lebensalter | Kinder & ältere Menschen | Altersstufen, pädiatrische Notfälle, Kinderreanimation, Geriatrie | C5, C6
+
+? Bis zu welchem Alter spricht man von einem Säugling?
++ Bis zum Ende des ersten Lebensjahres
+- Bis zum Ende der ersten Lebenswoche
+- Bis zum Ende des dritten Lebensjahres
+- Bis zum Ende des sechsten Lebensjahres
+> Neugeborene sind die Säuglinge in den ersten 28 Lebenstagen.
+
+? Welche Atemfrequenz ist bei einem ruhigen Neugeborenen normal?
++ 30 bis 60 pro Minute
+- 8 bis 12 pro Minute
+- 12 bis 18 pro Minute
+- 80 bis 100 pro Minute
+> Je jünger das Kind, desto schneller atmet es.
+
+? Welche Herzfrequenz ist für einen wachen, ruhigen Säugling normal?
++ 110 bis 160 pro Minute
+- 40 bis 60 pro Minute
+- 60 bis 80 pro Minute
+- 190 bis 220 pro Minute
+> Eine Bradykardie ist beim Kind ein spätes Alarmzeichen, meist durch Sauerstoffmangel.
+
+? Warum ist beim Säugling eine verstopfte Nase besonders bedeutsam?
++ Weil er überwiegend durch die Nase atmet
+- Weil seine Lunge noch keine Bläschen hat
+- Weil sein Kehlkopf noch nicht angelegt ist
+- Weil er über den Mund gar nicht husten kann
+> Schon Schleim in der Nase kann beim Trinken zu Atemnot führen.
+
+? Wie wird der Kopf eines bewusstlosen Säuglings zum Freimachen der Atemwege gehalten?
++ In Neutralstellung
+- Maximal überstreckt
+- Stark nach vorn gebeugt
+- Weit zur Seite gedreht
+> Wegen des großen Hinterkopfs kann eine flache Unterlage unter den Schultern helfen.
+
+? Welches Zeichen ist typisch für einen Pseudokrupp?
++ Bellender Husten mit inspiratorischem Stridor
+- Verlängertes Ausatmen mit feuchtem Husten
+- Kloßige Sprache mit starkem Speichelfluss
+- Plötzlicher Hustenanfall beim Spielen mit Kleinteilen
+> Meist eine Virusinfektion, häufig nachts. Ruhe und kühle Luft helfen, bei schwerem Verlauf inhalatives Adrenalin und Kortison.
+
+? Was müssen Sie bei Verdacht auf eine Epiglottitis unbedingt unterlassen?
++ Den Rachen mit einem Spatel inspizieren
+- Das Kind in sitzender Haltung belassen
+- Den Notarzt frühzeitig nachfordern
+- Die Eltern beim Kind bleiben lassen
+> Jede Manipulation kann den Atemweg vollständig verlegen.
+
+? Welches Beschwerdebild spricht eher für eine Epiglottitis als für Krupp?
++ Hohes Fieber, Speichelfluss und Schluckbeschwerden
+- Bellender Husten bei nur leicht erhöhter Temperatur
+- Schnupfen seit Tagen und nächtliche Heiserkeit
+- Besserung der Atmung nach kurzer Zeit an der Luft
+> Die Kinder sitzen vornübergebeugt und wirken schwer krank. Die HiB-Impfung hat die Erkrankung selten gemacht.
+
+? Bis wann ist die große Fontanelle bei einem gesunden Kind üblicherweise verschlossen?
++ Etwa bis zum Ende des 2. Lebensjahres
+- Bereits bis zum Ende der 1. Lebenswoche
+- Erst mit der Einschulung um das 6. Jahr
+- Erst mit Abschluss der Pubertät
+> Bis dahin lässt sich an ihr eine Austrocknung oder ein erhöhter Hirndruck erahnen.
+
+? Ein Kleinkind krampft bei hohem Fieber. Was ist richtig?
++ Vor Verletzungen schützen und die Dauer beachten
+- Fest an Armen und Beinen halten, bis es aufhört
+- Einen Gegenstand zwischen die Zähne schieben
+- In eiskaltes Wasser legen, um Fieber zu senken
+> Nach dem Anfall Atmung prüfen, Temperatur und Blutzucker messen.
+
+? Welches Zeichen weist beim Säugling auf eine Dehydratation hin?
++ Eingesunkene Fontanelle
+- Vorgewölbte Fontanelle
+- Sehr viele nasse Windeln
+- Reichlich Tränen beim Weinen
+> Weitere Zeichen sind trockene Schleimhäute, stehende Hautfalten und Teilnahmslosigkeit.
+
+? Welcher systolische Blutdruck gilt als untere Grenze bei einem 5-jährigen Kind?
++ Etwa 80 mmHg
+- Etwa 40 mmHg
+- Etwa 110 mmHg
+- Etwa 130 mmHg
+> Faustformel für 1 bis 10 Jahre: 70 plus zweimal das Alter in Jahren.
+
+? Ein Säugling unter 3 Monaten hat 38,5 °C Fieber. Wie bewerten Sie das?
++ Er muss rasch ärztlich abgeklärt werden
+- Das ist in diesem Alter völlig normal
+- Abwarten bis zur nächsten Vorsorge genügt
+- Es reicht, ihn wärmer zuzudecken
+> Das Immunsystem ist unreif, eine schwere Infektion kann sich nur mit wenigen Zeichen zeigen.
+
+? Welche Kompressionstechnik wird nach ERC 2025 beim Säugling verwendet?
++ Zwei-Daumen-Technik mit umfassendem Griff
+- Druck mit dem Ballen beider Hände übereinander
+- Druck mit der Faust auf die Mitte des Bauches
+- Druck mit einem Handballen auf die linke Brustseite
+> Die Hände umfassen den Brustkorb, beide Daumen drücken auf die untere Brustbeinhälfte.
+
+? Ein wacher Säugling mit Fremdkörper kann nicht mehr wirksam husten. Was tun Sie?
++ 5 Rückenschläge im Wechsel mit 5 Thoraxstößen
+- 5 Oberbauchstöße im Wechsel mit 5 Sprungbewegungen
+- An den Füßen hochhalten und kräftig schütteln
+- Mit dem Finger blind tief im Rachen suchen
+> Oberbauchkompressionen sind beim Säugling wegen der Verletzungsgefahr verboten.
+
+? Wie schätzen Sie das Gewicht eines etwa 6 Jahre alten Kindes, wenn keine Angaben vorliegen?
++ Etwa 20 kg
+- Etwa 8 kg
+- Etwa 35 kg
+- Etwa 50 kg
+> Faustformel für 1 bis 10 Jahre: (Alter + 4) mal 2. Besser sind Elternangaben oder ein Notfallband.
+
+? Welche Schlafposition senkt das Risiko für den plötzlichen Säuglingstod?
++ Rückenlage im eigenen Bett ohne Kissen
+- Bauchlage auf einer weichen Unterlage
+- Seitenlage zwischen zwei großen Kissen
+- Bauchlage im Elternbett unter einer Decke
+> Außerdem schützen rauchfreie Umgebung, Stillen und das Vermeiden von Überwärmung.
+
+? Welche Fraktur ist nach einem Sturz beim älteren Menschen wahrscheinlich, wenn ein Bein verkürzt und nach außen gedreht ist?
++ Hüftnahe Oberschenkelfraktur
+- Fraktur des Außenknöchels
+- Fraktur der Kniescheibe
+- Fraktur der Mittelfußknochen
+> Osteoporose begünstigt den Bruch schon bei einem Sturz aus dem Stand.
+
+? Warum kann ein Herzinfarkt bei hochbetagten oder diabetischen Menschen übersehen werden?
++ Weil der typische Brustschmerz fehlen kann
+- Weil das Herz im Alter schmerzfrei schlägt
+- Weil er nur bei jungen Menschen vorkommt
+- Weil das EKG im Alter immer unauffällig ist
+> Atemnot, Schwäche, Übelkeit oder Verwirrtheit können die einzigen Zeichen sein.
+
+? Welche Vorgehensweise ist bei einem schwerhörigen älteren Patienten sinnvoll?
++ Blickkontakt suchen und deutlich, langsam sprechen
+- Sehr laut von hinten in das bessere Ohr rufen
+- Nur noch mit den Angehörigen über ihn sprechen
+- Die Anamnese auslassen und direkt transportieren
+> Hörgerät und Brille einsetzen lassen. Kurze Sätze und Geduld helfen.
+
+? Welches Medikament kann bei einem Volumenmangel die erwartete Tachykardie verschleiern?
++ Betablocker
+- Abführmittel
+- Antihistaminika
+- Magnesiumpräparate
+> Deshalb gehört der Medikamentenplan bei alten Menschen immer dazu.
+
+?? Welche anatomischen Besonderheiten haben Säuglinge im Vergleich zu Erwachsenen?
++ Verhältnismäßig großer Kopf
++ Verhältnismäßig große Zunge
++ Enge Atemwege
+- Kleine Körperoberfläche im Verhältnis zum Gewicht
+- Geringerer Sauerstoffverbrauch pro Kilogramm
+> Große Oberfläche und hoher Stoffwechsel führen zu raschem Auskühlen und schnellem Sauerstoffmangel.
+
+?? Welche Zeichen weisen beim Kind auf eine erhebliche Atemnot hin?
++ Nasenflügeln
++ Einziehungen am Brustkorb
++ Stöhnen beim Ausatmen
+- Ruhiges Plappern in ganzen Sätzen
+- Rosige Haut bei entspannter Atmung
+> Wird ein erschöpftes Kind plötzlich still und die Atmung langsam, droht der Stillstand.
+
+?? Welche Beobachtungen können auf eine Kindesmisshandlung hinweisen?
++ Blutergüsse unterschiedlichen Alters an untypischen Stellen
++ Unfallschilderung passt nicht zur Verletzung
++ Stark verzögerte Vorstellung nach der Verletzung
+- Einzelne Schürfwunde am Knie nach dem Radfahren
+- Weinen des Kindes beim Anblick einer Spritze
+> Beobachtungen sachlich dokumentieren, den Verdacht nicht vor Ort vorwerfen und bei der Übergabe mitteilen.
+
+?? Welche Veränderungen sind im höheren Alter typisch?
++ Vermindertes Durstgefühl
++ Dünnere, verletzlichere Haut
++ Nachlassende Nierenfunktion
+- Zunehmende Dehnbarkeit der Arterien
+- Steigende Knochendichte
+> Auch Temperaturregulation, Sehen und Hören lassen nach.
+
+?? Welche Merkmale sprechen eher für eine Demenz als für ein Delir?
++ Schleichender Beginn über Monate bis Jahre
++ Lange Zeit klares Bewusstsein
++ Fortschreitende Gedächtnisstörung
+- Plötzlicher Beginn innerhalb von Stunden
+- Im Tagesverlauf stark schwankende Bewusstseinslage
+> Ein Delir ist ein Notfall mit meist körperlicher Ursache, etwa Infekt oder Flüssigkeitsmangel. Auch Menschen mit Demenz können zusätzlich ein Delir entwickeln.
+
+?? Welche Maßnahmen helfen beim Umgang mit einem verletzten Kleinkind?
++ Bezugsperson einbeziehen
++ Auf Augenhöhe gehen
++ Maßnahmen kindgerecht erklären
+- Behaupten, dass nichts wehtun wird
+- Eltern grundsätzlich aus dem Raum schicken
+> Ehrlichkeit erhält das Vertrauen. Ein Kuscheltier kann helfen.
+
+T Nennen Sie drei Zeichen einer Dehydratation bei Kindern. | 3
+= Trockene Schleimhäute | schleimh | trocken
+= Eingesunkene Fontanelle | fontanel
+= Stehende Hautfalten | hautfalt
+= Wenig Urin / trockene Windeln | windel | urin
+= Keine Tränen | träne
+= Eingesunkene Augen | augen
+= Teilnahmslosigkeit | teilnahm | schläfrig | apath | schlapp
+= Schneller Puls | tachykard | schneller puls | hoher puls | erhöhter puls | puls schnell | puls erhöht | puls steigt | hohe herzfreq
+= Gewichtsverlust | gewicht
+= Verlängerte Rekapillarisierungszeit | rekap
+> Häufige Ursachen sind Durchfall, Erbrechen und Fieber.
+
+T In welchem Verhältnis reanimieren geschulte Helfer ein Kind (Kompressionen zu Beatmungen)? | 1
+= 15:2 | 15:2 | 15 zu 2 | 15/2
+> Ungeschulte Helfer verwenden 30:2.
+
+T Was fragen Sie die Eltern eines akut erkrankten Säuglings gezielt? Nennen Sie drei Punkte. | 3
+= Beginn und Verlauf der Beschwerden | beginn | seit wann | verlauf
+= Trinkverhalten | trink | nahrung | gegessen | essen | stillen
+= Nasse Windeln und Stuhlgang | windel | stuhl | urin | ausscheid
+= Fieber und bereits gegebene Medikamente | fieber | temperatur | medik | zäpfchen
+= Erbrechen oder Durchfall | erbrech | durchfall
+= Vorerkrankungen, Schwangerschaft und Geburt | vorerkr | geburt | schwangersch | frühchen | frühgeb
+= Impfungen | impf
+= Allergien | allerg
+= Gewicht | gewicht | gewogen
+= Kontakt zu Kranken | kontakt | kranke geschwister | ansteck
+= Sturz oder anderer Unfall | sturz | gestürzt | unfall | gefallen
+= Verändertes Verhalten, Wachheit, Schreien | verändert | auffällig | wach | teilnahm | schläfr | schlaf | schrei
+> Eltern kennen das normale Verhalten ihres Kindes am besten. Das gelbe Untersuchungsheft und der Impfpass kommen mit in die Klinik.
+
+T Nennen Sie drei Unterschiede der Atemwege eines Säuglings im Vergleich zu denen Erwachsener. | 3
+= Große Zunge | zunge
+= Enger Durchmesser | eng | enge | enger | schmal | klein
+= Überwiegende Nasenatmung | nase
+= Hoch stehender Kehlkopf | kehlkopf | larynx
+= Große, weiche Epiglottis | epiglot | kehldeckel
+= Weiche Luftröhre | weich | trachea | luftröhre
+= Großer Hinterkopf | hinterkopf
+> Schon eine geringe Schwellung erhöht den Atemwegswiderstand stark.
+
+T Wie heißt der Fachbegriff für ein Druckgeschwür, das bei bettlägerigen Menschen durch langes Liegen entsteht? | 1
+= Dekubitus | dekubit | decubit
+> Gefährdet sind Steißbein, Fersen und Hüften. Auf harten Unterlagen kann der Schaden schon nach kurzer Zeit beginnen, deshalb wird gut gepolstert.
+
+T Welche drei Bereiche beurteilt das pädiatrische Beurteilungsdreieck beim ersten Blick auf ein Kind? | 3
+= Erscheinungsbild | erscheinung | aussehen | verhalten | appearance | eindruck
+= Atemarbeit | atem | atmung | breathing
+= Hautdurchblutung | haut | durchblut | kreislauf | circulation | zirkulation | kolorit
+> Die Einschätzung gelingt in Sekunden, ohne das Kind anzufassen.
+
+T Nennen Sie drei Ursachen für Stürze im Alter. | 3
+= Herzrhythmusstörungen / Synkope | rhythmus | synkope | ohnmacht
+= Kreislaufregulationsstörung | blutdruck | hypoton | orthostat | kreislauf
+= Schlaganfall | schlaganfall | apoplex
+= Unterzuckerung | unterzuck | hypogly
+= Medikamente | medikament | schlafmittel | beruhig
+= Sehstörungen | sehen | sehstör | sehschw | sehkraft | sehverm
+= Muskelschwäche / Gangunsicherheit | schwäche | gang | gleichgewicht
+= Stolperfallen | stolper | teppich | kabel | schwelle | beleucht
+= Flüssigkeitsmangel | exsikk | dehydr | flüssigkeit
+= Alkohol | alkohol
+= Demenz oder Delir | demenz | delir | verwirr
+> Ein Sturz ist oft Symptom einer anderen Erkrankung.
+
+T Wie nennt man die regelmäßige Einnahme vieler verschiedener Medikamente, meist fünf oder mehr? | 1
+= Polypharmazie | polypharm | multimedik | polymedik
+> Sie erhöht das Risiko für Wechselwirkungen und Stürze.
+
+T Nennen Sie drei Anzeichen dafür, dass ein Kind schwer krank ist. | 3
+= Bewusstseinsstörung / Teilnahmslosigkeit | bewusst | apath | teilnahm | schläfrig
+= Schwere Atemnot | atemnot | einzieh | nasenflüg
+= Zyanose / Blässe / marmorierte Haut | zyano | blau | bläss | blass | marmor
+= Verlängerte Rekapillarisierungszeit | rekap
+= Schlaffer Muskeltonus | schlaff | tonus
+= Schrilles oder schwaches Schreien | schrei | wimmer
+= Krampfanfall | krampf
+= Petechien / nicht wegdrückbarer Ausschlag | petech | ausschlag | einblutung
+= Trinkschwäche | trink
+= Zeichen der Austrocknung | dehydr | austrock | fontanel
+> Auch die Sorge der Eltern ist ernst zu nehmen.
+
+T Nennen Sie drei Besonderheiten, auf die Sie beim Transport oder bei der Versorgung älterer Menschen achten. | 3
+= Vorsichtig lagern und Druckstellen vermeiden | lager | polster | druckstell | dekubitus
+= Wärmeerhalt | wärm | decke
+= Brille, Hörgerät und Zahnprothese mitnehmen | brille | hörger | prothese | hilfsmittel
+= Medikamentenplan mitnehmen | medik
+= Langsam, deutlich und respektvoll sprechen | sprech | erklär | respekt
+= Unterlagen und Vorsorgevollmacht | vollmacht | verfügung | unterlagen
+= Angehörige informieren | angehör
+> Vertraute Gegenstände verringern das Delirrisiko.
+
+T Nennen Sie zwei Maßnahmen bei einem Kind mit Pseudokrupp. | 2
+= Beruhigen und bei der Bezugsperson lassen | beruhig | eltern | bezugsperson | ruhe
+= Kühle Luft | kühl | kalte | frische
+= Aufrecht sitzen lassen | sitz | aufrecht | oberkörper
+= Notarzt / Adrenalinvernebelung | notarzt | adrenalin | vernebel
+= Kortison | kortison | korti | cortison | predni
+= Sauerstoff | sauerstoff | o2
+> Aufregung verstärkt die Atemnot.

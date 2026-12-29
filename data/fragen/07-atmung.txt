@@ -1,0 +1,273 @@
+# atmung | Atemwege & Atmung | Anatomie, Atemwegssicherung, Beatmung, Atemstörungen, Sauerstoff | B1, B2
+
+? Wo findet im Körper der Gasaustausch zwischen Atemluft und Blut statt?
++ In den Lungenbläschen (Alveolen)
+- In den Hauptbronchien
+- In der Luftröhre (Trachea)
+- Im Spalt zwischen den Pleurablättern
+> Die Alveolen sind von Kapillaren umgeben. Sauerstoff und Kohlendioxid diffundieren durch die dünne Wand.
+
+? Wie groß ist das Atemzugvolumen eines Erwachsenen in Ruhe ungefähr?
++ Etwa 500 ml
+- Etwa 100 ml
+- Etwa 1.500 ml
+- Etwa 3.000 ml
+> Davon bleiben rund 150 ml im Totraum und nehmen nicht am Gasaustausch teil.
+
+? Warum gelangen eingeatmete Fremdkörper häufiger in den rechten Hauptbronchus?
++ Er verläuft steiler und ist weiter als der linke
+- Er ist deutlich länger und enger als der linke
+- Er besitzt als einziger keine Knorpelspangen
+- Er zweigt weiter oben am Kehlkopf ab
+> Der linke Hauptbronchus zweigt wegen des Herzens flacher ab.
+
+? Was versteht man unter dem anatomischen Totraum?
++ Atemwege, in denen kein Gasaustausch stattfindet
+- Lungenbläschen, die dauerhaft zusammengefallen sind
+- Den luftgefüllten Spalt zwischen beiden Rippenfellen
+- Die Luft, die nach maximalem Ausatmen verbleibt
+> Bei flacher, schneller Atmung wird vor allem der Totraum belüftet.
+
+? Was ist beim Gesunden der stärkste Atemantrieb?
++ Ein Anstieg des Kohlendioxids im Blut
+- Ein Anstieg des Sauerstoffs im Blut
+- Ein Abfall des Blutzuckerspiegels
+- Ein Anstieg des Hämoglobinwerts
+> Sauerstoffmangel ist nur der zweite Antrieb. Er gewinnt bei manchen chronisch Lungenkranken an Bedeutung.
+
+? Wie bestimmen Sie die passende Größe eines Guedeltubus?
++ Abstand vom Mundwinkel zum Ohrläppchen
+- Abstand von der Nasenspitze zum Kinn
+- Abstand vom Kinn bis zum Brustbein
+- Länge des Zeigefingers des Patienten
+> Ein zu kurzer Tubus kann die Zunge nach hinten drücken, ein zu langer den Kehlkopf reizen.
+
+? Bei welchem Patienten darf ein Guedeltubus eingelegt werden?
++ Bewusstlos und ohne Würgereflex
+- Wach mit leichter Atemnot
+- Somnolent mit erhaltenem Würgereflex
+- Krampfend mit fest geschlossenem Kiefer
+> Bei erhaltenen Schutzreflexen drohen Würgen, Erbrechen und Aspiration.
+
+? Wann ist beim Wendltubus besondere Zurückhaltung geboten?
++ Bei Verdacht auf eine Schädelbasisfraktur
+- Bei erhaltenem Würgereflex des Patienten
+- Bei Patienten mit Zahnprothese
+- Bei fest zusammengebissenem Kiefer
+> Der Nasopharyngealtubus wird auch von nicht tief Bewusstlosen eher toleriert als der Guedeltubus.
+
+? Wie lange sollte ein Absaugvorgang höchstens dauern?
++ Etwa 10 Sekunden
+- Etwa 45 Sekunden
+- Etwa 90 Sekunden
+- Bis nichts mehr kommt
+> Beim Absaugen wird auch Sauerstoff entzogen. Danach wird erneut oxygeniert.
+
+? Was ist der Larynxtubus?
++ Eine supraglottische Atemwegshilfe, die blind eingeführt wird
+- Ein Endotrachealtubus, der unter Sicht in die Luftröhre kommt
+- Eine Kanüle, die durch die Halshaut eingestochen wird
+- Ein kurzer Tubus, der nur im Nasengang liegt
+> Er verschließt mit Ballons Rachen und Speiseröhreneingang. Ein vollständiger Aspirationsschutz besteht nicht.
+
+? Woran erkennen Sie am sichersten von außen, dass eine Beutel-Masken-Beatmung die Lunge belüftet?
++ Der Brustkorb hebt und senkt sich
+- Der Oberbauch wölbt sich langsam vor
+- Der Beutel lässt sich sehr schwer drücken
+- Die Pupillen werden sofort enger
+> Zusätzlich hilft die Kapnographie. Ein sich blähender Oberbauch spricht für Luft im Magen.
+
+? Mit welcher Frequenz beatmen Sie einen Erwachsenen mit Atemstillstand, aber tastbarem Puls?
++ Etwa 10-mal pro Minute
+- Etwa 4-mal pro Minute
+- Etwa 25-mal pro Minute
+- Etwa 40-mal pro Minute
+> Jede Beatmung dauert rund eine Sekunde. Der Puls wird regelmäßig kontrolliert.
+
+? Welche Folge hat eine zu schnelle und zu kräftige Beutel-Masken-Beatmung?
++ Luft gelangt in den Magen und Erbrechen droht
+- Die Aspirationsgefahr nimmt deutlich ab
+- Der venöse Rückstrom zum Herzen steigt
+- Die Atemwege werden dauerhaft gesichert
+> Außerdem sinkt durch den hohen Druck im Brustkorb der Rückfluss zum Herzen.
+
+? Welche Sauerstoffsättigung (SpO₂) empfiehlt die deutsche S3-Leitlinie bei akut kranken Erwachsenen ohne Risiko für eine CO₂-Retention?
++ 92 bis 96 Prozent
+- 75 bis 80 Prozent
+- 82 bis 86 Prozent
+- Immer genau 100 Prozent
+> Sauerstoff ist ein Medikament und wird nach Zielwert dosiert. In älterer oder englischsprachiger Literatur finden Sie auch 94 bis 98 Prozent. Ausnahmen sind etwa die laufende Reanimation und die CO-Vergiftung mit möglichst hoher Gabe.
+
+? Welche Zielsättigung gilt üblicherweise bei bekannter COPD mit Gefahr der CO₂-Retention?
++ 88 bis 92 Prozent
+- 70 bis 75 Prozent
+- 78 bis 82 Prozent
+- 99 bis 100 Prozent
+> Zu viel Sauerstoff kann die CO₂-Retention verstärken. Bei lebensbedrohlicher Hypoxie wird Sauerstoff dennoch nicht vorenthalten.
+
+? Was ist eine Aspiration?
++ Eindringen von Material in die Atemwege
+- Austritt von Luft unter die Haut am Hals
+- Verkrampfung der Kaumuskulatur beim Anfall
+- Ansammlung von Flüssigkeit im Pleuraspalt
+> Erbrochenes, Blut oder Nahrung können eine Lungenentzündung oder Verlegung verursachen.
+
+? Welche Lagerung ist bei einem wachen Patienten mit akutem Lungenödem sinnvoll?
++ Oberkörper hoch, Beine herabhängend
+- Flach auf dem Rücken, Beine angehoben
+- Kopftieflage mit angehobenem Becken
+- Bauchlage mit unterpolstertem Brustkorb
+> Dadurch sinkt der venöse Rückfluss und die Atemarbeit wird erleichtert.
+
+? Welches Atemgeräusch ist für einen Asthmaanfall typisch?
++ Giemen vor allem beim Ausatmen
+- Schnarchen vor allem beim Einatmen
+- Gurgeln durch Flüssigkeit im Rachen
+- Fehlendes Geräusch nur auf einer Seite
+> Die Bronchien sind verengt, das Ausatmen ist verlängert. Ein „stiller Thorax“ ist ein Alarmzeichen.
+
+? Ein Erwachsener hat sich verschluckt, kann aber noch kräftig husten. Was tun Sie?
++ Zum Weiterhusten auffordern und beobachten
+- Sofort fünf Oberbauchkompressionen ausführen
+- Blind mit den Fingern im Rachen nachtasten
+- Den Patienten flach auf den Rücken legen
+> Husten ist am wirksamsten. Erst wenn er unwirksam wird, folgen Rückenschläge und Oberbauchkompressionen.
+
+? Ein junger, schlanker Mann hat plötzlich einseitigen Brustschmerz und Atemnot, rechts ist kaum ein Atemgeräusch zu hören. Woran denken Sie?
++ An einen Spontanpneumothorax
+- An einen Asthmaanfall
+- An ein Lungenödem
+- An eine Hyperventilation
+> Luft im Pleuraspalt lässt die Lunge zusammenfallen. Zunehmende Kreislaufprobleme sprechen für einen Spannungspneumothorax.
+
+?? Welche Zeichen sprechen für eine Verlegung der oberen Atemwege?
++ Inspiratorischer Stridor
++ Gurgelnde oder schnarchende Atemgeräusche
++ Einsatz der Atemhilfsmuskulatur mit Einziehungen
+- Seitengleiches, leises Atemgeräusch in Ruhe
+- Flüssiges Sprechen in ganzen Sätzen
+> Bei vollständiger Verlegung fehlt jedes Atemgeräusch trotz Atemanstrengung.
+
+?? Welche Maßnahmen öffnen oder halten den Atemweg frei?
++ Kopf überstrecken und Kinn anheben
++ Esmarch-Handgriff
++ Absaugen von Flüssigkeit aus dem Mund-Rachen-Raum
+- Kinn auf die Brust beugen
+- Dem Bewusstlosen Wasser zum Spülen geben
+> Bei Verdacht auf eine Halswirbelsäulenverletzung wird der Esmarch-Handgriff bevorzugt.
+
+?? Welche Befunde sprechen für einen schweren oder lebensbedrohlichen Asthmaanfall?
++ Sprechen nur noch in einzelnen Wörtern
++ Zyanose
++ Kaum hörbare Atemgeräusche trotz Anstrengung
+- Atemfrequenz von 14 pro Minute
+- Sättigung von 97 Prozent ohne Sauerstoffgabe
+> Erschöpfung, Verwirrtheit und langsamer werdende Atmung zeigen den drohenden Atemstillstand an.
+
+?? Welche Faktoren erhöhen das Risiko einer Lungenembolie?
++ Längere Immobilisation
++ Kürzlich erfolgte größere Operation
++ Einnahme der Antibabypille, vor allem mit Rauchen
+- Regelmäßiges Ausdauertraining
+- Niedriger Blutzuckerspiegel
+> Meist stammt das Gerinnsel aus einer tiefen Bein- oder Beckenvene.
+
+?? Welche Aussagen zur Kapnographie sind richtig?
++ Sie misst das CO₂ in der Ausatemluft
++ Sie hilft, die Lage einer Atemwegshilfe zu überwachen
++ Sie zeigt die Atemfrequenz fortlaufend an
+- Sie misst die Sauerstoffsättigung des Blutes
+- Sie ersetzt die Beobachtung des Brustkorbs vollständig
+> Eine plötzlich flache Kurve muss sofort überprüft werden: Patient, Tubus, Schläuche und Gerät.
+
+?? Welche Aussagen zur Sauerstoffgabe sind richtig?
++ Über die Nasenbrille sind etwa 1 bis 6 l/min üblich
++ Die Maske mit Reservoir braucht etwa 10 bis 15 l/min
++ Der Reservoirbeutel wird vor dem Aufsetzen gefüllt
+- Die Nasenbrille liefert die höchste Sauerstoffkonzentration
+- Die Maske mit Reservoir wird mit 1 l/min betrieben
+> Bei zu niedrigem Fluss atmet der Patient in der Maske CO₂ zurück.
+
+T Nennen Sie vier Abschnitte des Atemwegs, die die Einatemluft nach Mund oder Nase bis zu den Alveolen durchläuft. | 4
+= Rachen (Pharynx) | rachen | pharynx
+= Kehlkopf (Larynx) | kehlkopf | larynx
+= Luftröhre (Trachea) | luftröhre | trachea
+= Hauptbronchien und Bronchien | bronchien | bronchus | hauptbronch
+= Bronchiolen | bronchiol
+> Bis zu den Bronchiolen wird die Luft nur geleitet, gereinigt, angefeuchtet und erwärmt.
+
+T Nennen Sie drei Ursachen für eine Verlegung der Atemwege. | 3
+= Zurückfallende Zunge | zunge
+= Fremdkörper / Bolus | fremdkörper | bolus | essen | speise
+= Erbrochenes | erbroch | erbrech | mageninhalt
+= Blut oder Sekret | blut | sekret | schleim | speichel
+= Schwellung (Allergie, Infekt, Verbrennung) | schwell | ödem | allerg | anaphyl | verbrenn | insektenstich
+= Krampf des Kehlkopfs oder der Bronchien | krampf | spasmus
+> Beim Bewusstlosen ist die erschlaffte Zunge die häufigste Ursache.
+
+T Nennen Sie vier Zeichen einer Atemnot bzw. Ateminsuffizienz. | 4
+= Zyanose | zyano | blau | bläulich
+= Erhöhte oder stark verminderte Atemfrequenz | frequenz | tachypn | bradypn | schnell | langsam
+= Einsatz der Atemhilfsmuskulatur | hilfsmusk | einzieh | nasenflügel
+= Auffällige Atemgeräusche | geräusch | stridor | giemen | brodel | rassel
+= Sprechdyspnoe | sprech
+= Unruhe, Angst oder Bewusstseinstrübung | unruh | angst | bewusst | verwirr
+= Abfall der Sauerstoffsättigung | sättigung | spo2
+> Eine abnehmende Atemarbeit bei Erschöpfung ist keine Besserung.
+
+T Nennen Sie die drei Teile des dreifachen Handgriffs nach Esmarch. | 3
+= Unterkiefer nach vorne schieben | vorschieb | vorgeschob | vorzieh | vorn | unterkiefer
+= Mund leicht öffnen | öffnen | öffnet | mundöffnung | mund auf
+= Kopf überstrecken | überstreck | nackenwärts | reklin
+> Bei Verdacht auf eine Halswirbelsäulenverletzung wird auf das Überstrecken möglichst verzichtet.
+
+T Welche zwei Maßnahmen wechseln Sie bei einem wachen Erwachsenen mit unwirksamem Husten durch einen Fremdkörper ab, jeweils bis zu fünfmal? | 2
+= Schläge zwischen die Schulterblätter | rückenschl | schulterbl | rückenklopf | auf den rücken | klopf
+= Oberbauchkompressionen (Heimlich-Handgriff) | oberbauch | heimlich | abdominal | bauchkompr
+> Wird der Patient bewusstlos, beginnt die Reanimation.
+
+T Nennen Sie drei Maßnahmen bei einem Asthmaanfall. | 3
+= Sitzende Lagerung, z. B. Kutschersitz | sitz | oberkörper | kutscher
+= Beruhigen | beruhig
+= Zur Lippenbremse anleiten | lippenbremse | lippen
+= Sauerstoff nach Zielsättigung | sauerstoff | o2
+= Beim Inhalieren der bronchienerweiternden Medikamente helfen | inhal | spray | salbutamol | medik | vernebel
+= Notarzt nachfordern | notarzt
+> Enge Kleidung öffnen und Vitalwerte fortlaufend überwachen.
+
+T Nennen Sie drei typische Anzeichen einer Lungenembolie. | 3
+= Plötzliche Atemnot | atemnot | luftnot | dyspn
+= Atemabhängiger Brustschmerz | schmerz
+= Schneller Puls | tachykard | puls | herzras
+= Beschleunigte Atmung | tachypn | atemfreq | schnelle atmung
+= Husten, eventuell mit Blut | husten | bluthusten | hämopt
+= Gestaute Halsvenen | halsvene
+= Kollaps oder Schock | kollaps | synkop | schock
+= Schwellung eines Beins | bein | schwellung | geschwollen | thrombo
+> Die Beschwerden sind oft unspezifisch. Auch an die Sauerstoffsättigung denken.
+
+T Wie gehen Sie bei einer psychisch ausgelösten Hyperventilation vor? Nennen Sie drei Punkte. | 3
+= Ruhig auftreten und beruhigen | beruhig | ruhig
+= Langsames Atmen vormachen und anleiten | langsam | anleit | vormach | mitatmen
+= Störende Personen und Reize abschirmen | abschirm | reize | angehörige | zuschauer
+= Körperliche Ursachen ausschließen | ursache | ausschlie | messen | vitalw
+> Kribbeln und Pfötchenstellung sind typisch. Eine Tütenrückatmung wird nicht mehr empfohlen.
+
+T Sie wollen manuell mit Sauerstoff beatmen. Nennen Sie vier Dinge, die Sie dafür bereitlegen. | 4
+= Beatmungsbeutel | beutel
+= Beatmungsmaske | maske
+= Reservoir | reservoir
+= Sauerstoffflasche mit Druckminderer und Schlauch | flasche | schlauch | druckmind | sauerstoffquelle
+= Filter | filter
+= Guedel- oder Wendltubus | guedel | wendl | tubus
+> Ohne Reservoir ist die Sauerstoffkonzentration deutlich niedriger.
+
+T In welchem Bereich liegt das endtidale CO₂ normalerweise? Geben Sie die Spanne in mmHg an. | 2
+= Untere Grenze 35 mmHg | 35 | 35mmhg
+= Obere Grenze 45 mmHg | 45 | 45mmhg
+> Erhöhte Werte sprechen für Hypoventilation, niedrige für Hyperventilation oder schlechte Durchblutung.
+
+T Wie hoch ist ungefähr der Sauerstoffanteil in Prozent in der Einatemluft und in der Ausatemluft? | 2
+= Einatemluft etwa 21 % | 21 | 21% | 20,9 | 20,9%
+= Ausatemluft etwa 16 bis 17 % | 16 | 17 | 16% | 17%
+> Deshalb ist auch die Atemspende ohne Zusatzsauerstoff wirksam.

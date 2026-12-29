@@ -1,0 +1,227 @@
+# untersuchung | Patientenbeurteilung | cABCDE, SAMPLER, Vitalwerte, Übergabe | A5, B6, B7
+
+? Wofür steht das kleine „c“ im cABCDE-Schema?
++ Kritische (lebensbedrohliche) äußere Blutung
+- Cerebrale Durchblutung
+- Chronische Erkrankung
+- Capnometrie
+> Starke äußere Blutungen (critical bleeding) werden noch vor dem Atemweg gestillt.
+
+? Was wird unter „D“ im cABCDE-Schema beurteilt?
++ Der neurologische Zustand
+- Die Durchblutung der Beine
+- Die Dokumentation
+- Der Darm
+> D steht für Disability: Bewusstsein (AVPU/GCS), Pupillen, Motorik und Blutzucker.
+
+? Sie finden bei „B“ ein lebensbedrohliches Problem. Wie gehen Sie vor?
++ Problem behandeln, bevor Sie zu „C“ weitergehen
+- Problem notieren und nach „E“ behandeln
+- Zuerst die komplette Anamnese erheben
+- Mit „A“ beginnen und B überspringen
+> Es gilt „Treat first what kills first“. Nach jeder Maßnahme wird neu beurteilt.
+
+? Welcher Wert ist die niedrigste mögliche Punktzahl der Glasgow Coma Scale?
++ 3
+- 0
+- 1
+- 8
+> Jede der drei Kategorien (Augen, verbal, motorisch) ergibt mindestens 1 Punkt. Höchstwert ist 15.
+
+? Ein Patient öffnet die Augen auf Ansprache, ist desorientiert und befolgt Aufforderungen. Welchen GCS-Wert hat er?
++ 13
+- 11
+- 12
+- 14
+> Augen 3, verbal 4, motorisch 6: zusammen 13.
+
+? Ein Patient öffnet die Augen auf Schmerzreiz, gibt unverständliche Laute von sich und wehrt Schmerz gezielt ab. GCS?
++ 9
+- 7
+- 8
+- 11
+> Augen 2, verbal 2, motorisch 5: zusammen 9.
+
+? Ab welchem GCS-Wert gilt ein Patient als so schwer bewusstseinsgestört, dass die Atemwegssicherung erwogen wird?
++ 8 oder weniger
+- 14 oder weniger
+- 12 oder weniger
+- 3 oder weniger
+> Bei GCS ≤ 8 ist mit fehlenden Schutzreflexen zu rechnen.
+
+? Welche Atemfrequenz ist beim Erwachsenen in Ruhe normal?
++ 12–20 pro Minute
+- 4–8 pro Minute
+- 25–35 pro Minute
+- 40–60 pro Minute
+> Unter 10 oder über 30 Atemzüge pro Minute gelten als kritisch.
+
+? Welche Rekapillarisierungszeit gilt als normal?
++ Bis 2 Sekunden
+- Bis 5 Sekunden
+- Bis 8 Sekunden
+- Mindestens 4 Sekunden
+> Gedrückt wird etwa 5 Sekunden, zum Beispiel am Brustbein oder Nagelbett. Kälte verlängert die Zeit.
+
+? Welcher Blutzuckerwert ist beim nüchternen gesunden Erwachsenen normal?
++ 70–100 mg/dl
+- 20–40 mg/dl
+- 150–200 mg/dl
+- 250–300 mg/dl
+> Das entspricht etwa 3,9–5,6 mmol/l.
+
+? Ein Patient hat an beiden Armen deutlich unterschiedliche Blutdruckwerte und einen reißenden Rückenschmerz. Woran denken Sie?
++ Aortendissektion
+- Harnwegsinfekt
+- Bandscheibenvorfall
+- Magenverstimmung
+> Deshalb wird bei Brust- oder Rückenschmerz an beiden Armen gemessen.
+
+? An welchem Arm sollte der Blutdruck nach Möglichkeit NICHT gemessen werden?
++ Am Arm mit Dialyse-Shunt
+- Am linken Arm
+- Am dominanten Arm
+- Am Arm mit Armbanduhr
+> Am Shunt-Arm wird weder gestaut noch gemessen noch punktiert. Auch nach Lymphknotenentfernung wird der Arm gemieden.
+
+? Was passiert, wenn die Blutdruckmanschette zu schmal für den Arm ist?
++ Es werden falsch hohe Werte gemessen
+- Es werden falsch niedrige Werte gemessen
+- Das Ergebnis ändert sich nicht
+- Der Puls lässt sich nicht mehr tasten
+> Zu breite Manschetten liefern dagegen eher zu niedrige Werte.
+
+? Wodurch kann ein Pulsoxymeter falsch hohe Werte anzeigen?
++ Kohlenmonoxidvergiftung
+- Normale Raumbeleuchtung
+- Leichtes Fieber
+- Erhöhter Blutzucker
+> Herkömmliche Geräte unterscheiden CO-Hämoglobin nicht vom Oxyhämoglobin.
+
+? Wofür steht das „R“ in SAMPLER in der üblichen deutschen Verwendung?
++ Risikofaktoren
+- Reanimation
+- Rettungsmittel
+- Rezepte
+> S Symptome, A Allergien, M Medikamente, P Patientengeschichte, L letzte Mahlzeit u. a., E Ereignis, R Risikofaktoren.
+
+? Welche Frage gehört zum Buchstaben „L“ im SAMPLER-Schema?
++ Wann haben Sie zuletzt etwas gegessen oder getrunken?
+- Haben Sie Allergien?
+- Was ist genau passiert?
+- Leiden Sie unter Vorerkrankungen?
+> Zu „L“ gehören auch letzter Stuhlgang, letzte Regelblutung und letzter Krankenhausaufenthalt.
+
+? Wozu dient das OPQRST-Schema?
++ Zur strukturierten Schmerzanamnese
+- Zur Beurteilung des Bewusstseins
+- Zur Sichtung bei vielen Verletzten
+- Zur Fahrzeugübernahme
+> Onset, Provocation/Palliation, Quality, Region/Radiation, Severity, Time.
+
+? Wofür steht AVPU?
++ Alert, Verbal, Pain, Unresponsive
+- Atmung, Vitalwerte, Puls, Untersuchung
+- Airway, Ventilation, Pressure, Urine
+- Anamnese, Verdacht, Prüfung, Übergabe
+> AVPU ist die schnelle Einschätzung des Bewusstseins: wach, auf Ansprache, auf Schmerzreiz, keine Reaktion.
+
+? Was ist Fremdanamnese?
++ Informationen über den Patienten von Dritten einholen
+- Den Patienten in einer Fremdsprache befragen
+- Den Patienten nach Auslandsreisen fragen
+- Die Untersuchung durch einen fremden Arzt
+> Angehörige, Pflegekräfte oder Zeugen sind besonders bei bewusstlosen, verwirrten oder kleinen Patienten wichtig.
+
+? Wie oft sollte ein kritischer Patient mindestens neu beurteilt werden?
++ Etwa alle 5 Minuten und nach jeder Maßnahme
+- Einmal zu Beginn genügt
+- Alle 30 Minuten
+- Nur bei der Übergabe in der Klinik
+> Bei stabilen Patienten gelten etwa 15 Minuten als Richtwert.
+
+?? Welche Punkte gehören zur Beurteilung von „B“ (Breathing)?
++ Atemfrequenz
++ Atemgeräusche
++ Sauerstoffsättigung
+- Blutzucker
+- Rekapillarisierungszeit
+> Außerdem Atemtiefe, Hautfarbe, Halsvenen, Atemmuster und Seitengleichheit des Brustkorbs.
+
+?? Welche Punkte gehören zur Beurteilung von „C“ (Circulation)?
++ Puls
++ Rekapillarisierungszeit
++ Hautfarbe und -temperatur
+- Pupillenreaktion
+- Atemwegsverlegung
+> Auch große Blutungsräume werden hier abgetastet: Thorax, Abdomen, Becken, Oberschenkel.
+
+?? Welche Kategorien bewertet die Glasgow Coma Scale?
++ Augenöffnen
++ Beste verbale Antwort
++ Beste motorische Antwort
+- Pupillenweite
+- Atemfrequenz
+> Maximal 4, 5 und 6 Punkte.
+
+?? Welche Fehlerquellen verfälschen die Pulsoxymetrie?
++ Nagellack
++ Kalte Finger / Zentralisation
++ Bewegung
+- Kurze Fingernägel
+- Hoher Blutdruck
+> Bei schlechtem Signal hilft ein anderer Messort, etwa das Ohrläppchen.
+
+T Wofür stehen die Buchstaben cABCDE? Nennen Sie alle sechs Punkte. | 6
+= c: kritische Blutung | blutung | bleeding | hemorr | hämorr | catastrophic
+= A: Atemweg | airway | atemweg
+= B: Atmung / Belüftung | breathing | atmung | belüft
+= C: Kreislauf | circulation | kreislauf | zirkulation
+= D: Neurologie | disab | neuro | bewusst | defizit
+= E: Entkleiden / Umgebung / Untersuchung | expos | entkleid | umgebung | environ | untersuch
+> Diese Reihenfolge entspricht der Dringlichkeit.
+
+T Wofür stehen die Buchstaben SAMPLER? Nennen Sie mindestens sechs. | 6
+= Symptome | sympt
+= Allergien | allerg
+= Medikamente | medik
+= Patientengeschichte / Vorerkrankungen | vorerkr | patienteng | vorgesch | krankengesch | past
+= Letzte Mahlzeit etc. | mahlzeit | nahrung | gegessen | essen | orale aufnahme | last meal | last oral | zuletzt
+= Ereignis | ereign | event | geschehen | hergang
+= Risikofaktoren | risik
+> Die Reihenfolge ist nicht entscheidend, die Vollständigkeit schon.
+
+T Nennen Sie fünf Vitalparameter, die Sie im Rettungsdienst messen. | 5
+= Blutdruck | blutdruck | rr
+= Puls / Herzfrequenz | puls | herzfreq | hf
+= Atemfrequenz | atemfreq | af
+= Sauerstoffsättigung | sättigung | spo2 | sao2 | pulsoxy
+= Temperatur | temperatur
+= Blutzucker | blutzucker | bz
+= Bewusstsein | bewusst | gcs
+> Der Verlauf ist oft aussagekräftiger als der Einzelwert.
+
+T Welchem Zweck dienen Merkschemata wie ISOBAR oder SBAR? | 1
+= Strukturierte Patientenübergabe | übergabe | übergeb | kommunikation | informationsweitergabe
+> SBAR: Situation, Background, Assessment, Recommendation.
+
+T Berechnen Sie die GCS: Patient öffnet die Augen nicht, keine verbale Antwort, Beugesynergismen auf Schmerzreiz. | 1
+= 5 | 5 | fünf
+> Augen 1, verbal 1, motorisch 3 (abnorme Beugung): zusammen 5.
+
+T Nennen Sie drei Anzeichen, an denen Sie auf den ersten Blick einen kritischen Patienten erkennen. | 3
+= Bewusstseinsstörung | bewusst | reagiert nicht | reaktion
+= Schwere Atemnot | atemnot | atmung | luftnot | zyano
+= Blässe, Kaltschweißigkeit | bläss | blass | kaltschw | schweiß | hautfarbe | hautkolorit
+= Starke Blutung | blutung | blutet | blutverlust
+= Abnorme Körperhaltung | haltung | position
+> Der Ersteindruck entscheidet darüber, ob früh ein Notarzt nachgefordert wird.
+
+T Welche Informationen erheben Sie mit OPQRST? Nennen Sie vier. | 4
+= Beginn (Onset) | beginn | onset | plötzlich
+= Verstärkung / Linderung (Provocation, Palliation) | verstärk | linder | provo | pallia | besser
+= Qualität | qualit | art des | art der | schmerzart | charakter
+= Ort / Ausstrahlung (Region, Radiation) | ausstrahl | region | ort | lokal | radiation | wo 
+= Stärke (Severity) | stärke | intens | skala | sever
+= Zeitverlauf (Time) | zeit | dauer | time
+> Die Stärke wird meist auf einer Skala von 0 bis 10 angegeben.

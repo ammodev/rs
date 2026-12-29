@@ -1,0 +1,291 @@
+# trauma | Trauma & Bewegungsapparat | Frakturen, Blutstillung, Thorax, Becken, Wirbelsäule, Polytrauma, Amputation | C1
+
+? Wie viele Halswirbel hat der Mensch normalerweise?
++ 7
+- 5
+- 8
+- 12
+> Es folgen 12 Brustwirbel und 5 Lendenwirbel, darunter liegen Kreuzbein und Steißbein.
+
+? Welches Gelenk ist ein typisches Kugelgelenk?
++ Das Hüftgelenk
+- Das Kniegelenk
+- Das Ellenbogengelenk
+- Das Fingermittelgelenk
+> Auch das Schultergelenk ist ein Kugelgelenk. Es ist beweglicher, aber weniger stabil als die Hüfte.
+
+? Was versteht man unter einer Luxation?
++ Vollständiges Verschieben der Gelenkflächen gegeneinander
+- Überdehnung der Bänder bei erhaltener Gelenkstellung
+- Bruch eines langen Röhrenknochens nahe am Gelenk
+- Quetschung des Gewebes durch stumpfe Gewalt
+> Die Luxation heißt auch Ausrenkung. Die Überdehnung der Bänder ist eine Distorsion (Verstauchung), die Quetschung eine Kontusion (Prellung).
+
+? Wie versorgen Sie eine offene Fraktur ohne starke Blutung vor der Ruhigstellung?
++ Die Wunde steril abdecken
+- Die Knochenenden zurückschieben
+- Die Wunde mit Puder bestreuen
+- Die Wunde gründlich ausbürsten
+> Die Wunde wird nur einmal abgedeckt und erst in der Klinik wieder geöffnet, um Infektionen zu vermeiden.
+
+? Was überprüfen Sie an einer verletzten Extremität vor und nach der Schienung?
++ Durchblutung, Motorik und Sensibilität
+- Dehnbarkeit, Muskelkraft und Sehnenreflexe
+- Druckschmerz, Knochenreiben und Beweglichkeit
+- Blutzucker, Temperatur und Sauerstoffgehalt
+> Die DMS-Kontrolle wird dokumentiert und im Verlauf wiederholt.
+
+? Welcher Grundsatz gilt für die Ruhigstellung eines Unterschenkelschaftbruchs?
++ Die beiden angrenzenden Gelenke mit ruhigstellen
+- Nur die Bruchstelle selbst möglichst eng umwickeln
+- Ausschließlich das körperferne Gelenk fixieren
+- Das Bein bewusst beweglich lassen und nur polstern
+> Beim Unterschenkel sind das Knie- und Sprunggelenk.
+
+? Wie gehen Sie als Rettungssanitäter bei Verdacht auf eine Schulterluxation vor?
++ In der schmerzärmsten Stellung ruhigstellen
+- Den Arm durch kräftigen Zug wieder einrenken
+- Den Arm kreisen lassen, um die Funktion zu prüfen
+- Den Arm über dem Kopf des Patienten fixieren
+> Eigenmächtiges Einrenken kann Gefäße, Nerven und Knochen schädigen.
+
+? Wo legen Sie ein Tourniquet an einer Extremität gezielt an?
++ Etwa 5 bis 7 cm körpernah der Wunde, nicht über einem Gelenk
+- Direkt auf der Wunde, damit der Druck genau an der Stelle wirkt
+- Etwa 5 bis 7 cm körperfern der Wunde, nicht über einem Gelenk
+- Immer genau über dem nächsten körpernah gelegenen Gelenk
+> Das entspricht etwa einer Handbreit. Ist die Blutungsquelle nicht erkennbar oder die Lage gefährlich, wird möglichst weit körpernah angelegt.
+
+? Die Blutung steht trotz korrekt festgezogenem Tourniquet nicht. Was tun Sie?
++ Ein zweites Tourniquet körpernah daneben anlegen
+- Das erste lösen und zehn Minuten später neu anlegen
+- Den Knebel lockern, damit sich der Druck verteilt
+- Ein zweites Tourniquet körperfern der Wunde anlegen
+> Zuvor wird geprüft, ob das erste wirklich fest sitzt.
+
+? Wann darf ein korrekt angelegtes Tourniquet in der Regel wieder geöffnet werden?
++ Erst unter ärztlicher bzw. klinischer Kontrolle
+- Alle 10 Minuten zur Durchblutung des Gewebes
+- Sobald der Patient über Schmerzen klagt
+- Sobald die Haut unterhalb blass geworden ist
+> Die Anlagezeit wird notiert und bei der Übergabe genannt. Schmerzen sind zu erwarten.
+
+? Wo wird eine Beckenschlinge angelegt?
++ Auf Höhe der großen Rollhügel (Trochanteren)
+- Auf Höhe des Bauchnabels über den Lendenwirbeln
+- Über den unteren Rippen am Brustkorbrand
+- In der Mitte der beiden Oberschenkel
+> Eine zu hoch angelegte Schlinge wirkt nicht und kann schaden.
+
+? Warum ist eine instabile Beckenfraktur so gefährlich?
++ Es kann unbemerkt sehr viel Blut in den Körper verloren gehen
+- Es kommt regelmäßig sofort zu einem Atemstillstand
+- Die Körpertemperatur steigt innerhalb weniger Minuten stark an
+- Der Blutzucker fällt durch den Knochenbruch gefährlich ab
+> Die Stabilität wird, wenn überhaupt, nur einmal vorsichtig geprüft.
+
+? Womit muss bei einem geschlossenen Oberschenkelschaftbruch gerechnet werden?
++ Mit einem Blutverlust bis etwa 2 Liter
+- Mit einem Blutverlust bis höchstens 100 ml
+- Mit einem Blutverlust bis höchstens 300 ml
+- Mit keinem nennenswerten Blutverlust
+> Deshalb kann allein dieser Bruch einen Volumenmangelschock verursachen.
+
+? Ein Messer steckt im Brustkorb eines Patienten. Was tun Sie?
++ Messer belassen und gegen Bewegung sichern
+- Messer zügig herausziehen und die Wunde abdecken
+- Messer kürzen, indem Sie den Griff abbrechen
+- Messer leicht drehen, um die Tiefe zu prüfen
+> Der Fremdkörper kann eine Blutung abdichten. Entfernt wird er in der Klinik.
+
+? Welche Befunde passen am besten zu einem Spannungspneumothorax?
++ Atemnot, einseitig fehlendes Atemgeräusch, Blutdruckabfall
+- Husten, beidseitiges Giemen, hoher Blutdruck und Niesen
+- Sodbrennen, beidseits normales Atemgeräusch, Völlegefühl
+- Schluckauf, warme Haut, langsame und ruhige Atmung
+> Gestaute Halsvenen können hinzukommen. Er muss sofort entlastet werden, daher umgehend Notarzt bzw. Notfallsanitäter.
+
+? Was ist bei einer offenen, „saugenden“ Brustkorbwunde richtig?
++ Offen lassen oder mit einem Ventil-Chest-Seal versorgen
+- Sofort mit allseitig dichtem Klebeverband verschließen
+- Mit einer Kompresse tief in die Öffnung austamponieren
+- Mit einem straffen Druckverband rund um den Brustkorb wickeln
+> Ein dichter Verschluss kann einen Spannungspneumothorax erzeugen. Verschlechtert sich die Atmung, wird der Verband gelöst.
+
+? Was weist auf einen instabilen Thorax hin?
++ Paradoxe Bewegung eines Brustwandabschnitts
+- Gleichmäßiges Heben beider Brustkorbhälften
+- Verstärkte Bauchatmung im tiefen Schlaf
+- Gelegentliches Seufzen beim Sprechen
+> Der betroffene Abschnitt zieht sich beim Einatmen ein und wölbt sich beim Ausatmen vor.
+
+? Welche Kombination spricht nach einem Wirbelsäulentrauma für einen neurogenen Schock?
++ Niedriger Blutdruck, langsamer Puls, warme Haut
+- Hoher Blutdruck, schneller Puls, kalte Haut
+- Niedriger Blutdruck, schneller Puls, kalte Haut
+- Hoher Blutdruck, langsamer Puls, blasse Haut
+> Durch den Ausfall des Sympathikus weiten sich die Gefäße und die Herzfrequenz steigt nicht an.
+
+? Wie bewahren Sie ein abgetrenntes Fingerglied (Amputat) richtig auf?
++ Trocken steril verpackt, in einem zweiten Beutel gekühlt
+- Direkt auf Eiswürfeln liegend in einem offenen Beutel
+- Gereinigt und in kaltes Leitungswasser vollständig eingelegt
+- In Desinfektionsmittel getränkt bei Zimmertemperatur
+> Das Amputat darf weder nass werden noch gefrieren. Es wird nicht gereinigt und mit Name und Zeit beschriftet.
+
+? Was ist ein typisches Frühzeichen eines Kompartmentsyndroms?
++ Starker Schmerz, der nicht zur Verletzung zu passen scheint
+- Völlig schmerzfreie, weiche Muskulatur am betroffenen Glied
+- Sofortiger Verlust des Pulses an beiden Armen
+- Juckende Quaddeln auf der gesamten Körperhaut
+> Hinzu kommen pralle Schwellung und Dehnungsschmerz. Ein tastbarer Puls schließt das Syndrom nicht aus.
+
+? Was bezeichnet man als Polytrauma?
++ Mehrere Verletzungen, die zusammen oder einzeln lebensbedrohlich sind
+- Mehrere oberflächliche Schürfwunden an Armen und Beinen
+- Jeden Knochenbruch, der operativ versorgt werden muss
+- Jeden Verkehrsunfall mit mehr als einem beteiligten Fahrzeug
+> Polytraumatisierte Patienten gehören zügig in ein geeignetes Traumazentrum.
+
+?? Bei welchen Befunden melden Sie einen Unfallverletzten für den Schockraum an?
++ Systolischer Blutdruck unter 90 mmHg
++ Instabiler Brustkorb
++ Stichverletzung am Rumpf
+- Isolierte Verstauchung des Sprunggelenks
+- Oberflächliche Schürfwunden an beiden Knien
+> Weitere Kriterien sind zum Beispiel gestörte Atmung, Bewusstseinsstörung, Querschnittslähmung, instabiles Becken und Amputationen oberhalb von Hand oder Fuß.
+
+?? Welche Maßnahmen dienen der Kontrolle einer lebensbedrohlichen äußeren Blutung?
++ Direkter manueller Druck auf die Wunde
++ Tourniquet an Arm oder Bein
++ Austamponieren tiefer Wunden mit Hämostyptikum
+- Abbinden mit einer dünnen Schnur
+- Kaltes Wasser über die Wunde laufen lassen
+> Dazu gehört auch der Druckverband. Dünnes Material schneidet ein und stillt die Blutung nicht zuverlässig.
+
+?? Welche Hilfsmittel eignen sich zur Rettung oder Ruhigstellung bei Verdacht auf Wirbelsäulenverletzung?
++ Schaufeltrage
++ Vakuummatratze
++ Spineboard
+- Tragetuch
+- Tragestuhl
+> Das Spineboard dient vor allem der Rettung; für den Transport ist die Vakuummatratze vorzuziehen.
+
+?? Welche Befunde können auf eine Verletzung des Rückenmarks hinweisen?
++ Gefühlsstörungen in den Beinen
++ Unfähigkeit, die Füße zu bewegen
++ Unkontrollierter Abgang von Urin
+- Juckreiz hinter beiden Ohren
+- Seitengleich kräftiger Händedruck und Fußdruck
+> Motorik und Sensibilität werden an allen Extremitäten geprüft und im Verlauf wiederholt.
+
+?? Welche Faktoren bilden beim schwer Verletzten die sogenannte „tödliche Trias“?
++ Unterkühlung
++ Übersäuerung (Azidose)
++ Gerinnungsstörung
+- Überzuckerung
+- Bluthochdruck
+> Deshalb ist der Wärmeerhalt beim Trauma eine wichtige Maßnahme.
+
+?? Welche Aussagen zur Versorgung eines kritischen Traumapatienten sind richtig?
++ Die Versorgungszeit vor Ort wird kurz gehalten
++ Die Zielklinik wird frühzeitig vorangemeldet
++ Die Untersuchung erfolgt nach dem cABCDE-Schema
+- Jede kleine Wunde wird vor dem Transport verbunden
+- Eine vollständige Anamnese geht der Blutstillung vor
+> Bei kritischen Patienten gilt „Load, go and treat“ nach Sicherung der lebenswichtigen Funktionen.
+
+T Nennen Sie drei sichere Frakturzeichen. | 3
+= Fehlstellung | fehlstell | achsabw | achsfehl | achsenabw | deformi
+= Abnorme Beweglichkeit | abnorm | unnatürliche beweg | falsche beweg | falschbeweg | unphysiolog
+= Knochenreiben | krepit | knochenreib | reib
+= Sichtbare Knochenenden | sichtbar | offene fraktur | offener bruch | knochenende | knochenteil | herausrag
+> Fehlen diese Zeichen, ist ein Bruch trotzdem nicht ausgeschlossen.
+
+T Nennen Sie vier unsichere Zeichen einer Knochenverletzung. | 4
+= Schmerz | schmerz
+= Schwellung | schwell
+= Bluterguss | bluterg | hämatom
+= Funktionseinschränkung | funktion | bewegungseinschr | eingeschränkt | einschränk
+= Schonhaltung | schonhalt
+= Rötung oder Überwärmung | rötung | überwärm | warm
+> Diese Zeichen kommen auch bei Prellungen und Verstauchungen vor.
+
+T Wofür steht die PECH-Regel? Nennen Sie die vier Maßnahmen. | 4
+= Pause | pause | ruhe
+= Eis (Kühlen) | eis | kühl
+= Compression | compress | kompress | druckverb
+= Hochlagern | hoch
+> Sie gilt für die Erstversorgung von Prellungen und Verstauchungen.
+
+T Sie legen ein Tourniquet an. Nennen Sie drei Dinge, auf die Sie achten. | 3
+= Nicht über Gelenken anlegen | gelenk
+= Körpernah der Wunde | körpernah | proximal | oberhalb
+= Festziehen, bis die Blutung steht | festzieh | blutung steht | stillstand | steht
+= Knebel sichern | sicher | knebel | fixier
+= Anlagezeit notieren | zeit | uhr
+= Nicht mehr lockern | locker | lösen | öffnen
+= Nicht über Gegenständen in der Kleidung anlegen | gegenstand | gegenständ | tasche | kleidung
+> Ein zu locker angelegtes Tourniquet kann die Blutung sogar verstärken.
+
+T Nennen Sie drei Körperbereiche bzw. Räume, in die ein Verletzter große Blutmengen verlieren kann, ohne dass dies von außen sichtbar ist. | 3
+= Brustkorb | brust | thorax
+= Bauchraum | bauch | abdom
+= Becken | becken
+= Oberschenkel | oberschenk | femur
+> Diese Regionen werden bei „C“ gezielt untersucht.
+
+T Nennen Sie drei Zeichen eines Spannungspneumothorax. | 3
+= Zunehmende Atemnot | atemnot | dyspn | luftnot
+= Einseitig fehlendes Atemgeräusch | atemgeräusch
+= Gestaute Halsvenen | halsven
+= Blutdruckabfall | hypoton | hypotens | blutdruckabf | niedriger blutdr | blutdruck niedrig | blutdruck fällt | blutdruck sinkt | schock
+= Schneller Puls | tachyk | schneller puls | hoher puls | erhöhter puls | puls schnell | puls erhöht | puls steigt | hohe herzfreq | herzras
+= Zyanose | zyano | blau
+= Einseitig fehlende Brustkorbbewegung | brustkorb | thoraxbeweg | asymm | nachschlepp
+> Die Zeichen müssen nicht alle vorhanden sein.
+
+T Ein Finger wurde abgetrennt. Beschreiben Sie in Stichpunkten die richtige Versorgung des Amputats. | 3
+= Trocken und steril verpacken | steril | trocken
+= In zweitem, dichtem Beutel | beutel
+= Kühlen | kühl | eiswasser
+= Nicht reinigen | reinig | säuber | wasch
+= Mit Name und Uhrzeit beschriften | beschrift | name | uhr | zeit
+> Der Stumpf wird parallel versorgt, die Blutstillung geht vor.
+
+T Nennen Sie drei Maßnahmen, mit denen Sie bei Verdacht auf eine Wirbelsäulenverletzung unnötige Bewegungen vermeiden. | 3
+= Kopf manuell in Neutralposition stabilisieren | manuell | inline | in line | kopf halten | kopf fix | kopf stabil | neutral
+= Halsorthese anlegen | orthese | zervikalst | cervicalst | stifneck | hws schiene | halskrause
+= Mit Schaufeltrage oder Spineboard umlagern | schaufeltrage | spineboard
+= Auf der Vakuummatratze lagern | vakuum
+= Achsengerecht im Team drehen und umlagern | achsengerecht | en bloc | log roll | logroll | im team | achsgerecht
+= Patienten anweisen, sich nicht zu bewegen | nicht zu bewegen | nicht bewegen | aufklär | anweis | still liegen
+> Bei lebensbedrohlichen Problemen hat die schnelle Rettung Vorrang vor der vollständigen Bewegungseinschränkung.
+
+T Nennen Sie vier Wundarten nach ihrer Entstehung. | 4
+= Schürfwunde | schürf
+= Schnittwunde | schnitt
+= Stichwunde | stich
+= Risswunde bzw. Platzwunde | riss | platz
+= Quetschwunde | quetsch
+= Bisswunde | biss
+= Schusswunde | schuss
+= Ablederung (Décollement) | ablederung | decollement
+= Verbrennung oder Verätzung | verbrenn | brandwunde | verätz | erfrier
+> Stich- und Schusswunden wirken außen oft klein, können innen aber lebenswichtige Organe verletzt haben.
+
+T Nennen Sie die fünf Abschnitte der Wirbelsäule. | 5
+= Halswirbelsäule | hals | hws | zervik
+= Brustwirbelsäule | brust | bws | thorak
+= Lendenwirbelsäule | lende | lws | lumbal
+= Kreuzbein | kreuz | sakr
+= Steißbein | steiß | kokzy
+> Kreuz- und Steißbein bestehen aus verschmolzenen Wirbeln.
+
+T Welche Aufgaben erfüllt das Skelett? Nennen Sie drei. | 3
+= Stützfunktion | stütz | halt | form | stabil
+= Schutz der Organe | schutz | schütz
+= Bewegung | beweg | fortbeweg
+= Blutbildung | blutbild | knochenmark
+= Mineralspeicher | speicher | kalzium | calcium | mineral
+> Zusammen mit Muskeln, Sehnen und Bändern bildet es den Bewegungsapparat.

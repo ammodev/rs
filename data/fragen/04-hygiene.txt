@@ -1,0 +1,274 @@
+# hygiene | Hygiene & Infektionen | Desinfektion, Übertragungswege, Schutzausrüstung, Infektionstransport | A6, C10
+
+? Wie lange beträgt die übliche Einwirkzeit bei der hygienischen Händedesinfektion?
++ Etwa 30 Sekunden
+- Etwa 3 Sekunden
+- Etwa 5 Minuten
+- Etwa 10 Minuten
+> Die Hände bleiben während der gesamten Einwirkzeit feucht. Bei einzelnen Präparaten oder Erregern gelten längere Herstellerangaben.
+
+? Was ist die wichtigste Einzelmaßnahme zur Verhütung nosokomialer Infektionen?
++ Die konsequente Händedesinfektion
+- Das tägliche Lüften der Fahrzeuge
+- Das ständige Tragen von Handschuhen
+- Die vorbeugende Gabe von Antibiotika
+> Die meisten Erreger werden über die Hände weitergegeben. Handschuhe ersetzen die Desinfektion nicht.
+
+? Was versteht man unter einer nosokomialen Infektion?
++ Eine Infektion im Zusammenhang mit einer medizinischen Maßnahme
+- Eine Infektion, die ausschließlich durch Tiere übertragen wird
+- Eine Infektion, die bereits seit der Geburt des Menschen besteht
+- Eine Infektion, die ohne jeden Erreger im Körper entsteht
+> Die Infektion war zu Beginn der Behandlung weder vorhanden noch in der Inkubation.
+
+? Was bedeutet Inkubationszeit?
++ Zeit von der Ansteckung bis zu den ersten Symptomen
+- Zeit von den ersten Symptomen bis zur Genesung
+- Zeit, in der ein Desinfektionsmittel wirken muss
+- Zeit, in der ein Patient isoliert werden muss
+> Manche Patienten sind schon in dieser Zeit ansteckend.
+
+? Was ist das Ziel einer Desinfektion?
++ Erreger so weit verringern, dass keine Infektion mehr ausgeht
+- Sämtliche Mikroorganismen einschließlich aller Sporen abtöten
+- Ausschließlich sichtbaren Schmutz von Oberflächen entfernen
+- Erreger lediglich am weiteren Wachstum im Körper hindern
+> Die vollständige Abtötung oder Inaktivierung aller vermehrungsfähigen Mikroorganismen heißt Sterilisation.
+
+? Wie werden patientennahe Flächen im Rettungswagen in der Regel desinfiziert?
++ Durch Wischdesinfektion mit geprüftem Mittel
+- Durch Sprühdesinfektion aus etwa einem Meter
+- Durch Abwischen mit klarem, warmem Wasser
+- Durch längeres Lüften bei offenen Türen
+> Beim Wischen wird die Fläche vollständig benetzt. Sprühen wirkt lückenhaft und belastet die Atemwege.
+
+? Was legt ein Hygieneplan fest?
++ Was, wann, womit, wie und von wem gereinigt und desinfiziert wird
+- Welche Patienten von welcher Klinik aufgenommen werden dürfen
+- Wie die Dienstzeiten der Besatzungen im Monat verteilt werden
+- Welche Medikamente bei Infektionskrankheiten verabreicht werden
+> Der Plan ist verbindlich und muss für alle Mitarbeitenden zugänglich sein.
+
+? Welche Technische Regel beschreibt den Schutz vor Biostoffen im Gesundheitswesen?
++ TRBA 250
+- DIN 14011
+- FwDV 100
+- DIN EN 1789
+> Die TRBA 250 konkretisiert die Biostoffverordnung. DIN EN 1789 betrifft Krankenkraftwagen.
+
+? Wohin gehört eine benutzte Kanüle?
++ Sofort in einen durchstichsicheren Abwurfbehälter
+- Mit aufgesteckter Schutzkappe zurück in den Rucksack
+- In den Müllbeutel am Tragentisch zum übrigen Abfall
+- In eine Nierenschale zur Entsorgung nach dem Einsatz
+> Kanülen werden nicht in die Schutzkappe zurückgesteckt (Recapping-Verbot).
+
+? Sie stechen sich an einer gebrauchten Kanüle. Was tun Sie zuerst?
++ Wunde mit Antiseptikum spülen
+- Pflaster aufkleben und weiterarbeiten
+- Bis Dienstende abwarten und beobachten
+- Einsatzstelle mit Flächenmittel besprühen
+> Danach folgen sofort D-Arzt, Meldung, Dokumentation und Blutuntersuchungen. Eine HIV-Prophylaxe wirkt am besten, wenn sie möglichst innerhalb von 2 Stunden beginnt.
+
+? Gegen welche durch Blut übertragbare Infektion gibt es eine wirksame Impfung?
++ Hepatitis B
+- Hepatitis C
+- HIV
+- Syphilis
+> Die Hepatitis-B-Impfung wird Beschäftigten im Rettungsdienst vom Arbeitgeber angeboten.
+
+? Wie wird Tuberkulose hauptsächlich übertragen?
++ Über Aerosole aus den Atemwegen
+- Über verunreinigtes Trinkwasser
+- Über Stiche blutsaugender Insekten
+- Über intakte Haut beim Händedruck
+> Besonders ansteckend ist die offene Lungentuberkulose.
+
+? Welchen Atemschutz tragen Sie beim Transport eines Patienten mit offener Lungentuberkulose?
++ Mindestens eine FFP2-Maske
+- Nur ein Gesichtsschild
+- Keinen, Handschuhe genügen
+- Eine FFP2-Maske nur beim Fahrer
+> Der Patient trägt, wenn sein Zustand es zulässt, einen Mund-Nasen-Schutz.
+
+? Ein Patient hat eine Clostridioides-difficile-Infektion. Was müssen Sie bei der Händehygiene beachten?
++ Nach dem Desinfizieren zusätzlich die Hände waschen
+- Die Hände ausschließlich mit Alkohol desinfizieren
+- Die Handschuhe desinfizieren und weiterverwenden
+- Die Hände nur an der Luft gründlich trocknen lassen
+> Alkohol wirkt nicht gegen Sporen. Das Waschen entfernt sie mechanisch, für Flächen braucht es sporizide Mittel.
+
+? Ein Patient hat plötzliches Erbrechen und Durchfall, in seinem Heim sind viele Bewohner betroffen. Welcher Erreger ist besonders naheliegend?
++ Norovirus
+- Hepatitis C
+- Tetanusbakterium
+- HI-Virus
+> Noroviren sind hochansteckend. Nötig sind Schutzkittel, Handschuhe, Mund-Nasen-Schutz und ein viruzid wirksames Mittel.
+
+? Wie wird MRSA vor allem übertragen?
++ Durch direkten und indirekten Kontakt, besonders über Hände
+- Durch Stiche von Zecken in Waldgebieten und hohem Gras
+- Durch verdorbene Lebensmittel und verunreinigtes Wasser
+- Ausschließlich durch die Übertragung von Blutkonserven
+> Bei Besiedlung des Nasen-Rachen-Raums trägt der Patient möglichst einen Mund-Nasen-Schutz.
+
+? Wofür steht die Abkürzung MRSA?
++ Methicillin-resistenter Staphylococcus aureus
+- Multiresistenter Streptococcus der Atemwege
+- Meldepflichtige respiratorische Staphylokokken-Art
+- Mikrobiell resistente Salmonellen und Amöben
+> MRSA ist gegen Beta-Laktam-Antibiotika weitgehend unempfindlich.
+
+? Ein Patient hat hohes Fieber, Nackensteifigkeit und punktförmige Hauteinblutungen. Woran müssen Sie denken?
++ Meningokokken-Erkrankung
+- Allergischer Hautausschlag
+- Harmloser Sonnenstich
+- Chronische Hepatitis C
+> Lebensgefahr und Tröpfcheninfektion: Mund-Nasen-Schutz verwenden, Notarzt nachfordern. Enge Kontaktpersonen erhalten eine Antibiotikaprophylaxe.
+
+? Was geschieht bei einer aktiven Immunisierung?
++ Der Körper bildet selbst Antikörper und Gedächtniszellen
+- Der Körper erhält fertige Antikörper von einem Spender
+- Der Körper wird mit einem Antibiotikum vorbeugend geschützt
+- Der Körper verliert seine angeborene unspezifische Abwehr
+> Die passive Immunisierung wirkt sofort, aber nur vorübergehend.
+
+? Welche Zellen bilden Antikörper?
++ Plasmazellen (aus B-Lymphozyten)
+- Rote Blutkörperchen (Erythrozyten)
+- Blutplättchen (Thrombozyten)
+- Knorpelzellen (Chondrozyten)
+> Antikörper gehören zur spezifischen Abwehr.
+
+?? Gegen welche Viren wirkt ein Händedesinfektionsmittel mit dem Wirkbereich „begrenzt viruzid“?
++ Influenzaviren
++ Hepatitis-B-Virus
++ HI-Virus
+- Noroviren
+- Adenoviren
+> „Begrenzt viruzid“ umfasst nur behüllte Viren. Für unbehüllte wie Noro- und Adenoviren braucht es Mittel mit „begrenzt viruzid PLUS“ oder „viruzid“.
+
+?? Welche Regeln gelten für das Tragen von Einmalhandschuhen?
++ Zwischen zwei Patienten werden sie gewechselt
++ Nach dem Ausziehen werden die Hände desinfiziert
++ Kontaminierte Handschuhe berühren keine sauberen Flächen
+- Sie ersetzen die Händedesinfektion vollständig
+- Sie werden während der gesamten Schicht getragen
+> Handschuhe können unbemerkt undicht sein, außerdem werden die Hände beim Ausziehen leicht verunreinigt.
+
+?? Welche Infektionen werden typischerweise durch Blut übertragen?
++ Hepatitis B
++ Hepatitis C
++ HIV
+- Norovirus-Infektion
+- Masern
+> Masern werden über die Luft, Noroviren vor allem fäkal-oral und über Aerosole beim Erbrechen übertragen.
+
+?? Welche Aussagen zur unspezifischen (angeborenen) Abwehr sind richtig?
++ Haut und Schleimhäute dienen als Barriere
++ Fresszellen nehmen eingedrungene Erreger auf
++ Die Magensäure tötet viele Erreger ab
+- Sie beruht auf gezielt gebildeten Antikörpern
+- Sie entsteht erst durch eine Schutzimpfung
+> Antikörper und Gedächtniszellen gehören zur spezifischen, erworbenen Abwehr.
+
+?? Was gehört vor dem Infektionstransport zur richtigen Vorbereitung?
++ Erreger und Übertragungsweg erfragen
++ Nicht benötigtes Material aus dem Patientenbereich räumen oder schützen
++ Die Zielklinik vorab über die Infektion informieren
+- Die Fenster zwischen Patienten- und Fahrerraum dauerhaft öffnen
+- Auf eine Dokumentation der Infektion verzichten
+> Nach dem Transport folgt die Desinfektion nach Hygieneplan.
+
+?? Welche Maßnahmen schützen Einsatzkräfte vor Nadelstichverletzungen?
++ Instrumente mit integriertem Sicherheitsmechanismus verwenden
++ Abwurfbehälter in Reichweite stellen
++ Abwurfbehälter nicht überfüllen
+- Gebrauchte Kanülen von Hand in die Schutzkappe zurückstecken
+- Kanülen vor dem Entsorgen verbiegen
+> Die TRBA 250 verlangt im Rettungsdienst den Einsatz von Kanülen und Instrumenten mit Sicherheitsmechanismus.
+
+T Nennen Sie drei Übertragungswege von Krankheitserregern. | 3
+= Kontaktübertragung (direkt oder indirekt) | kontakt | schmier
+= Tröpfchenübertragung | tröpfchen
+= Übertragung über die Luft (Aerosole) | aerosol | luft | aerogen
+= Übertragung über Blut (parenteral) | blut | parenteral | stich
+= Fäkal-orale Übertragung | fäkal | oral | stuhl | lebensmittel | wasser
+= Übertragung durch Vektoren wie Zecken oder Mücken | vektor | zecke | insekt | mücke
+> Je nach Übertragungsweg richtet sich die Schutzausrüstung.
+
+T Nennen Sie vier der 5 Momente der Händedesinfektion. | 4
+= Vor Patientenkontakt | vor patient | vor dem patient | vor kontakt | vor direktem
+= Vor aseptischen Tätigkeiten | asept | steril | invasiv
+= Nach Kontakt mit potenziell infektiösem Material | material | körperflüssig | blut | sekret
+= Nach Patientenkontakt | nach patientenk | nach patientenb | nach dem patient | nach kontakt mit dem patienten | nach kontakt zum patienten | nach direktem
+= Nach Kontakt mit der Patientenumgebung | umgebung | umfeld
+> Die Einteilung stammt von der WHO.
+
+T Nennen Sie vier Bestandteile der persönlichen Schutzausrüstung gegen Infektionen. | 4
+= Einmalhandschuhe | handschuh
+= Schutzkittel oder Schutzanzug | kittel | schutzanzug | overall | schürze
+= Mund-Nasen-Schutz | mund | mns
+= Atemschutzmaske (FFP2/FFP3) | ffp | atemschutz
+= Schutzbrille oder Visier | brille | visier | gesichtsschild
+= Haarschutz | haube | haar
+> Die Auswahl richtet sich nach Erreger und Tätigkeit.
+
+T Was ist der Unterschied zwischen Desinfektion und Sterilisation? | 2
+= Desinfektion verringert Erreger so weit, dass keine Infektion mehr ausgeht | verring | vermind | reduz | nicht mehr ansteck | keine infektion | nicht mehr infiz
+= Sterilisation macht frei von allen vermehrungsfähigen Mikroorganismen einschließlich Sporen | alle keime | alle erreger | alle mikro | alle bakterien | aller | abtötung all | sämtlich | sporen | keimfrei | keimfreiheit | vollständig
+> Sterilgut ist zum Beispiel jede Infusionskanüle.
+
+T Nennen Sie vier Punkte, die ein Desinfektionsplan im Einzelnen festlegt. | 4
+= Zu desinfizierendes Objekt | objekt | gegenstand | fläche | was
+= Zeitpunkt oder Häufigkeit | zeitpunkt | häufig | wann
+= Desinfektionsmittel | mittel | präparat | womit
+= Konzentration und Einwirkzeit | konzentrat | einwirk | dosier
+= Verfahren der Anwendung | verfahren | wisch | wie
+= Zuständige Person | zuständig | verantwort | person | wer
+> Der Plan hängt gut sichtbar aus oder ist im Fahrzeug hinterlegt.
+
+T Nennen Sie drei Maßnahmen nach einer Nadelstichverletzung. | 3
+= Wunde spülen und antiseptisch behandeln | spül | auswasch | antisept | desinfi | bluten lassen | ausbluten
+= D-Arzt aufsuchen | d-arzt | durchgangsarzt | arzt | betriebsarzt
+= Verletzung melden und dokumentieren | meld | dokument | verbandbuch | unfallanzeige
+= Blutuntersuchung bei sich und dem Indexpatienten | blutentnahme | blutabnahme | blutunters | bluttest | serolog | indexpatient | antikörper
+= Postexpositionsprophylaxe prüfen | prophylaxe | pep
+> Die Meldung sichert auch den Anspruch bei der Unfallversicherung.
+
+T Was unterscheidet eine Kolonisation von einer Infektion? | 2
+= Bei der Kolonisation siedeln Erreger ohne Krankheitszeichen | ohne symptom | ohne krankheit | ohne erkrank | ohne anzeichen | ohne beschwerden | keine symptom | keine beschwerden | keine krankheit | nicht krank | symptomlos | symptomfrei | besiedel
+= Bei der Infektion dringen Erreger ein, vermehren sich und lösen eine Reaktion aus | eindring | dringen | reaktion | entzünd | mit symptom | mit krankheit | mit erkrank | zur erkrank | zu einer erkrank | erkrankt | krank macht | vermehr
+> Auch besiedelte Personen können Erreger weitergeben.
+
+T Nennen Sie drei Impfungen, die für Personal im Rettungsdienst empfohlen sind. | 3
+= Hepatitis B | hepatitis b | hepatitis a und b | hepatitis a b | hepatitis a + b | hep b
+= Hepatitis A | hepatitis a | hepatitis b und a | hep a
+= Masern, Mumps, Röteln | masern | mumps | röteln | mmr
+= Varizellen | varizell | windpocken
+= Pertussis | pertussis | keuchhusten
+= Influenza | influenza | grippe
+= Tetanus und Diphtherie | tetanus | diphtherie
+= Poliomyelitis | polio | kinderlähm
+= COVID-19 | covid | corona
+> Maßgeblich sind die STIKO-Empfehlungen und die arbeitsmedizinische Vorsorge.
+
+T Nennen Sie drei Gruppen von Krankheitserregern. | 3
+= Bakterien | bakteri
+= Viren | viren | virus
+= Pilze | pilz
+= Parasiten (Protozoen, Würmer) | parasit | protozo | würmer | wurm
+= Prionen | prion
+> Antibiotika wirken nur gegen Bakterien.
+
+T Nennen Sie drei klassische Zeichen einer lokalen Entzündung. | 3
+= Rötung | rötung | rubor | rot
+= Schwellung | schwell | tumor
+= Überwärmung | wärm | calor | heiß
+= Schmerz | schmerz | dolor
+= Eingeschränkte Funktion | funktion
+> Allgemeine Zeichen sind zum Beispiel Fieber und Abgeschlagenheit.
+
+T Welches Gesetz regelt in Deutschland die Meldepflicht für bestimmte Infektionskrankheiten? | 1
+= Infektionsschutzgesetz (IfSG) | infektionsschutz | ifsg
+> Die §§ 6 und 7 nennen meldepflichtige Krankheiten und Erregernachweise.

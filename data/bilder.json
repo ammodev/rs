@@ -1,0 +1,1302 @@
+[
+ {
+  "datei": "herz.svg",
+  "thema": "herz",
+  "frage": "Beschriften Sie das Herz im Längsschnitt (Ansicht von vorn).",
+  "erklaerung": "Die rechte Herzhälfte pumpt sauerstoffarmes Blut in die Lunge, die linke sauerstoffreiches Blut in den Körper. Von vorn betrachtet liegt die rechte Herzhälfte des Patienten auf der linken Bildseite.",
+  "breite": 720,
+  "hoehe": 680,
+  "marker": [
+   {
+    "label": "Obere Hohlvene",
+    "x": 90,
+    "y": 80,
+    "zx": 228,
+    "zy": 135
+   },
+   {
+    "label": "Rechter Vorhof",
+    "x": 60,
+    "y": 330,
+    "zx": 230,
+    "zy": 350
+   },
+   {
+    "label": "Trikuspidalklappe",
+    "x": 60,
+    "y": 450,
+    "zx": 283,
+    "zy": 402
+   },
+   {
+    "label": "Rechte Herzkammer",
+    "x": 110,
+    "y": 570,
+    "zx": 325,
+    "zy": 480
+   },
+   {
+    "label": "Aorta",
+    "x": 560,
+    "y": 60,
+    "zx": 390,
+    "zy": 92
+   },
+   {
+    "label": "Lungenarterie",
+    "x": 650,
+    "y": 140,
+    "zx": 490,
+    "zy": 187
+   },
+   {
+    "label": "Linker Vorhof",
+    "x": 660,
+    "y": 290,
+    "zx": 475,
+    "zy": 310
+   },
+   {
+    "label": "Mitralklappe",
+    "x": 660,
+    "y": 380,
+    "zx": 487,
+    "zy": 376
+   },
+   {
+    "label": "Linke Herzkammer",
+    "x": 655,
+    "y": 480,
+    "zx": 465,
+    "zy": 470
+   },
+   {
+    "label": "Herzscheidewand",
+    "x": 560,
+    "y": 640,
+    "zx": 401,
+    "zy": 495
+   }
+  ],
+  "ablenker": [
+   "Pfortader",
+   "Milzvene"
+  ]
+ },
+ {
+  "datei": "ekg-kurve.svg",
+  "thema": "herz",
+  "frage": "Beschriften Sie die Abschnitte der normalen EKG-Kurve.",
+  "erklaerung": "P-Welle = Erregung der Vorhöfe, QRS-Komplex = Erregung der Kammern, T-Welle = Erregungsrückbildung der Kammern. Die PQ-Zeit reicht vom Beginn der P-Welle bis zum Beginn des QRS-Komplexes.",
+  "breite": 800,
+  "hoehe": 580,
+  "marker": [
+   {
+    "label": "P-Welle",
+    "x": 175,
+    "y": 190,
+    "zx": 175,
+    "zy": 262
+   },
+   {
+    "label": "R-Zacke",
+    "x": 420,
+    "y": 45,
+    "zx": 340,
+    "zy": 102
+   },
+   {
+    "label": "Q-Zacke",
+    "x": 240,
+    "y": 190,
+    "zx": 306,
+    "zy": 326
+   },
+   {
+    "label": "S-Zacke",
+    "x": 455,
+    "y": 150,
+    "zx": 367,
+    "zy": 360
+   },
+   {
+    "label": "ST-Strecke",
+    "x": 480,
+    "y": 215,
+    "zx": 415,
+    "zy": 300
+   },
+   {
+    "label": "T-Welle",
+    "x": 560,
+    "y": 160,
+    "zx": 540,
+    "zy": 228
+   },
+   {
+    "label": "PQ-Zeit",
+    "x": 150,
+    "y": 515,
+    "zx": 215,
+    "zy": 400
+   },
+   {
+    "label": "QRS-Komplex",
+    "x": 340,
+    "y": 525,
+    "zx": 340,
+    "zy": 400
+   },
+   {
+    "label": "QT-Zeit",
+    "x": 560,
+    "y": 525,
+    "zx": 520,
+    "zy": 440
+   }
+  ],
+  "ablenker": [
+   "U-Welle"
+  ]
+ },
+ {
+  "datei": "ekg-extremitaeten.svg",
+  "thema": "herz",
+  "frage": "Welche Farbe hat die Elektrode an welcher Extremität? Beschriften Sie die vier Extremitätenableitungen (Patient von vorn gesehen).",
+  "erklaerung": "Ampelschema: Rot am rechten Arm, Gelb am linken Arm, Grün am linken Bein, Schwarz am rechten Bein. Achtung: Rechts und links gelten aus Sicht des Patienten.",
+  "breite": 560,
+  "hoehe": 720,
+  "marker": [
+   {
+    "label": "Rot",
+    "x": 60,
+    "y": 300,
+    "zx": 164,
+    "zy": 350
+   },
+   {
+    "label": "Gelb",
+    "x": 500,
+    "y": 300,
+    "zx": 396,
+    "zy": 350
+   },
+   {
+    "label": "Schwarz",
+    "x": 110,
+    "y": 570,
+    "zx": 245,
+    "zy": 595
+   },
+   {
+    "label": "Grün",
+    "x": 450,
+    "y": 570,
+    "zx": 315,
+    "zy": 595
+   }
+  ],
+  "ablenker": [
+   "Weiß",
+   "Blau"
+  ]
+ },
+ {
+  "datei": "ekg-brustwand.svg",
+  "thema": "herz",
+  "frage": "Beschriften Sie die Positionen der Brustwandelektroden (Ansicht von vorn).",
+  "erklaerung": "V1 und V2 liegen im 4. ICR rechts und links am Brustbein, V4 im 5. ICR in der Medioklavikularlinie, V3 dazwischen. V5 und V6 folgen auf Höhe von V4 in der vorderen und mittleren Axillarlinie.",
+  "breite": 660,
+  "hoehe": 560,
+  "marker": [
+   {
+    "label": "V4",
+    "x": 425,
+    "y": 505,
+    "zx": 425,
+    "zy": 323
+   },
+   {
+    "label": "V1",
+    "x": 200,
+    "y": 470,
+    "zx": 288,
+    "zy": 261
+   },
+   {
+    "label": "V6",
+    "x": 570,
+    "y": 465,
+    "zx": 511,
+    "zy": 323
+   },
+   {
+    "label": "V2",
+    "x": 275,
+    "y": 490,
+    "zx": 352,
+    "zy": 261
+   },
+   {
+    "label": "V5",
+    "x": 500,
+    "y": 490,
+    "zx": 472,
+    "zy": 323
+   },
+   {
+    "label": "V3",
+    "x": 350,
+    "y": 505,
+    "zx": 388.5,
+    "zy": 292
+   }
+  ],
+  "ablenker": [
+   "V7",
+   "aVR"
+  ]
+ },
+ {
+  "datei": "lunge.svg",
+  "thema": "atmung",
+  "frage": "Beschriften Sie die Lunge und die unteren Atemwege (Ansicht von vorn).",
+  "erklaerung": "Die rechte Lunge hat drei Lappen, die linke wegen der Lage des Herzens nur zwei. Der rechte Hauptbronchus verläuft steiler, deshalb gelangen Fremdkörper häufiger dorthin.",
+  "breite": 760,
+  "hoehe": 660,
+  "marker": [
+   {
+    "label": "Luftröhre",
+    "x": 520,
+    "y": 50,
+    "zx": 380,
+    "zy": 120
+   },
+   {
+    "label": "Rechter Hauptbronchus",
+    "x": 220,
+    "y": 45,
+    "zx": 338,
+    "zy": 284
+   },
+   {
+    "label": "Rechter Oberlappen",
+    "x": 70,
+    "y": 170,
+    "zx": 205,
+    "zy": 240
+   },
+   {
+    "label": "Rechter Mittellappen",
+    "x": 50,
+    "y": 350,
+    "zx": 250,
+    "zy": 410
+   },
+   {
+    "label": "Rechter Unterlappen",
+    "x": 50,
+    "y": 480,
+    "zx": 150,
+    "zy": 460
+   },
+   {
+    "label": "Linker Hauptbronchus",
+    "x": 630,
+    "y": 110,
+    "zx": 425,
+    "zy": 268
+   },
+   {
+    "label": "Linker Oberlappen",
+    "x": 700,
+    "y": 230,
+    "zx": 570,
+    "zy": 240
+   },
+   {
+    "label": "Linker Unterlappen",
+    "x": 710,
+    "y": 410,
+    "zx": 600,
+    "zy": 455
+   },
+   {
+    "label": "Zwerchfell",
+    "x": 620,
+    "y": 620,
+    "zx": 385,
+    "zy": 563
+   }
+  ],
+  "ablenker": [
+   "Speiseröhre",
+   "Kehlkopf"
+  ]
+ },
+ {
+  "datei": "atemwege.svg",
+  "thema": "atmung",
+  "frage": "Beschriften Sie die Atemwege.",
+  "erklaerung": "Zu den oberen Atemwegen gehören Nasenhöhle, Mundhöhle und Rachen, die unteren beginnen am Kehlkopf. Der Kehldeckel verschließt beim Schlucken den Kehlkopfeingang.",
+  "breite": 700,
+  "hoehe": 800,
+  "marker": [
+   {
+    "label": "Nasenhöhle",
+    "x": 90,
+    "y": 110,
+    "zx": 275,
+    "zy": 178
+   },
+   {
+    "label": "Mundhöhle",
+    "x": 80,
+    "y": 235,
+    "zx": 262,
+    "zy": 228
+   },
+   {
+    "label": "Rachen",
+    "x": 560,
+    "y": 170,
+    "zx": 365,
+    "zy": 235
+   },
+   {
+    "label": "Kehldeckel",
+    "x": 90,
+    "y": 310,
+    "zx": 338,
+    "zy": 282
+   },
+   {
+    "label": "Kehlkopf",
+    "x": 90,
+    "y": 375,
+    "zx": 332,
+    "zy": 325
+   },
+   {
+    "label": "Speiseröhre",
+    "x": 570,
+    "y": 320,
+    "zx": 388,
+    "zy": 400
+   },
+   {
+    "label": "Luftröhre",
+    "x": 80,
+    "y": 440,
+    "zx": 355,
+    "zy": 430
+   },
+   {
+    "label": "Hauptbronchus",
+    "x": 655,
+    "y": 455,
+    "zx": 415,
+    "zy": 528
+   },
+   {
+    "label": "Lungenflügel",
+    "x": 655,
+    "y": 590,
+    "zx": 540,
+    "zy": 610
+   },
+   {
+    "label": "Zwerchfell",
+    "x": 640,
+    "y": 755,
+    "zx": 470,
+    "zy": 696
+   }
+  ],
+  "ablenker": [
+   "Schilddrüse",
+   "Bauchspeicheldrüse"
+  ]
+ },
+ {
+  "datei": "wirbelsaeule.svg",
+  "thema": "trauma",
+  "frage": "Beschriften Sie die Abschnitte und Bauteile der Wirbelsäule (Seitenansicht, Blickrichtung nach links).",
+  "erklaerung": "Die Wirbelsäule besteht aus 7 Halswirbeln, 12 Brustwirbeln und 5 Lendenwirbeln sowie dem verwachsenen Kreuz- und Steißbein. Die Bandscheiben dämpfen Stöße zwischen den Wirbelkörpern.",
+  "breite": 560,
+  "hoehe": 810,
+  "marker": [
+   {
+    "label": "Halswirbelsäule",
+    "x": 500,
+    "y": 104,
+    "zx": 400,
+    "zy": 104
+   },
+   {
+    "label": "Brustwirbelsäule",
+    "x": 500,
+    "y": 312,
+    "zx": 400,
+    "zy": 312
+   },
+   {
+    "label": "Lendenwirbelsäule",
+    "x": 500,
+    "y": 536,
+    "zx": 400,
+    "zy": 536
+   },
+   {
+    "label": "Kreuzbein",
+    "x": 500,
+    "y": 674,
+    "zx": 400,
+    "zy": 674
+   },
+   {
+    "label": "Steißbein",
+    "x": 500,
+    "y": 752,
+    "zx": 400,
+    "zy": 752
+   },
+   {
+    "label": "Dornfortsatz",
+    "x": 345,
+    "y": 195,
+    "zx": 328,
+    "zy": 287
+   },
+   {
+    "label": "Bandscheibe",
+    "x": 80,
+    "y": 470,
+    "zx": 190,
+    "zy": 559
+   },
+   {
+    "label": "Wirbelkörper",
+    "x": 80,
+    "y": 590,
+    "zx": 211,
+    "zy": 574
+   }
+  ],
+  "ablenker": [
+   "Brustbein",
+   "Beckenschaufel"
+  ]
+ },
+ {
+  "datei": "skelett.svg",
+  "thema": "trauma",
+  "frage": "Beschriften Sie die Knochen des Skeletts (Ansicht von vorn).",
+  "erklaerung": "Die Speiche liegt auf der Daumenseite, die Elle auf der Kleinfingerseite. Das kräftige Schienbein liegt innen, das schmale Wadenbein außen.",
+  "breite": 640,
+  "hoehe": 850,
+  "marker": [
+   {
+    "label": "Schlüsselbein",
+    "x": 480,
+    "y": 90,
+    "zx": 373,
+    "zy": 185
+   },
+   {
+    "label": "Brustbein",
+    "x": 170,
+    "y": 110,
+    "zx": 320,
+    "zy": 230
+   },
+   {
+    "label": "Oberarmknochen",
+    "x": 540,
+    "y": 200,
+    "zx": 431,
+    "zy": 272
+   },
+   {
+    "label": "Elle",
+    "x": 80,
+    "y": 300,
+    "zx": 190,
+    "zy": 395
+   },
+   {
+    "label": "Speiche",
+    "x": 560,
+    "y": 340,
+    "zx": 470,
+    "zy": 395
+   },
+   {
+    "label": "Becken",
+    "x": 80,
+    "y": 480,
+    "zx": 265,
+    "zy": 397
+   },
+   {
+    "label": "Oberschenkelknochen",
+    "x": 530,
+    "y": 500,
+    "zx": 378,
+    "zy": 520
+   },
+   {
+    "label": "Kniescheibe",
+    "x": 130,
+    "y": 590,
+    "zx": 272,
+    "zy": 610
+   },
+   {
+    "label": "Schienbein",
+    "x": 130,
+    "y": 700,
+    "zx": 279,
+    "zy": 698
+   },
+   {
+    "label": "Wadenbein",
+    "x": 500,
+    "y": 690,
+    "zx": 376,
+    "zy": 701
+   }
+  ],
+  "ablenker": [
+   "Schulterblatt",
+   "Fersenbein"
+  ]
+ },
+ {
+  "datei": "roehrenknochen.svg",
+  "thema": "trauma",
+  "frage": "Beschriften Sie den Aufbau eines Röhrenknochens (teilweise aufgeschnitten).",
+  "erklaerung": "Die Kompakta gibt dem Schaft Stabilität, die Spongiosa der Epiphysen enthält rotes, blutbildendes Knochenmark. Die Knochenhaut ist stark durchblutet und schmerzempfindlich.",
+  "breite": 560,
+  "hoehe": 800,
+  "marker": [
+   {
+    "label": "Gelenkknorpel",
+    "x": 60,
+    "y": 60,
+    "zx": 160,
+    "zy": 88
+   },
+   {
+    "label": "Spongiosa (Knochenbälkchen)",
+    "x": 50,
+    "y": 160,
+    "zx": 180,
+    "zy": 150
+   },
+   {
+    "label": "Knochenrinde (Kompakta)",
+    "x": 60,
+    "y": 320,
+    "zx": 208,
+    "zy": 350
+   },
+   {
+    "label": "Markhöhle",
+    "x": 60,
+    "y": 420,
+    "zx": 240,
+    "zy": 420
+   },
+   {
+    "label": "Knochenhaut (Periost)",
+    "x": 60,
+    "y": 520,
+    "zx": 176,
+    "zy": 520
+   },
+   {
+    "label": "Epiphyse (Gelenkende)",
+    "x": 500,
+    "y": 140,
+    "zx": 420,
+    "zy": 140
+   },
+   {
+    "label": "Diaphyse (Schaft)",
+    "x": 500,
+    "y": 410,
+    "zx": 420,
+    "zy": 410
+   }
+  ],
+  "ablenker": [
+   "Schleimbeutel",
+   "Meniskus"
+  ]
+ },
+ {
+  "datei": "gelenk.svg",
+  "thema": "trauma",
+  "frage": "Beschriften Sie den Aufbau eines echten Gelenks (Schnittbild).",
+  "erklaerung": "Knorpel und Gelenkflüssigkeit sorgen für reibungsarme Bewegung, Kapsel und Bänder geben Halt. Bei einer Luxation verlässt der Gelenkkopf die Gelenkpfanne.",
+  "breite": 640,
+  "hoehe": 640,
+  "marker": [
+   {
+    "label": "Gelenkkopf",
+    "x": 80,
+    "y": 120,
+    "zx": 310,
+    "zy": 235
+   },
+   {
+    "label": "Gelenkkapsel",
+    "x": 70,
+    "y": 250,
+    "zx": 158,
+    "zy": 318
+   },
+   {
+    "label": "Gelenkpfanne",
+    "x": 80,
+    "y": 540,
+    "zx": 315,
+    "zy": 425
+   },
+   {
+    "label": "Gelenkknorpel",
+    "x": 560,
+    "y": 190,
+    "zx": 379,
+    "zy": 301
+   },
+   {
+    "label": "Gelenkspalt mit Gelenkflüssigkeit",
+    "x": 580,
+    "y": 330,
+    "zx": 440,
+    "zy": 306
+   },
+   {
+    "label": "Band (Ligament)",
+    "x": 560,
+    "y": 470,
+    "zx": 509,
+    "zy": 345
+   }
+  ],
+  "ablenker": [
+   "Bandscheibe",
+   "Muskelbauch"
+  ]
+ },
+ {
+  "datei": "neunerregel.svg",
+  "thema": "umwelt",
+  "frage": "Ordnen Sie die Prozentwerte der Neunerregel beim Erwachsenen zu (links Vorderseite, rechts Rückseite).",
+  "erklaerung": "Nach Wallace zählen beim Erwachsenen Kopf und Arme je 9 %, Beine, Rumpfvorder- und Rumpfrückseite je 18 % und der Genitalbereich 1 %. Bei Kindern ist der Kopfanteil größer und der Beinanteil kleiner.",
+  "breite": 810,
+  "hoehe": 730,
+  "marker": [
+   {
+    "label": "Kopf und Hals: 9 %",
+    "x": 90,
+    "y": 70,
+    "zx": 226,
+    "zy": 103
+   },
+   {
+    "label": "Rumpfvorderseite: 18 %",
+    "x": 400,
+    "y": 130,
+    "zx": 240,
+    "zy": 240
+   },
+   {
+    "label": "Ein ganzer Arm: 9 %",
+    "x": 60,
+    "y": 220,
+    "zx": 112,
+    "zy": 290
+   },
+   {
+    "label": "Genitalbereich: 1 %",
+    "x": 395,
+    "y": 490,
+    "zx": 221,
+    "zy": 388
+   },
+   {
+    "label": "Ein ganzes Bein: 18 %",
+    "x": 70,
+    "y": 560,
+    "zx": 184,
+    "zy": 500
+   },
+   {
+    "label": "Rumpfrückseite: 18 %",
+    "x": 740,
+    "y": 130,
+    "zx": 602,
+    "zy": 230
+   }
+  ],
+  "ablenker": [
+   "Kopf und Hals: 18 %",
+   "Ein ganzer Arm: 18 %",
+   "Ein ganzes Bein: 9 %"
+  ]
+ },
+ {
+  "datei": "gehirn.svg",
+  "thema": "neuro",
+  "frage": "Beschriften Sie die Abschnitte des Gehirns (Seitenansicht, Blickrichtung nach links).",
+  "erklaerung": "Der Hirnstamm steuert lebenswichtige Funktionen wie Atmung und Kreislauf. Das Kleinhirn koordiniert Bewegung und Gleichgewicht, der Hinterhauptlappen verarbeitet das Sehen.",
+  "breite": 760,
+  "hoehe": 620,
+  "marker": [
+   {
+    "label": "Stirnlappen",
+    "x": 70,
+    "y": 110,
+    "zx": 220,
+    "zy": 220
+   },
+   {
+    "label": "Scheitellappen",
+    "x": 560,
+    "y": 55,
+    "zx": 450,
+    "zy": 175
+   },
+   {
+    "label": "Hinterhauptlappen",
+    "x": 700,
+    "y": 230,
+    "zx": 580,
+    "zy": 280
+   },
+   {
+    "label": "Schläfenlappen",
+    "x": 110,
+    "y": 470,
+    "zx": 330,
+    "zy": 370
+   },
+   {
+    "label": "Kleinhirn",
+    "x": 690,
+    "y": 440,
+    "zx": 570,
+    "zy": 425
+   },
+   {
+    "label": "Hirnstamm",
+    "x": 270,
+    "y": 510,
+    "zx": 424,
+    "zy": 441
+   },
+   {
+    "label": "Rückenmark",
+    "x": 580,
+    "y": 565,
+    "zx": 447,
+    "zy": 555
+   }
+  ],
+  "ablenker": [
+   "Hypophyse"
+  ]
+ },
+ {
+  "datei": "bauchorgane.svg",
+  "thema": "abdomen",
+  "frage": "Beschriften Sie die Bauchorgane (Ansicht von vorn).",
+  "erklaerung": "Die Leber liegt im rechten Oberbauch, die Milz im linken Oberbauch. Leber und Milz sind bei stumpfem Bauchtrauma besonders blutungsgefährdet, der Wurmfortsatz liegt im rechten Unterbauch.",
+  "breite": 740,
+  "hoehe": 800,
+  "marker": [
+   {
+    "label": "Leber",
+    "x": 50,
+    "y": 230,
+    "zx": 240,
+    "zy": 240
+   },
+   {
+    "label": "Gallenblase",
+    "x": 50,
+    "y": 330,
+    "zx": 284,
+    "zy": 341
+   },
+   {
+    "label": "Dickdarm",
+    "x": 50,
+    "y": 500,
+    "zx": 201,
+    "zy": 500
+   },
+   {
+    "label": "Wurmfortsatz (Appendix)",
+    "x": 50,
+    "y": 690,
+    "zx": 240,
+    "zy": 668
+   },
+   {
+    "label": "Speiseröhre",
+    "x": 540,
+    "y": 50,
+    "zx": 385,
+    "zy": 90
+   },
+   {
+    "label": "Magen",
+    "x": 690,
+    "y": 150,
+    "zx": 455,
+    "zy": 260
+   },
+   {
+    "label": "Milz",
+    "x": 690,
+    "y": 250,
+    "zx": 560,
+    "zy": 262
+   },
+   {
+    "label": "Bauchspeicheldrüse",
+    "x": 690,
+    "y": 350,
+    "zx": 500,
+    "zy": 333
+   },
+   {
+    "label": "Dünndarm",
+    "x": 690,
+    "y": 560,
+    "zx": 420,
+    "zy": 549
+   }
+  ],
+  "ablenker": [
+   "Harnblase",
+   "Niere"
+  ]
+ },
+ {
+  "datei": "harnsystem.svg",
+  "thema": "abdomen",
+  "frage": "Beschriften Sie das Harnsystem (Ansicht von vorn, eine Niere ist aufgeschnitten).",
+  "erklaerung": "Die Nieren filtern das Blut, der Harn fließt über Nierenbecken und Harnleiter in die Blase. Die rechte Niere liegt wegen der Leber meist etwas tiefer als die linke.",
+  "breite": 680,
+  "hoehe": 800,
+  "marker": [
+   {
+    "label": "Nebenniere",
+    "x": 60,
+    "y": 130,
+    "zx": 160,
+    "zy": 192
+   },
+   {
+    "label": "Niere",
+    "x": 50,
+    "y": 300,
+    "zx": 150,
+    "zy": 310
+   },
+   {
+    "label": "Harnleiter",
+    "x": 60,
+    "y": 500,
+    "zx": 264,
+    "zy": 500
+   },
+   {
+    "label": "Harnblase",
+    "x": 90,
+    "y": 650,
+    "zx": 310,
+    "zy": 630
+   },
+   {
+    "label": "Untere Hohlvene",
+    "x": 240,
+    "y": 45,
+    "zx": 302,
+    "zy": 110
+   },
+   {
+    "label": "Aorta",
+    "x": 440,
+    "y": 45,
+    "zx": 362,
+    "zy": 95
+   },
+   {
+    "label": "Nierenrinde",
+    "x": 630,
+    "y": 210,
+    "zx": 557,
+    "zy": 238
+   },
+   {
+    "label": "Nierenbecken",
+    "x": 630,
+    "y": 350,
+    "zx": 472,
+    "zy": 272
+   },
+   {
+    "label": "Harnröhre",
+    "x": 500,
+    "y": 745,
+    "zx": 332,
+    "zy": 730
+   }
+  ],
+  "ablenker": [
+   "Gallenblase",
+   "Milz"
+  ]
+ },
+ {
+  "datei": "haut.svg",
+  "thema": "anatomie",
+  "frage": "Beschriften Sie den Aufbau der Haut (Schnittbild).",
+  "erklaerung": "Die Haut besteht aus Oberhaut, Lederhaut und Unterhaut. Bei Verbrennungen Grad 1 ist nur die Oberhaut betroffen, bei Grad 2 auch die Lederhaut, bei Grad 3 alle Hautschichten.",
+  "breite": 780,
+  "hoehe": 640,
+  "marker": [
+   {
+    "label": "Oberhaut (Epidermis)",
+    "x": 50,
+    "y": 135,
+    "zx": 112,
+    "zy": 135
+   },
+   {
+    "label": "Lederhaut (Dermis)",
+    "x": 50,
+    "y": 265,
+    "zx": 112,
+    "zy": 265
+   },
+   {
+    "label": "Unterhaut (Subkutis)",
+    "x": 50,
+    "y": 450,
+    "zx": 112,
+    "zy": 450
+   },
+   {
+    "label": "Haar",
+    "x": 250,
+    "y": 40,
+    "zx": 310,
+    "zy": 70
+   },
+   {
+    "label": "Talgdrüse",
+    "x": 430,
+    "y": 45,
+    "zx": 376,
+    "zy": 212
+   },
+   {
+    "label": "Schweißdrüse",
+    "x": 720,
+    "y": 250,
+    "zx": 550,
+    "zy": 346
+   },
+   {
+    "label": "Blutgefäß",
+    "x": 720,
+    "y": 450,
+    "zx": 600,
+    "zy": 402
+   },
+   {
+    "label": "Haarwurzel",
+    "x": 290,
+    "y": 590,
+    "zx": 346,
+    "zy": 356
+   }
+  ],
+  "ablenker": [
+   "Nagelbett",
+   "Gelenkkapsel"
+  ]
+ },
+ {
+  "datei": "blutkreislauf.svg",
+  "thema": "anatomie",
+  "frage": "Beschriften Sie das Schema des Blutkreislaufs (Ansicht von vorn, Pfeile zeigen die Fließrichtung).",
+  "erklaerung": "Die Lungenarterie führt sauerstoffarmes, die Lungenvene sauerstoffreiches Blut. Arterien führen immer vom Herzen weg, Venen zum Herzen hin.",
+  "breite": 680,
+  "hoehe": 840,
+  "marker": [
+   {
+    "label": "Lungenkapillaren",
+    "x": 340,
+    "y": 45,
+    "zx": 340,
+    "zy": 108
+   },
+   {
+    "label": "Lungenarterie",
+    "x": 90,
+    "y": 170,
+    "zx": 198,
+    "zy": 220
+   },
+   {
+    "label": "Lungenvene",
+    "x": 610,
+    "y": 150,
+    "zx": 490,
+    "zy": 200
+   },
+   {
+    "label": "Hohlvene",
+    "x": 42,
+    "y": 480,
+    "zx": 112,
+    "zy": 540
+   },
+   {
+    "label": "Rechter Vorhof",
+    "x": 42,
+    "y": 300,
+    "zx": 232,
+    "zy": 385
+   },
+   {
+    "label": "Rechte Herzkammer",
+    "x": 190,
+    "y": 610,
+    "zx": 265,
+    "zy": 480
+   },
+   {
+    "label": "Linke Herzkammer",
+    "x": 430,
+    "y": 610,
+    "zx": 418,
+    "zy": 480
+   },
+   {
+    "label": "Linker Vorhof",
+    "x": 632,
+    "y": 430,
+    "zx": 440,
+    "zy": 400
+   },
+   {
+    "label": "Aorta",
+    "x": 632,
+    "y": 560,
+    "zx": 570,
+    "zy": 600
+   },
+   {
+    "label": "Körperkapillaren",
+    "x": 340,
+    "y": 800,
+    "zx": 340,
+    "zy": 750
+   }
+  ],
+  "ablenker": [
+   "Pfortader"
+  ]
+ },
+ {
+  "datei": "anatomische-richtungen.svg",
+  "thema": "anatomie",
+  "frage": "Beschriften Sie die Richtungen, in die die Pfeile zeigen.",
+  "erklaerung": "Kranial = zum Kopf, kaudal = zum Steiß hin. Medial = zur Körpermitte, lateral = zur Seite. Proximal = zum Rumpf hin, distal = vom Rumpf weg (bei Gliedmaßen).",
+  "breite": 660,
+  "hoehe": 800,
+  "marker": [
+   {
+    "label": "kranial",
+    "x": 50,
+    "y": 110,
+    "zx": 110,
+    "zy": 170
+   },
+   {
+    "label": "kaudal",
+    "x": 50,
+    "y": 650,
+    "zx": 110,
+    "zy": 590
+   },
+   {
+    "label": "medial",
+    "x": 480,
+    "y": 90,
+    "zx": 352,
+    "zy": 232
+   },
+   {
+    "label": "lateral",
+    "x": 190,
+    "y": 120,
+    "zx": 272,
+    "zy": 300
+   },
+   {
+    "label": "proximal",
+    "x": 590,
+    "y": 200,
+    "zx": 472,
+    "zy": 222
+   },
+   {
+    "label": "distal",
+    "x": 590,
+    "y": 470,
+    "zx": 530,
+    "zy": 430
+   }
+  ],
+  "ablenker": [
+   "ventral",
+   "dorsal"
+  ]
+ },
+ {
+  "datei": "gefahrentafel.svg",
+  "thema": "einsatz",
+  "frage": "Beschriften Sie die Kennzeichnung an einem Gefahrguttransport.",
+  "erklaerung": "Oben auf der Warntafel steht die Gefahrnummer (Kemlerzahl), unten die UN-Nummer des Stoffes. Die 33 steht für leicht entzündbare Flüssigkeit, UN 1203 für Benzin.",
+  "breite": 760,
+  "hoehe": 600,
+  "marker": [
+   {
+    "label": "Gefahrnummer (Kemlerzahl)",
+    "x": 50,
+    "y": 190,
+    "zx": 170,
+    "zy": 235
+   },
+   {
+    "label": "UN-Nummer (Stoffnummer)",
+    "x": 50,
+    "y": 390,
+    "zx": 170,
+    "zy": 325
+   },
+   {
+    "label": "Symbol für entzündbare Stoffe",
+    "x": 700,
+    "y": 110,
+    "zx": 556,
+    "zy": 152
+   },
+   {
+    "label": "Nummer der Gefahrklasse",
+    "x": 700,
+    "y": 250,
+    "zx": 560,
+    "zy": 222
+   },
+   {
+    "label": "Kennzeichen „umweltgefährdend“",
+    "x": 700,
+    "y": 420,
+    "zx": 598,
+    "zy": 352
+   }
+  ],
+  "ablenker": [
+   "Zulässiges Gesamtgewicht",
+   "Telefonnummer der Spedition"
+  ]
+ },
+ {
+  "datei": "schwangerschaft.svg",
+  "thema": "abdomen",
+  "frage": "Beschriften Sie den Längsschnitt durch den Körper einer Schwangeren am Ende der Schwangerschaft (Blickrichtung nach links).",
+  "erklaerung": "Der Mutterkuchen versorgt das Kind über die Nabelschnur mit Sauerstoff und Nährstoffen. In Rückenlage kann die Gebärmutter auf die untere Hohlvene drücken, daher Linksseitenlage.",
+  "breite": 720,
+  "hoehe": 820,
+  "marker": [
+   {
+    "label": "Mutterkuchen (Plazenta)",
+    "x": 400,
+    "y": 60,
+    "zx": 412,
+    "zy": 232
+   },
+   {
+    "label": "Nabelschnur",
+    "x": 650,
+    "y": 160,
+    "zx": 383,
+    "zy": 331
+   },
+   {
+    "label": "Fruchtwasser",
+    "x": 50,
+    "y": 180,
+    "zx": 249,
+    "zy": 190
+   },
+   {
+    "label": "Gebärmutterwand",
+    "x": 50,
+    "y": 420,
+    "zx": 133,
+    "zy": 400
+   },
+   {
+    "label": "Harnblase",
+    "x": 50,
+    "y": 560,
+    "zx": 232,
+    "zy": 655
+   },
+   {
+    "label": "Schambein (Symphyse)",
+    "x": 50,
+    "y": 690,
+    "zx": 179,
+    "zy": 672
+   },
+   {
+    "label": "Scheide (Vagina)",
+    "x": 395,
+    "y": 775,
+    "zx": 344,
+    "zy": 715
+   },
+   {
+    "label": "Gebärmutterhals",
+    "x": 650,
+    "y": 560,
+    "zx": 362,
+    "zy": 626
+   },
+   {
+    "label": "Wirbelsäule",
+    "x": 660,
+    "y": 330,
+    "zx": 504,
+    "zy": 292
+   }
+  ],
+  "ablenker": [
+   "Eileiter",
+   "Milz"
+  ]
+ }
+]

@@ -1,0 +1,281 @@
+# umwelt | Hitze, Kälte, Strom & Wasser | Verbrennung, Hitzschlag, Unterkühlung, Elektro-, Ertrinkungs- und Tauchunfall | B5, C2, C3
+
+? Wie groß ist nach der Neunerregel beim Erwachsenen der Anteil eines ganzen Arms an der Körperoberfläche?
++ 9 %
+- 4,5 %
+- 18 %
+- 27 %
+> Kopf 9 %, je Arm 9 %, Rumpf vorn und hinten je 18 %, je Bein 18 %, Genitalbereich 1 %.
+
+? Welchem Anteil der Körperoberfläche entspricht etwa die Handfläche des Patienten einschließlich der Finger?
++ Etwa 1 %
+- Etwa 5 %
+- Etwa 9 %
+- Etwa 12 %
+> Die Handflächenregel eignet sich für kleine oder verstreute Verbrennungen.
+
+? Welcher Befund ist typisch für eine Verbrennung 3. Grades?
++ Weiße bis lederartige, kaum schmerzende Haut
+- Reine Hautrötung mit brennendem Schmerz
+- Pralle Blasen auf rosigem, sehr schmerzhaftem Grund
+- Leichte Schwellung mit starkem Juckreiz
+> Die Nervenendigungen sind zerstört, deshalb fehlt der Schmerz weitgehend.
+
+? Wie kühlen Sie eine kleinflächige, frische Verbrennung richtig?
++ Mit fließendem, lauwarmem bis kühlem Wasser
+- Mit Eiswürfeln direkt auf der Haut
+- Mit Mehl oder Speiseöl auf der Wunde
+- Mit reinem Alkohol auf einem Tuch
+> Bei großflächigen Verbrennungen und bei Kindern ist wegen der Gefahr der Auskühlung besondere Zurückhaltung geboten.
+
+? Was spricht nach einem Wohnungsbrand besonders für ein Inhalationstrauma?
++ Ruß im Mund, Heiserkeit und Stridor
+- Brandblasen an beiden Unterschenkeln
+- Kalte Füße und blasse Fingernägel
+- Starker Durst und trockene Handflächen
+> Die Atemwege können rasch zuschwellen. Fordern Sie früh einen Notarzt an.
+
+? Welche Behandlung ist bei Verdacht auf eine Rauchgasvergiftung nach der Rettung aus dem Gefahrenbereich besonders wichtig?
++ Sauerstoff in hoher Konzentration geben
+- Sauerstoff erst bei Sättigung unter 80 % geben
+- Zum Abhusten viel kaltes Wasser trinken lassen
+- In eine Plastiktüte aus- und einatmen lassen
+> Bei Kohlenmonoxid zeigt ein normales Pulsoxymeter trügerisch gute Werte, deshalb zählt der Verdacht.
+
+? Welche Zeichen passen am besten zu einem Sonnenstich (Insolation)?
++ Heißer roter Kopf, Kopfschmerz, Nackensteife
+- Kalter blasser Kopf, Muskelzittern, Harndrang
+- Einseitige Beinschwellung mit Wadenschmerz
+- Husten mit Auswurf und pfeifender Atmung
+> Ursache ist die direkte Sonnenstrahlung auf den ungeschützten Kopf. Die Körpertemperatur kann normal sein.
+
+? Was unterscheidet den Hitzschlag wesentlich von der Hitzeerschöpfung?
++ Sehr hohe Kerntemperatur mit gestörter Hirnfunktion
+- Starkes Schwitzen mit völlig klarem Bewusstsein
+- Schmerzhafte Wadenkrämpfe bei normaler Temperatur
+- Kurzes Schwindelgefühl nach raschem Aufstehen
+> Beim Hitzschlag liegt die Kerntemperatur meist über 40 °C. Die Haut kann trocken oder verschwitzt sein.
+
+? Welche Maßnahme hat beim Hitzschlag neben der Sicherung der Vitalfunktionen höchste Priorität?
++ Sofortige und kräftige aktive Kühlung
+- Warme Decken gegen das Kältegefühl
+- Fiebersenkende Tabletten zum Schlucken
+- Abwarten, bis das Schwitzen einsetzt
+> Am wirksamsten ist das Eintauchen in kaltes Wasser. Fiebersenker wirken hier nicht.
+
+? Wie gehen Sie mit einem stark unterkühlten, eingetrübten Patienten um?
++ Sehr vorsichtig bewegen und flach lagern
+- Zum Aufwärmen selbst umherlaufen lassen
+- Arme und Beine kräftig mit Schnee abreiben
+- Rasch aufsetzen und Alkohol zu trinken geben
+> Grobe Bewegungen können Kammerflimmern auslösen.
+
+? Ein unterkühlter Patient ist wach und zittert kräftig. Wie ist die Lage einzuordnen?
++ Leichte Hypothermie
+- Mittelschwere Hypothermie
+- Schwere Hypothermie
+- Unterkühlung mit Kreislaufstillstand
+> Stadium I: etwa 35 bis 32 °C. Mit zunehmender Auskühlung trübt der Patient ein und das Zittern hört auf.
+
+? Wie lange sollten Sie bei starker Unterkühlung nach Atmung und Lebenszeichen suchen?
++ Bis zu 1 Minute
+- Höchstens 3 Sekunden
+- Genau 5 Sekunden
+- Mindestens 10 Minuten
+> Atmung und Puls können extrem langsam und schwach sein.
+
+? Bis zu welcher Wechselspannung spricht man von Niederspannung?
++ Bis 1.000 Volt
+- Bis 50 Volt
+- Bis 10.000 Volt
+- Bis 110.000 Volt
+> Bei Gleichspannung liegt die Grenze bei 1.500 Volt. Haushaltsstrom mit 230 und 400 Volt ist Niederspannung.
+
+? Wie viel Abstand halten Sie zu unter Spannung stehenden Hochspannungsanlagen mindestens ein, wenn die Spannung unbekannt ist?
++ 5 Meter
+- 0,5 Meter
+- 1 Meter
+- 2 Meter
+> Ein Überschlag ist auch ohne Berührung möglich. Zu einer am Boden liegenden Freileitung sind es wegen der Schrittspannung mindestens 20 Meter. Die Rettung beginnt erst, wenn eine Elektrofachkraft die Anlage freigegeben hat.
+
+? Welche Sicherheitsregel steht an erster Stelle der fünf Sicherheitsregeln der Elektrotechnik?
++ Freischalten
+- Erden und kurzschließen
+- Spannungsfreiheit feststellen
+- Benachbarte Teile abdecken
+> Reihenfolge: Freischalten, gegen Wiedereinschalten sichern, Spannungsfreiheit feststellen, erden und kurzschließen, benachbarte spannungsführende Teile abdecken oder abschranken.
+
+? Warum muss ein Patient nach einem Stromunfall mit Durchströmung per EKG überwacht werden?
++ Es können Herzrhythmusstörungen auftreten
+- Es entsteht regelmäßig eine Unterzuckerung
+- Es kommt stets zu einer Unterkühlung
+- Es droht vor allem eine Nierensteinkolik
+> Niederspannung mit Wechselstrom kann Kammerflimmern auslösen. Äußerlich kleine Strommarken täuschen über innere Schäden.
+
+? Mehrere Personen wurden vom Blitz getroffen. Wem helfen Sie bei begrenzten Kräften vorrangig?
++ Den leblos wirkenden Personen
+- Den laut schreienden, wachen Personen
+- Den Personen mit leichten Prellungen
+- Den Personen, die selbst gehen können
+> Anders als sonst beim Massenanfall kann rasche Beatmung und Reanimation hier viele retten. Die Getroffenen stehen nicht unter Strom.
+
+? Wie versorgen Sie örtliche Erfrierungen an den Zehen vor dem Transport?
++ Locker und trocken steril abdecken, vor Druck schützen
+- Mit Schnee oder einem rauen Tuch kräftig abreiben
+- Direkt vor dem Heizgebläse des Fahrzeugs erwärmen
+- Blasen eröffnen und einen festen Verband anlegen
+> Ein erneutes Einfrieren nach dem Auftauen schadet besonders. Das eigentliche Auftauen im warmen Wasserbad erfolgt deshalb meist in der Klinik.
+
+? Ein Kind wurde aus dem Wasser gerettet, hustet und wirkt wieder unauffällig. Was tun Sie?
++ Zur Überwachung in eine Klinik transportieren
+- Zu Hause schlafen lassen, ohne weitere Kontrolle
+- Kräftig schütteln, um Wasserreste zu lösen
+- Auf den Bauch drücken, bis Wasser austritt
+> Die Atemstörung kann sich noch Stunden später verschlechtern.
+
+? Welche Erstmaßnahme ist beim Verdacht auf einen Dekompressionsunfall besonders wichtig?
++ Sauerstoff in höchstmöglicher Konzentration
+- Erneutes Abtauchen zum Druckausgleich
+- Kopftieflage über den gesamten Transport
+- Kräftiges Massieren der schmerzenden Gelenke
+> Zusätzlich flach lagern, Wärme erhalten und eine Druckkammerbehandlung veranlassen.
+
+? Was ist beim Lufttransport eines Tauchverunfallten zu beachten?
++ Möglichst niedrige Flughöhe wegen des Luftdrucks
+- Möglichst große Flughöhe wegen ruhiger Luft
+- Sauerstoffgabe während des Flugs beenden
+- Patient während des Flugs sitzend festschnallen
+> Sinkender Umgebungsdruck vergrößert die Gasblasen.
+
+?? Welche Befunde passen zu einer Verbrennung vom Grad 2a?
++ Blasenbildung
++ Starke Schmerzen
++ Rosiger, durchbluteter Wundgrund
+- Lederartige, trockene Haut
+- Verkohltes Gewebe
+> Beim Grad 2b ist der Wundgrund blasser und die Schmerzempfindung bereits vermindert.
+
+?? Welche Maßnahmen sind bei einer großflächigen Verbrennung richtig?
++ Wärmeerhalt und Schutz vor Auskühlung
++ Sterile, locker aufliegende Abdeckung
++ Einschnürende Ringe und Uhren früh entfernen
+- Brandblasen mit der Schere eröffnen
+- Fest mit der Haut verklebte Kleidung abreißen
+> Außerdem Atemweg beurteilen, Sauerstoff geben und Notarzt nachfordern.
+
+?? Welche Maßnahmen sind bei Hitzeerschöpfung eines wachen Patienten sinnvoll?
++ In eine kühle, schattige Umgebung bringen
++ Flach lagern, eventuell mit erhöhten Beinen
++ Elektrolythaltige Getränke schluckweise geben
+- In Decken einpacken
+- Zügig weiterarbeiten lassen
+> Trübt der Patient ein oder steigt die Temperatur stark, muss an einen Hitzschlag gedacht werden.
+
+?? Welche Maßnahmen gehören zum Wärmeerhalt bei Unterkühlung?
++ Nasse Kleidung schonend entfernen
++ In Decken und Rettungsfolie einhüllen
++ Den Rettungswagen gut vorheizen
+- Erfrorene Finger kräftig reiben
+- Alkohol zum Aufwärmen anbieten
+> Reiben schädigt das Gewebe, Alkohol weitet die Hautgefäße und fördert die Auskühlung.
+
+?? Wovon hängt ab, wie schwer ein Stromunfall den Körper schädigt?
++ Stromstärke
++ Dauer der Einwirkung
++ Weg des Stroms durch den Körper
+- Blutgruppe des Betroffenen
+- Alter der elektrischen Leitung
+> Fließt der Strom über das Herz, etwa von Hand zu Hand, ist die Gefahr von Kammerflimmern besonders groß. Auch Stromart und Hautwiderstand spielen eine Rolle.
+
+?? Welche Aussagen zur Wasserrettung und Versorgung Ertrunkener sind richtig?
++ Eigenschutz hat Vorrang vor der Rettung
++ Möglichst vom Ufer oder mit Hilfsmitteln retten
++ Mit Unterkühlung muss gerechnet werden
+- Vor der Beatmung muss das Wasser aus der Lunge entfernt werden
+- Jeder Ertrunkene hat eine Verletzung der Halswirbelsäule
+> An die Halswirbelsäule denkt man vor allem nach Kopfsprung oder entsprechendem Unfallhergang.
+
+T Geben Sie nach der Neunerregel für einen Erwachsenen an: Wie viel Prozent der Körperoberfläche haben ein ganzes Bein und der vordere Rumpf jeweils? | 1
+= Jeweils 18 Prozent | 18 | 18% | achtzehn
+> Je Bein 18 %, vorderer Rumpf 18 %.
+
+T Ein Erwachsener hat den gesamten rechten Arm und die gesamte Rumpfvorderseite verbrannt. Wie viel Prozent der Körperoberfläche sind das nach der Neunerregel? | 1
+= 27 Prozent | 27 | 27% | siebenundzwanzig
+> Arm 9 % plus vorderer Rumpf 18 %.
+
+T Nennen Sie drei Zeichen, die auf ein Inhalationstrauma hinweisen. | 3
+= Ruß in Mund, Nase oder Auswurf | ruß | russ
+= Versengte Nasenhaare oder Gesichtsverbrennung | versengt | nasenhaar | gesicht
+= Heiserkeit | heiser | stimm
+= Husten | husten
+= Stridor oder Atemnot | stridor | atemnot | dyspn | luftnot
+> Jedes dieser Zeichen rechtfertigt engmaschige Überwachung des Atemwegs.
+
+T Nennen Sie drei Zeichen eines Hitzschlags. | 3
+= Hohe Körpertemperatur | temperatur | 40 | 41 | überhitz | überwärm | hypertherm
+= Bewusstseinsstörung oder Verwirrtheit | bewusst | verwirr | desorient | eintrüb | somnol
+= Krampfanfälle | krampf | krämpf
+= Schneller Puls | tachyk | schneller puls | hoher puls | erhöhter puls | puls schnell | puls erhöht | puls steigt | hohe herzfreq
+= Niedriger Blutdruck | hypoton | niedriger blutdr | niedrigen blutdr | blutdruckabf | blutdruck niedrig | blutdruck fällt | blutdruck sinkt
+= Heiße, gerötete Haut | heiße haut | rote haut | trockene haut | haut heiß | haut rot | haut trocken | heiße | rot | gerötet
+= Schnelle Atmung | tachypn | schnelle atmung | hyperventil
+= Übelkeit und Erbrechen | übel | erbrech
+= Kopfschmerzen und Schwindel | kopfschm | schwindel
+> Ein Hitzschlag ist lebensbedrohlich.
+
+T Nennen Sie alle fünf Sicherheitsregeln der Elektrotechnik. | 5
+= Freischalten | freischalt | abschalt
+= Gegen Wiedereinschalten sichern | wiedereinschalt | wieder einschalt
+= Spannungsfreiheit feststellen | spannungsfrei
+= Erden und kurzschließen | erden | kurzschlie
+= Benachbarte, unter Spannung stehende Teile abdecken oder abschranken | abdeck | abschrank | benachbart
+> Bei Hochspannung führt diese Schritte ausschließlich Fachpersonal aus.
+
+T Eine Person liegt nach einem Stromunfall im Haushalt noch am defekten Gerät. Nennen Sie zwei Möglichkeiten, den Stromkreis sicher zu unterbrechen. | 2
+= Netzstecker ziehen | stecker | ausstecken
+= Sicherung ausschalten | sicherung
+= Fehlerstromschutzschalter bzw. Hauptschalter betätigen | schutzschalt | hauptschalt | fi | rcd
+> Vorher darf der Verunfallte nicht berührt werden.
+
+T Nennen Sie vier Maßnahmen, mit denen Sie eine weitere Auskühlung verhindern. | 4
+= Nasse Kleidung entfernen | nass | kleidung | trocken
+= Zudecken | decke
+= Rettungsfolie verwenden | folie
+= In warme Umgebung / Fahrzeug bringen | umgebung | rtw | fahrzeug | rettungswagen | heiz | raum | drinnen
+= Vor Wind schützen | wind
+= Von kaltem Untergrund isolieren | untergrund | boden | isolier
+= Kopf bedecken | kopf | mütze
+> Wärmeerhalt gehört zu jeder Versorgung bei „E“.
+
+T Was ist die eigentliche Todesursache beim Ertrinken, die durch frühe Beatmung bekämpft wird? | 1
+= Sauerstoffmangel (Hypoxie) | sauerstoffmang | hypox | sauerstoff | erstick
+> Deshalb stehen beim Ertrinken die Beatmungen am Anfang.
+
+T Nennen Sie drei Symptome, die auf einen Dekompressionsunfall nach dem Tauchen hinweisen. | 3
+= Gelenk- und Muskelschmerzen | gelenk | glieder | muskelschm
+= Hautveränderungen oder Juckreiz | juck | haut | marmor
+= Lähmungen oder Gefühlsstörungen | lähm | gefühl | taub | kribbel | sensib
+= Schwindel | schwind
+= Atemnot | atemnot | dyspn | luftnot
+= Bewusstseinsstörung | bewusst | verwirr
+= Ungewöhnliche Erschöpfung | müd | erschöpf | abgeschlagen
+= Seh-, Hör- oder Sprachstörungen | sehen | sehstör | hören | hörstör | gehör | sprach
+> Beschwerden können auch erst Stunden nach dem Auftauchen beginnen.
+
+T Welche Informationen sichern Sie bei einem Tauchunfall für die weitere Behandlung? Nennen Sie drei. | 3
+= Tauchtiefe | tiefe
+= Tauchzeit / Dauer | dauer | zeit
+= Aufstiegsverlauf und Dekompressionsstopps | aufst | stopp | auftauch
+= Tauchcomputer | computer
+= Beginn der Symptome | symptom | beginn
+= Atemgas | gas | atemgas | nitrox | pressluft
+= Wiederholungstauchgänge | wiederhol | vorherig | tauchgänge
+> Tauchcomputer und Ausrüstungsdaten helfen der Druckkammer; auch der Tauchpartner sollte untersucht werden.
+
+T Über welche Wege verliert der Körper Wärme? Nennen Sie drei. | 3
+= Wärmeleitung (Konduktion) | leitung | konduk
+= Wärmeströmung (Konvektion) | konvek | strömung | wind | luftzug
+= Wärmestrahlung (Radiation) | strahl | radiat
+= Verdunstung (Evaporation) | verdunst | evapor | schwitzen
+= Atmung | atmung | atem | respirat
+> Nasse Kleidung und Wind beschleunigen die Auskühlung erheblich.

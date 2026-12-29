@@ -1,0 +1,13 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    expose:
+      - "3000"
+    environment:
+      - MCP_TOKEN=${MCP_TOKEN:-}
+    volumes:
+      - daten:/daten
+
+volumes:
+  daten:

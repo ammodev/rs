@@ -1,0 +1,230 @@
+# recht | Recht, Beruf & Dokumentation | Ausbildung, StVO, Schweigepflicht, Einwilligung, Protokoll | A1–A4, A8
+
+? Wie viele Stunden umfasst die Ausbildung zum Rettungssanitäter insgesamt?
++ 520 Stunden
+- 160 Stunden
+- 320 Stunden
+- 1.200 Stunden
+> 240 Einheiten Theorie und Praxis an der Schule, 80 Stunden Klinik, 160 Stunden Lehrrettungswache und 40 Einheiten Abschlusslehrgang.
+
+? Wie lange dauert der praktische Ausbildungsabschnitt auf der Lehrrettungswache in NRW mindestens?
++ 160 Stunden
+- 40 Stunden
+- 80 Stunden
+- 240 Stunden
+> Dazu kommen 80 Stunden klinisch-praktische Ausbildung im Krankenhaus.
+
+? Aus welchen Teilen besteht die Rettungssanitäterprüfung in NRW?
++ Aus einem schriftlichen und einem fachpraktischen Teil
+- Nur aus einem schriftlichen Teil
+- Aus einem schriftlichen, einem sportlichen und einem mündlichen Teil
+- Nur aus einem Fachgespräch mit dem Ärztlichen Leiter
+> Der fachpraktische Teil umfasst zwei Fallbeispiele, jeweils ergänzt durch ein Fachgespräch. Eines davon ist immer eine Reanimation.
+
+? Wie viel Zeit steht in NRW für den schriftlichen Teil der Rettungssanitäterprüfung zur Verfügung?
++ 120 Minuten
+- 45 Minuten
+- 60 Minuten
+- 240 Minuten
+> So steht es in § 15 der Ausbildungs- und Prüfungsverordnung. Höchstens die Hälfte darf aus Auswahlfragen bestehen.
+
+? Wie viele Fortbildungsstunden pro Jahr verlangt das Rettungsgesetz NRW vom nichtärztlichen Personal?
++ Mindestens 30 Stunden
+- Mindestens 8 Stunden
+- Mindestens 16 Stunden
+- Mindestens 100 Stunden
+> § 5 RettG NRW verlangt jährlich mindestens 30 Stunden Fortbildung.
+
+? Welche Mindestqualifikation braucht in NRW die Person, die im Krankentransport den Patienten betreut?
++ Rettungssanitäter
+- Ersthelfer
+- Rettungshelfer
+- Notarzt
+> § 4 RettG NRW: Im Krankentransport betreut mindestens ein Rettungssanitäter, für das Fahren genügt die Qualifikation Rettungshelfer.
+
+? Welche Funktion übernimmt der Rettungssanitäter auf einem Rettungswagen in NRW typischerweise?
++ Fahrer und Teampartner des Notfallsanitäters
+- Alleinverantwortlicher Transportführer in der Notfallrettung
+- Vertretung des Notarztes
+- Leitender Disponent
+> Die Patientenbetreuung in der Notfallrettung liegt beim Notfallsanitäter. Der Rettungssanitäter fährt und arbeitet im Team mit.
+
+? Wer ist in NRW Träger des Rettungsdienstes?
++ Kreise und kreisfreie Städte
+- Das Bundesministerium für Gesundheit
+- Die gesetzlichen Krankenkassen
+- Die Hilfsorganisationen
+> Hilfsorganisationen und private Anbieter können beauftragt werden, der Träger bleibt aber Kreis oder kreisfreie Stadt.
+
+? Auf welcher Ebene ist der Rettungsdienst in Deutschland gesetzlich geregelt?
++ Auf Landesebene durch die Rettungsdienstgesetze
+- Auf Bundesebene durch ein einheitliches Rettungsdienstgesetz
+- Auf EU-Ebene durch eine Richtlinie
+- Allein durch Satzungen der Hilfsorganisationen
+> Rettungsdienst ist Ländersache, in NRW gilt das RettG NRW. Bundesrecht wie das SGB V betrifft vor allem die Leistungen der Krankenkassen.
+
+? Was erlaubt § 35 StVO (Sonderrechte)?
++ Von den Vorschriften der StVO abzuweichen, wenn höchste Eile geboten ist
+- Von anderen Verkehrsteilnehmern freie Bahn zu verlangen
+- Jede Verkehrsregel ohne Rücksicht auf andere zu missachten
+- Dauerhaft im Halteverbot vor der Wache zu parken
+> Sonderrechte (§ 35) befreien von StVO-Vorschriften. Das Wegerecht (§ 38) verpflichtet andere, freie Bahn zu schaffen.
+
+? Was bedeutet der gleichzeitige Einsatz von blauem Blinklicht und Einsatzhorn nach § 38 StVO?
++ Alle übrigen Verkehrsteilnehmer müssen sofort freie Bahn schaffen
+- Das Einsatzfahrzeug hat immer Vorfahrt und haftet nicht
+- Nur Fahrzeuge auf derselben Spur müssen ausweichen
+- Es handelt sich lediglich um eine Warnung vor einer Einsatzstelle
+> Blaulicht allein warnt nur. Das Wegerecht entsteht erst durch Blaulicht und Einsatzhorn zusammen.
+
+? Mit welcher Grundhaltung dürfen Sonderrechte ausgeübt werden?
++ Nur unter gebührender Berücksichtigung der öffentlichen Sicherheit und Ordnung
+- Ohne Einschränkung, sobald ein Alarm vorliegt
+- Nur mit Genehmigung der Polizei
+- Nur außerhalb geschlossener Ortschaften
+> § 35 Abs. 8 StVO. Wer bei Rot fährt, muss sich vergewissern, dass die anderen das Fahrzeug bemerkt haben.
+
+? Welcher Paragraf des Strafgesetzbuches regelt die Verletzung von Privatgeheimnissen (Schweigepflicht)?
++ § 203 StGB
+- § 34 StGB
+- § 223 StGB
+- § 323c StGB
+> § 34 ist der rechtfertigende Notstand, § 223 die Körperverletzung, § 323c die unterlassene Hilfeleistung.
+
+? Welcher Paragraf des Strafgesetzbuches regelt die unterlassene Hilfeleistung?
++ § 323c StGB
+- § 34 StGB
+- § 203 StGB
+- § 239 StGB
+> Hilfe muss erforderlich und zumutbar sein. § 239 regelt die Freiheitsberaubung.
+
+? Ein einwilligungsfähiger Patient lehnt den Transport nach Aufklärung ab. Was ist richtig?
++ Seine Entscheidung respektieren, über Risiken aufklären und alles dokumentieren
+- Ihn mit Unterstützung der Angehörigen trotzdem mitnehmen
+- Ihn fixieren, weil die Transportpflicht vorgeht
+- Kommentarlos wegfahren, weil keine Dokumentation nötig ist
+> Der Wille des einwilligungsfähigen Patienten geht vor. Zur Dokumentation gehören Aufklärung, Zustand, Zeugen und möglichst eine Unterschrift.
+
+? Auf welcher Grundlage darf ein bewusstloser Patient behandelt werden, dessen Wille nicht bekannt ist?
++ Mutmaßliche Einwilligung
+- Ausdrückliche Einwilligung
+- Einwilligung durch die Leitstelle
+- Gar nicht, bis ein Betreuer erreicht ist
+> Man geht davon aus, dass der Patient einer notwendigen Behandlung zustimmen würde.
+
+? Ab wann ist ein minderjähriger Patient einwilligungsfähig?
++ Es kommt auf die Einsichts- und Urteilsfähigkeit im Einzelfall an
+- Immer erst ab 18 Jahren
+- Immer ab 12 Jahren
+- Sobald er einen Personalausweis besitzt
+> Eine starre Altersgrenze gibt es nicht. Im Zweifel müssen die Sorgeberechtigten zustimmen, im Notfall wird ohne Verzögerung geholfen.
+
+? Ein Passant filmt einen Verletzten im Rettungswagen. Welche Vorschrift schützt den Patienten strafrechtlich?
++ § 201a StGB: Verletzung des höchstpersönlichen Lebensbereichs durch Bildaufnahmen
+- § 323c StGB: Unterlassene Hilfeleistung in jedem Fall
+- § 38 StVO: Wegerecht
+- § 34 StGB: Rechtfertigender Notstand
+> § 201a StGB schützt auch Aufnahmen, die die Hilflosigkeit einer Person zur Schau stellen.
+
+? Wer darf ein aktives, einweisungspflichtiges Medizinprodukt am Patienten anwenden?
++ Personen, die in genau dieses Gerät eingewiesen sind
+- Jeder, der einen Erste-Hilfe-Kurs besucht hat
+- Nur der Gerätebeauftragte
+- Jeder, der die Gebrauchsanweisung dabei hat
+> Die Einweisung ist gerätebezogen und wird dokumentiert. Dazu gehört vor jeder Anwendung eine Funktionsprüfung.
+
+? Was tun Sie, wenn beim Fahrzeugcheck ein Defibrillator einen Fehler meldet?
++ Gerät außer Betrieb nehmen, kennzeichnen, melden und ersetzen
+- Gerät im Fahrzeug lassen und auf den nächsten Tag hoffen
+- Gerät selbst aufschrauben und reparieren
+- Nur den Akku entnehmen und wieder einsetzen, ohne den Fehler zu melden
+> Defekte Medizinprodukte dürfen nicht angewendet werden. Reparieren darf nur befugtes Fachpersonal.
+
+? Welche Aussage zum Krankentransport im Vergleich zur Notfallrettung ist richtig?
++ Krankentransport versorgt Patienten mit Betreuungsbedarf, die keine Notfallpatienten sind
+- Krankentransport ist dasselbe wie eine Taxifahrt
+- Krankentransport erfolgt immer mit Notarzt
+- Krankentransport ist nur zwischen zwei Kliniken möglich
+> Notfallpatienten sind in Lebensgefahr oder es drohen schwere Schäden, wenn sie nicht sofort Hilfe bekommen.
+
+?? Welche Angaben gehören in das Einsatzprotokoll?
++ Erhobene Vitalwerte mit Uhrzeit
++ Durchgeführte Maßnahmen
++ Verlauf und Übergabe
+- Persönliche Vermutungen über den Charakter des Patienten
+- Private Telefonnummern der Besatzung
+> Das Protokoll ist sachlich, zeitnah, vollständig und lesbar zu führen.
+
+?? In welchen Fällen darf die Schweigepflicht durchbrochen werden?
++ Der Patient hat eine Entbindung von der Schweigepflicht erteilt
++ Es besteht eine gesetzliche Meldepflicht
++ Es liegt ein rechtfertigender Notstand vor
+- Ein Journalist fragt freundlich nach
+- Ein Kollege einer anderen Wache ist neugierig
+> Die Übergabe an das weiterbehandelnde Personal ist ebenfalls zulässig. Neugier und öffentliches Interesse genügen nicht.
+
+?? Welche Voraussetzungen müssen für eine wirksame Einwilligung vorliegen?
++ Der Patient ist einwilligungsfähig
++ Der Patient ist aufgeklärt
++ Die Einwilligung ist freiwillig
+- Die Einwilligung wurde notariell beglaubigt
+- Der Hausarzt hat zugestimmt
+> Die Einwilligung kann mündlich oder durch schlüssiges Verhalten erfolgen, etwa durch das Hinhalten des Arms.
+
+?? Welche Voraussetzungen gelten für den rechtfertigenden Notstand nach § 34 StGB?
++ Gegenwärtige Gefahr für ein Rechtsgut
++ Die Gefahr ist nicht anders abwendbar
++ Das geschützte Interesse überwiegt wesentlich
+- Ein schriftlicher Auftrag der Polizei liegt vor
+- Der Handelnde ist verbeamtet
+> Die Tat muss außerdem ein angemessenes Mittel sein.
+
+?? Welche Aufgaben hat die Leitstelle?
++ Notrufe über 112 entgegennehmen
++ Rettungsmittel disponieren
++ Einsätze koordinieren und dokumentieren
+- Abrechnung mit den Krankenkassen als Kernaufgabe
+- Diagnosen abschließend stellen
+> Oft leitet die Leitstelle Anrufer auch zur Telefonreanimation an.
+
+T Nennen Sie die vier Ausbildungsabschnitte zum Rettungssanitäter. | 4
+= Theoretisch-praktische Ausbildung an der Schule | theor | schule | grundlehrgang | fachlehrgang
+= Klinisch-praktische Ausbildung | klini | krankenhaus
+= Ausbildung auf der Lehrrettungswache | rettungswache | wache
+= Abschlusslehrgang mit Prüfung | abschluss | prüfungslehrgang
+> 240, 80, 160 und 40 Stunden, zusammen 520.
+
+T Wie nennt man die besondere rechtliche Stellung, durch die Rettungsdienstpersonal im Einsatz verpflichtet ist, Schaden vom Patienten abzuwenden (§ 13 StGB)? | 1
+= Garantenstellung | garant
+> Wer als Garant notwendige Hilfe unterlässt, kann sich wegen Körperverletzung oder Tötung durch Unterlassen strafbar machen, nicht nur wegen unterlassener Hilfeleistung.
+
+T Nennen Sie drei Qualifikationen, die im Rettungsdienst in NRW eingesetzt werden. | 3
+= Rettungshelfer | rettungshelfer
+= Rettungssanitäter | rettungssanit
+= Notfallsanitäter | notfallsanit
+= Rettungsassistent | rettungsassist
+= Notarzt | notarzt | notärzt
+> Der Rettungsassistent ist die Vorgängerqualifikation des Notfallsanitäters. Die Übergangsfrist für seinen Einsatz als Patientenbetreuer in der Notfallrettung läuft in NRW Ende 2026 aus.
+
+T Welche drei Formen der Einwilligung unterscheidet man? | 3
+= Ausdrückliche Einwilligung | ausdrück | mündlich | schriftlich | explizit
+= Konkludente (schlüssige) Einwilligung | konkludent | schlüssig | stillschweig
+= Mutmaßliche Einwilligung | mutmaß
+> Beispiel für konkludent: Der Patient krempelt zum Blutdruckmessen den Ärmel hoch.
+
+T Nennen Sie drei Gründe, warum eine sorgfältige Einsatzdokumentation wichtig ist. | 3
+= Rechtliche Absicherung / Beweis | recht | beweis | haftung | nachweis | absicher
+= Information für die weiterbehandelnde Klinik | klinik | krankenhaus | weiterbehand | übergabe | information
+= Verlauf nachvollziehen | verlauf | nachvollzieh
+= Qualitätsmanagement | qualität | auswert | statistik
+= Abrechnung | abrechn
+> Was nicht dokumentiert ist, lässt sich später kaum belegen.
+
+T Ein Patient verweigert den Transport. Nennen Sie drei Dinge, die Sie dokumentieren. | 3
+= Aufklärung über Risiken und Folgen | aufklär | aufgeklärt | risik | folgen
+= Zustand und Vitalwerte | vital | zustand | befund
+= Einwilligungsfähigkeit / Orientierung | einwilligungsf | orient | einsichts | bewusst
+= Zeugen | zeug
+= Unterschrift des Patienten | unterschr
+= Angebot der erneuten Alarmierung | 112 | erneut
+> Bei Zweifeln an der Einwilligungsfähigkeit wird ein Notarzt und gegebenenfalls die Polizei hinzugezogen.

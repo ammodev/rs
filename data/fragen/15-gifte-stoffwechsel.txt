@@ -1,0 +1,268 @@
+# gifte | Vergiftungen & Stoffwechsel | Toxikologie, Gase, Drogen, Verätzungen, Diabetes, Sepsis, Exsikkose | C9
+
+? Welche Telefonnummer hat die Informationszentrale gegen Vergiftungen in Bonn, die für NRW zuständig ist?
++ 0228 19240
+- 0228 11617
+- 0228 19222
+- 0228 11880
+> Vorher möglichst Stoff, Menge, Zeitpunkt, Alter und Gewicht in Erfahrung bringen.
+
+? Was hat bei einem Einsatz mit Verdacht auf Vergiftung durch Gase Vorrang?
++ Eigenschutz und Rettung durch Atemschutzträger
+- Sofortiges Betreten, um den Puls zu tasten
+- Atemspende Mund zu Mund am Fundort
+- Suche nach der Verpackung im belasteten Raum
+> Gefährdete Bereiche betritt nur die Feuerwehr mit geeignetem Atemschutz.
+
+? Welche Eigenschaft macht Kohlenmonoxid besonders gefährlich?
++ Es ist farblos, geruchlos und nicht reizend
+- Es riecht stechend und reizt stark die Augen
+- Es ist als gelbgrüne Wolke am Boden sichtbar
+- Es riecht intensiv nach faulen Eiern
+> Quellen sind unter anderem defekte Thermen, Holzkohlegrills und Brände. CO-Warner schützen.
+
+? Was ist die wichtigste Behandlung bei einer Kohlenmonoxidvergiftung?
++ Hochdosiert Sauerstoff, auch bei normaler SpO2
+- Sauerstoff erst, wenn die SpO2 unter 85 % fällt
+- Rückatmung in eine Tüte über mehrere Minuten
+- Reichlich Flüssigkeit trinken und abwarten
+> CO bindet weit stärker an Hämoglobin als Sauerstoff. Eine Druckkammerbehandlung kann nötig sein.
+
+? Wo ist mit einer gefährlichen Ansammlung von Kohlendioxid am ehesten zu rechnen?
++ In Gärkellern und Silos in Bodennähe
+- In offenen Dachstühlen unter dem First
+- Auf Balkonen an der Wetterseite
+- In gut gelüfteten Treppenhäusern oben
+> CO2 ist schwerer als Luft und sammelt sich in Senken und Kellern.
+
+? An welches Gift denken Sie neben CO bei einem bewusstlosen Opfer eines Wohnungsbrandes besonders?
++ Zyanid (Blausäure)
+- Methanol
+- Paracetamol
+- Digitalis
+> Blausäure entsteht beim Verbrennen von Kunststoffen und blockiert die Zellatmung. Ein Antidot ist Hydroxocobalamin.
+
+? Welche Trias ist typisch für eine Opiatüberdosis?
++ Bewusstlosigkeit, Atemdepression, enge Pupillen
+- Unruhe, schnelle Atmung, weite Pupillen
+- Krampfanfall, hohes Fieber, weite Pupillen
+- Euphorie, Bluthochdruck, rote trockene Haut
+> Lebensbedrohlich ist vor allem die Atemdepression: zuerst beatmen.
+
+? Warum müssen Patienten nach erfolgreicher Naloxon-Gabe weiter überwacht werden?
++ Die Atemdepression kann erneut auftreten
+- Naloxon erzeugt selbst eine lange Narkose
+- Der Blutzucker fällt danach regelmäßig ab
+- Die Pupillen bleiben dauerhaft gelähmt
+> Naloxon wirkt oft kürzer als das Opiat. Außerdem kann ein Entzug mit Unruhe auftreten.
+
+? Welche Störung muss bei einem stark alkoholisierten, bewusstseinsgetrübten Patienten immer ausgeschlossen werden?
++ Hypoglykämie
+- Hyperthyreose
+- Harnverhalt
+- Laktoseintoleranz
+> Auch Schädel-Hirn-Trauma und Unterkühlung werden leicht dem Alkohol zugeschrieben.
+
+? Welche Gewebeschädigung verursachen Laugen typischerweise?
++ Kolliquationsnekrose mit tiefem Eindringen
+- Koagulationsnekrose mit schützendem Schorf
+- Oberflächliche Rötung ohne Gewebeschaden
+- Erfrierung durch starken Wärmeentzug
+> Säuren erzeugen eine Koagulationsnekrose, die das weitere Eindringen eher begrenzt.
+
+? Ein Patient hat versehentlich Rohrreiniger geschluckt. Was ist richtig?
++ Kein Erbrechen auslösen
+- Sofort Erbrechen auslösen
+- Aktivkohle in hoher Dosis geben
+- Mit Essigwasser neutralisieren
+> Beim Erbrechen wird die Speiseröhre ein zweites Mal verätzt. Mund ausspülen, höchstens wenig Wasser schluckweise.
+
+? Warum ist das Verschlucken von Spülmittel vor allem gefährlich?
++ Der Schaum kann in die Lunge aspiriert werden
+- Die Tenside lösen rasch eine Hypoglykämie aus
+- Das Mittel lähmt innerhalb von Minuten die Nerven
+- Der Magen wird dadurch regelmäßig durchbrochen
+> Kein Erbrechen auslösen und nicht viel trinken lassen. Als Entschäumer dient Simeticon.
+
+? Welches Bild passt zu einer Vergiftung mit Organophosphaten (Alkylphosphaten)?
++ Speichelfluss, enge Pupillen und Bradykardie
+- Trockener Mund, weite Pupillen und Fieber
+- Rosige Haut, ruhige Atmung und gute Laune
+- Verstopfung, hoher Blutdruck und Nasenbluten
+> Die Stoffe werden auch über die Haut aufgenommen. Antidot ist Atropin, Eigenschutz hat Vorrang.
+
+? Welches Organ wird bei einer Paracetamol-Überdosis vor allem geschädigt?
++ Leber
+- Lunge
+- Milz
+- Harnblase
+> Die Beschwerden kommen verzögert. Das Antidot Acetylcystein wirkt am besten früh.
+
+? Ein ansprechbarer Diabetiker mit sicherem Schluckvermögen ist unterzuckert. Was geben Sie?
++ Traubenzucker oder ein zuckerhaltiges Getränk
+- Sein gewohntes Insulin in halber Menge
+- Ein Light-Getränk mit Süßstoff
+- Ein Glas Wasser und eine salzige Brühe
+> Danach Blutzucker kontrollieren und länger wirkende Kohlenhydrate nachgeben.
+
+? Welche Zeichen sind typisch für eine rasch einsetzende Hypoglykämie?
++ Kaltschweißigkeit, Zittern und Verhaltensänderung
+- Starker Durst, häufiges Wasserlassen und Müdigkeit
+- Tiefe Atmung mit Acetongeruch und trockene Haut
+- Langsam zunehmende Sehschwäche über mehrere Wochen
+> Eine Hypoglykämie kann wie ein Schlaganfall oder Alkoholrausch wirken.
+
+? Welche Atmung ist typisch für die diabetische Ketoazidose?
++ Kußmaul-Atmung: tief und regelmäßig
+- Biot-Atmung: Pausen zwischen gleich tiefen Zügen
+- Cheyne-Stokes-Atmung: an- und abschwellend
+- Schnappatmung: einzelne, seltene Atemzüge
+> Der Körper atmet CO2 ab, um die Übersäuerung auszugleichen.
+
+? Was versteht man unter einer Sepsis?
++ Lebensbedrohliche Organfunktionsstörung durch eine Infektion
+- Örtlich begrenzte Rötung an einer kleinen Schürfwunde
+- Allergische Reaktion auf die Gabe eines Antibiotikums
+- Erhöhte Körpertemperatur nach körperlicher Anstrengung
+> Ursache ist eine fehlgesteuerte Antwort des Körpers auf die Infektion. Zeit ist entscheidend.
+
+? Welche Veränderung der Vitalwerte passt am besten zu einer Sepsis?
++ Schnelle Atmung, Tachykardie und Blutdruckabfall
+- Langsame Atmung, Bradykardie und Blutdruckanstieg
+- Normale Atmung, Bradykardie und Untertemperatur allein
+- Schnelle Atmung, langsamer Puls und hoher Blutdruck
+> Auch Bewusstseinsveränderungen sind typisch. Die Temperatur kann erhöht oder erniedrigt sein.
+
+? Was beschreibt der Begriff Exsikkose?
++ Austrocknung des Körpers durch Flüssigkeitsmangel
+- Überwässerung des Körpers bei Nierenversagen
+- Übersäuerung des Blutes durch Sauerstoffmangel
+- Vergiftung des Blutes durch Bakteriengifte
+> Besonders gefährdet sind alte Menschen und Säuglinge.
+
+?? Über welche Wege können Gifte in den Körper gelangen?
++ Über den Magen-Darm-Trakt
++ Über die Atemwege
++ Über die Haut
+- Über die Haare
+- Über die Fingernägel
+> Außerdem durch Injektion, Bisse und Stiche.
+
+?? Welche Angaben sind für die Giftinformationszentrale wichtig?
++ Art und Menge des Stoffes
++ Zeitpunkt der Aufnahme
++ Alter und Gewicht des Betroffenen
+- Konfession des Betroffenen
+- Krankenkasse des Betroffenen
+> Verpackungen, Pflanzenreste oder Erbrochenes sichern, ohne sich selbst zu gefährden.
+
+?? Welche Zeichen passen zu einer Kohlenmonoxidvergiftung?
++ Kopfschmerzen
++ Schwindel und Übelkeit
++ Bewusstseinsstörung
+- Starker Niesreiz
+- Gelbfärbung der Haut
+> Klagen mehrere Personen im selben Gebäude gleichzeitig, sofort an CO denken.
+
+?? Welche Zeichen passen zu einer hyperglykämischen Entgleisung?
++ Starker Durst
++ Häufiges Wasserlassen
++ Trockene Haut und Schleimhäute
+- Plötzlicher Heißhunger mit Kaltschweiß innerhalb von Minuten
+- Feuchte Haut bei Blutzucker unter 40 mg/dl
+> Sie entwickelt sich meist über Stunden bis Tage.
+
+?? Welche Infektionsherde können eine Sepsis auslösen?
++ Lungenentzündung
++ Harnwegsinfekt
++ Infizierte Wunde
+- Knochenbruch ohne Hautverletzung
+- Kurzsichtigkeit
+> Auch Katheter, Bauchraum und Hirnhäute kommen infrage.
+
+?? Welche Maßnahmen sind bei einer Laugenverätzung der Haut richtig?
++ Eigenschutz mit Handschuhen
++ Benetzte Kleidung entfernen
++ Ausgiebig mit Wasser spülen
+- Mit einer Säure neutralisieren
+- Fettcreme auftragen und abdecken
+> Beim Auge vom inneren zum äußeren Augenwinkel spülen und das gesunde Auge schützen.
+
+T Nennen Sie die Fragen, die Sie bei einer Vergiftung klären müssen („W-Fragen“). Nennen Sie vier. | 4
+= Was wurde aufgenommen? | was | welcher stoff | welches | stoff | substanz
+= Wie viel? | wie viel | wieviel | menge | dosis
+= Wann? | wann | zeit
+= Wer ist betroffen (Alter, Gewicht)? | wer | alter | gewicht
+= Wie wurde es aufgenommen? | wie wurde | wie auf | wie genommen | weg | aufnahmeart | aufnahmeweg | geschluckt | eingeatmet
+= Warum? | warum | weshalb | wieso | absicht | suizid
+= Wo ist es passiert? | wo
+> Auch bisherige Maßnahmen und Erbrechen sind wichtig.
+
+T Nennen Sie die Antidote bei einer Überdosierung mit Opiaten und mit Benzodiazepinen. | 2
+= Opiate: Naloxon | naloxon | narcanti
+= Benzodiazepine: Flumazenil | flumazenil | anexate
+> Beide können kürzer wirken als das eingenommene Mittel. Flumazenil kann Krampfanfälle auslösen und wird deshalb nur zurückhaltend ärztlich eingesetzt.
+
+T Nennen Sie drei Symptome einer Unterzuckerung. | 3
+= Kaltschweißigkeit | schweiß | schwitz
+= Zittern | zitter
+= Heißhunger | hunger
+= Unruhe / Aggressivität | unruh | aggress | verhalten
+= Herzrasen | tachykard | herzras | schneller puls | hoher puls | erhöhter puls | puls schnell | puls erhöht | puls steigt | hohe herzfreq
+= Blässe | bläss | blass
+= Verwirrtheit / Bewusstseinsstörung | verwirr | bewusst
+= Krampfanfall | krampf
+= Kopfschmerzen, Schwäche oder Konzentrationsstörung | kopfschm | schwäche | konzentr | schwindel
+= Sprach- oder Sehstörung, Lähmung | sprach | sehstör | lähm
+> Jeder bewusstseinsgestörte Patient bekommt eine Blutzuckermessung.
+
+T Wie heißt die Stoffwechselentgleisung mit Übersäuerung, die vor allem beim Typ-1-Diabetes durch Insulinmangel entsteht? | 1
+= Ketoazidose | ketoazid
+> Typisch sind Kußmaul-Atmung und Acetongeruch.
+
+T Nennen Sie drei Maßnahmen bei einem bewusstlosen, spontan atmenden Patienten mit Verdacht auf Tablettenvergiftung. | 3
+= Stabile Seitenlage | seitenlage
+= Atemweg freihalten / Absaugbereitschaft | atemweg | absaug
+= Sauerstoff | sauerstoff | o2
+= Notarzt | notarzt | notärzt
+= Vitalwerte überwachen | vital | monitor | überwach
+= Blutzucker messen | blutzucker | bz
+= Wärmeerhalt | wärme
+= Packungen und Reste asservieren | packung | asserv | tablettenreste | reste | mitnehm
+> Bei suizidaler Absicht den Patienten nie allein lassen.
+
+T Nennen Sie drei Anzeichen einer Exsikkose. | 3
+= Trockene Schleimhäute | schleimh | trocken | zunge
+= Stehende Hautfalten | hautfalt | hautturgor
+= Wenig, dunkler Urin | urin
+= Schneller Puls | tachykard | schneller puls | hoher puls | erhöhter puls | puls schnell | puls erhöht | puls steigt | hohe herzfreq
+= Niedriger Blutdruck | niedriger blutdr | niedrigen blutdr | blutdruckabf | blutdruck niedrig | blutdruck fällt | blutdruck sinkt | hypoton
+= Verwirrtheit | verwirr | bewusst
+= Schwäche und Schwindel | schwäch | schwindel
+= Durst | durst
+> Bei alten Menschen ist Verwirrtheit oft das erste auffällige Zeichen.
+
+T Welche drei Kriterien erfasst der qSOFA-Score? | 3
+= Atemfrequenz ab 22 pro Minute | atemfreq | atmung | tachypn | 22
+= Veränderte Bewusstseinslage | bewusst | gcs | vigilanz | mental
+= Systolischer Blutdruck bis 100 mmHg | blutdruck | systol | rr | 100
+> Er ist ein Hinweis, schließt eine Sepsis aber bei unauffälligem Ergebnis nicht aus.
+
+T Wie nennt man ein Gegenmittel, das die Wirkung eines Giftes gezielt aufhebt oder abschwächt? | 1
+= Antidot | antidot | gegengift
+> Beispiele sind Naloxon, Atropin und Hydroxocobalamin.
+
+T Nennen Sie drei Stoffgruppen oder Fälle, bei denen Erbrechen keinesfalls ausgelöst werden darf. | 3
+= Säuren | säure
+= Laugen | lauge
+= Schaumbildner / Spülmittel | schaum | spülmittel | tensid | seife
+= Lösungsmittel / Benzin / Lampenöl | lösungsmittel | benzin | lampenöl | kohlenwasserstoff | petrol
+= Bewusstseinsgestörte Personen | bewusst
+= Krampfende Personen | krampf
+= Unbekannte Stoffe | unbekannt
+> Im Rettungsdienst wird Erbrechen praktisch nie ausgelöst.
+
+T Welche zwei Blutzuckereinheiten sind gebräuchlich? | 2
+= Milligramm pro Deziliter | mg/dl | milligramm
+= Millimol pro Liter | mmol | millimol
+> 1 mmol/l entspricht etwa 18 mg/dl.

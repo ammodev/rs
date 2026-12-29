@@ -1,0 +1,272 @@
+# pharma | Pharmakologie & Assistenz | Arzneimittelrecht, Applikationsarten, Infusion, Notfallmedikamente, Sauerstoff | A7
+
+? Was beschreibt die Pharmakokinetik?
++ Was der Körper mit dem Arzneistoff macht
+- Was der Arzneistoff im Körper bewirkt
+- Wie ein Arzneimittel industriell hergestellt wird
+- Wie ein Arzneimittel rechtlich zugelassen wird
+> Dazu gehören Aufnahme, Verteilung, Verstoffwechselung und Ausscheidung. Die Wirkung am Körper beschreibt die Pharmakodynamik.
+
+? Welches Organ ist beim Verstoffwechseln von Arzneistoffen am wichtigsten?
++ Leber
+- Milz
+- Lunge
+- Harnblase
+> Ausgeschieden werden viele Stoffe anschließend über die Nieren.
+
+? Was ist der First-Pass-Effekt?
++ Abbau eines Teils des Wirkstoffs bei der ersten Leberpassage
+- Verstärkte Wirkung bei der allerersten Einnahme eines Stoffes
+- Sofortige Ausscheidung des Wirkstoffs über die Ausatemluft
+- Allergische Reaktion beim ersten Kontakt mit einem Arzneistoff
+> Er betrifft vor allem geschluckte Arzneimittel und wird bei sublingualer oder intravenöser Gabe weitgehend umgangen.
+
+? Was ist eine Kontraindikation?
++ Ein Grund, der gegen die Anwendung spricht
+- Ein Grund, der für die Anwendung spricht
+- Eine unerwünschte Wirkung nach der Anwendung
+- Die Menge, die pro Gabe verabreicht wird
+> Der Grund für die Anwendung heißt Indikation.
+
+? Was ist der Hauptzweck des Arzneimittelgesetzes?
++ Sichere, wirksame und hochwertige Arzneimittel gewährleisten
+- Die Preise aller Arzneimittel in den Apotheken festsetzen
+- Die Ausbildung des Personals im Rettungsdienst regeln
+- Den Umgang mit Suchtstoffen abschließend überwachen
+> Der Zweck steht in § 1 AMG. Suchtstoffe regelt zusätzlich das Betäubungsmittelgesetz.
+
+? Welche Betäubungsmittel sind nach dem BtMG verkehrsfähig und verschreibungsfähig?
++ Die Stoffe der Anlage III
+- Die Stoffe der Anlage I
+- Die Stoffe der Anlage II
+- Gar keine der gelisteten Stoffe
+> Anlage I: nicht verkehrsfähig. Anlage II: verkehrsfähig, aber nicht verschreibungsfähig.
+
+? Wie werden Betäubungsmittel auf dem Rettungsmittel aufbewahrt?
++ Gesondert und gegen unbefugte Entnahme gesichert
+- Offen im Notfallrucksack bei den Infusionen
+- Im Handschuhfach des Fahrers ohne Verschluss
+- In der Jackentasche eines Besatzungsmitglieds
+> Zugang, Verbrauch und auch Verwurf werden lückenlos dokumentiert.
+
+? Welche Applikationsart führt in der Regel am schnellsten zum Wirkeintritt?
++ Intravenös
+- Oral
+- Subkutan
+- Rektal
+> Der Wirkstoff gelangt direkt in den Kreislauf.
+
+? Wohin wird bei der sublingualen Gabe das Medikament verabreicht?
++ Unter die Zunge
+- In den Muskel
+- In die Nasenhöhle
+- Unter die Haut
+> Die Mundschleimhaut nimmt den Wirkstoff rasch auf.
+
+? Welcher Zugangsweg bietet sich an, wenn im Notfall kein venöser Zugang gelingt?
++ Intraossär
+- Subkutan
+- Oral
+- Transdermal
+> Beim intraossären Zugang wird in den Markraum eines Knochens punktiert.
+
+? Ein Ampulleninhalt ist trüb, obwohl er klar sein sollte. Wie verhalten Sie sich?
++ Ampulle nicht verwenden und eine neue nehmen
+- Ampulle kräftig schütteln, bis sie klar ist
+- Inhalt langsamer als gewöhnlich spritzen lassen
+- Inhalt vor der Gabe in der Hand anwärmen
+> Geprüft werden auch Name, Konzentration, Verfalldatum und Unversehrtheit.
+
+? Wie wird die Tropfkammer einer Infusion vor dem Entlüften des Schlauchs gefüllt?
++ Etwa zur Hälfte
+- Bis zum oberen Rand
+- Sie bleibt vollständig leer
+- Nur mit wenigen Tropfen
+> So lassen sich die Tropfen zählen und es gelangt keine Luft in den Schlauch.
+
+? Wie viele Tropfen entsprechen bei einer wässrigen Infusionslösung und einem üblichen Infusionsbesteck etwa 1 ml?
++ 20 Tropfen
+- 5 Tropfen
+- 60 Tropfen
+- 100 Tropfen
+> Mit dieser Faustregel lässt sich die Tropfgeschwindigkeit berechnen.
+
+? Ein Arzt ordnet 500 ml Infusion über 60 Minuten an. Wie viele Tropfen pro Minute sind das ungefähr?
++ 167
+- 83
+- 250
+- 500
+> 500 ml mal 20 Tropfen sind 10.000 Tropfen, geteilt durch 60 Minuten.
+
+? Wozu dient Naloxon?
++ Aufheben der Wirkung von Opioiden
+- Aufheben der Wirkung von Benzodiazepinen
+- Senken eines zu hohen Blutzuckers
+- Hemmen der Verklumpung von Blutplättchen
+> Benzodiazepine werden durch Flumazenil antagonisiert.
+
+? Welches Medikament wird häufig gegen Übelkeit und Erbrechen eingesetzt?
++ Dimenhydrinat
+- Amiodaron
+- Urapidil
+- Flumazenil
+> Dimenhydrinat ist ein Antihistaminikum. Häufige Nebenwirkung ist Müdigkeit.
+
+? Welches Medikament erweitert beim Asthmaanfall die Bronchien?
++ Salbutamol
+- Urapidil
+- Heparin
+- Midazolam
+> Salbutamol ist ein Beta-2-Sympathomimetikum und wird meist vernebelt inhaliert.
+
+? Welches Medikament steigert bei einer bedrohlich langsamen Herzfrequenz den Puls?
++ Atropin
+- Urapidil
+- Furosemid
+- Midazolam
+> Atropin hemmt die Wirkung des Parasympathikus am Herzen.
+
+? Eine 3-Liter-Sauerstoffflasche steht bei 200 bar. Wie viel Sauerstoff enthält sie rechnerisch?
++ 600 Liter
+- 200 Liter
+- 300 Liter
+- 6.000 Liter
+> Flaschenvolumen mal Fülldruck: 3 mal 200.
+
+? Eine 10-Liter-Sauerstoffflasche zeigt 150 bar. Der Patient erhält 6 l/min. Wie lange reicht der Vorrat ohne Reserve?
++ 250 Minuten
+- 90 Minuten
+- 150 Minuten
+- 900 Minuten
+> 10 mal 150 = 1.500 Liter, geteilt durch 6.
+
+?? Welche Sicherheitsregeln gelten beim Umgang mit Sauerstoffflaschen?
++ Ventile und Anschlüsse frei von Öl und Fett halten
++ Flaschen gegen Umfallen und Herabfallen sichern
++ Offenes Feuer und Rauchen in der Umgebung verhindern
+- Schwergängige Ventile mit Handcreme oder Fett gängig machen
+- Das Flaschenventil ruckartig vollständig aufdrehen
+> Sauerstoff brennt nicht selbst, fördert aber die Verbrennung stark. Fett kann sich in reinem Sauerstoff unter Druck von selbst entzünden.
+
+?? Welche Applikationsarten sind parenteral, umgehen also den Magen-Darm-Trakt?
++ Intravenös
++ Intramuskulär
++ Subkutan
+- Oral
+- Über eine Magensonde
+> Oral und über eine Magensonde verabreichte Mittel zählen zur enteralen Gabe. Auch die rektale Gabe wird meist dazugerechnet.
+
+?? Welche Zeichen sprechen für eine paravenöse (fehlliegende) Infusion?
++ Schwellung an der Einstichstelle
++ Schmerzen an der Einstichstelle
++ Infusion läuft stockend oder gar nicht
+- Plötzlicher Anstieg des Blutzuckers
+- Rückgang der Atemfrequenz
+> Die Infusion sofort stoppen und die verantwortliche Person informieren.
+
+?? Was bereiten Sie für die Assistenz beim Legen eines venösen Zugangs vor?
++ Stauschlauch
++ Hautantiseptikum
++ Venenverweilkanüle und Fixierpflaster
+- Guedeltubus
+- Beckenschlinge
+> Außerdem Tupfer, Handschuhe, Abwurfbehälter und je nach Anordnung eine Spüllösung oder Infusion.
+
+?? Was ist beim Vorbereiten einer Infusion richtig?
++ Lösung auf Verfalldatum, Trübung und Unversehrtheit prüfen
++ Schlauch vollständig entlüften
++ Einstichdorn und Anschlussstücke steril halten
+- Rollenklemme vor dem Anstechen ganz öffnen
+- Angebrochene Infusionen für den nächsten Einsatz aufheben
+> Die Rollenklemme wird vor dem Anstechen geschlossen.
+
+?? Welche Aufgaben übernimmt der Rettungssanitäter typischerweise bei der Medikamentengabe durch den Notarzt?
++ Medikament nach Anordnung vorbereiten
++ Ampulle vorzeigen und Name sowie Konzentration ansagen
++ Aufgezogene Spritze eindeutig beschriften
+- Dosis nach eigenem Ermessen ändern
+- Unbeschriftete Spritzen auf Vorrat aufziehen
+> Die Anordnung wird im Closed-Loop-Verfahren wiederholt.
+
+T Nennen Sie alle sechs Punkte der 6-R-Regel. | 6
+= Richtiger Patient | patient
+= Richtiges Medikament | medikament | arzneimittel | wirkstoff
+= Richtige Dosis | dosis | dosierung | menge
+= Richtige Applikationsart | applikation | verabreichung | weg | art
+= Richtiger Zeitpunkt | zeit
+= Richtige Dokumentation | dokument
+> Manche Einrichtungen ergänzen weitere R.
+
+T Nennen Sie vier Applikationsarten für Arzneimittel. | 4
+= Intravenös | intravenös | i.v | iv | venös
+= Intramuskulär | intramusk | muskel | i.m
+= Subkutan | subkutan | unter die haut | s.c | sc
+= Oral | oral | schluck | tablette | p.o
+= Sublingual oder bukkal | sublingual | zunge | bukkal | wange
+= Inhalativ | inhal | vernebel
+= Intranasal | nasal | nase
+= Rektal | rektal
+= Intraossär | intraoss | knochen | i.o
+= Transdermal | transderm | pflaster
+> Der gewählte Weg bestimmt unter anderem, wie schnell der Stoff wirkt.
+
+T Welche vier Vorgänge durchläuft ein Arzneistoff im Körper (Pharmakokinetik)? | 4
+= Aufnahme (Resorption) | resorp | aufnahme | absorp
+= Verteilung (Distribution) | verteil | distribu
+= Verstoffwechselung (Metabolisierung) | metabol | stoffwechsel | verstoffwech | abbau | biotransf
+= Ausscheidung (Elimination) | ausscheid | elimin | exkret
+> Vor der Resorption wird gelegentlich noch die Freisetzung genannt.
+
+T Nennen Sie vier Dinge, die Sie an einer Ampulle vor dem Aufziehen prüfen. | 4
+= Name des Medikaments | name | wirkstoff | medikament
+= Konzentration und Menge | konzentrat | stärke | menge
+= Verfalldatum | verfall | haltbar | ablauf
+= Unversehrtheit | unversehrt | beschädig | riss | intakt | dicht
+= Aussehen der Lösung | trüb | klar | verfärb | farbe | ausflock | aussehen | schweb
+= Zugelassene Applikationsart | applikation
+> Zusätzlich gilt das Vier-Augen-Prinzip.
+
+T Nennen Sie drei Inhalte, mit denen eine aufgezogene Spritze oder deren Etikett gekennzeichnet wird. | 3
+= Name des Wirkstoffs | name | wirkstoff | medikament
+= Konzentration | konzentrat | mg | pro ml | stärke
+= Datum und Uhrzeit | datum | uhrzeit | zeit
+= Kürzel der aufziehenden Person | kürzel | handzeichen | unterschrift | wer
+> Unbeschriftete Spritzen werden verworfen.
+
+T Eine 5-Liter-Flasche steht bei 120 bar. Wie viel Liter Sauerstoff enthält sie rechnerisch, und wie viele Minuten reicht das bei 10 l/min? | 2
+= 600 Liter | 600 | 600l
+= 60 Minuten | 60 | 60min | 1 stunde | eine stunde | 1 h | 1h
+> Flaschenvolumen mal Fülldruck, geteilt durch den Flow.
+
+T Wozu werden im Rettungsdienst Acetylsalicylsäure und Heparin beim akuten Koronarsyndrom eingesetzt? Nennen Sie das jeweilige Wirkprinzip. | 2
+= ASS hemmt die Thrombozytenaggregation | thrombozyt | plättchen
+= Heparin hemmt die plasmatische Blutgerinnung | gerinnung | antikoag
+> Beide sollen verhindern, dass das Gerinnsel im Herzkranzgefäß weiter wächst.
+
+T Ordnen Sie den Medikamenten Adrenalin und Amiodaron ihren Einsatz bei der Reanimation zu: Welche Wirkung oder welchen Zweck haben sie? | 2
+= Adrenalin: verengt die Gefäße und verbessert die Durchblutung von Herz und Gehirn | gefäß | vasokonstrikt | durchblut | perfusion | kreislauf | sympath | blutdruck
+= Amiodaron: Antiarrhythmikum bei anhaltendem Kammerflimmern | antiarrhyth | rhythmus | kammerflimmern | vt | vf
+> Adrenalin wird bei der Reanimation des Erwachsenen mit 1 mg alle 3 bis 5 Minuten gegeben.
+
+T Nennen Sie das Medikament, das bei nachgewiesener Unterzuckerung eines bewusstlosen Patienten intravenös gegeben wird. | 1
+= Glucose (Traubenzucker) | glucose | glukose | dextrose | traubenzucker | g40 | g20 | g 40 | g 20
+> Nur über einen sicher liegenden Zugang, da Paravasate Gewebeschäden verursachen.
+
+T Nennen Sie drei Medikamentengruppen oder Wirkstoffe, die gegen Schmerzen eingesetzt werden. | 3
+= Paracetamol | paracetamol
+= Ibuprofen und andere NSAR | ibuprofen | nsar | nsaid | antiphlogist | diclofenac | acetylsalicyl | ass | aspirin
+= Metamizol | metamizol | novamin | novalgin
+= Opioide wie Fentanyl oder Morphin | opioid | opiat | fentanyl | morphin | morphium | piritramid | nalbuphin | tramadol | tilidin
+= Ketamin bzw. Esketamin | ketamin
+= Lachgas-Sauerstoff-Gemisch | lachgas
+= Methoxyfluran | methoxyflur | penthrop
+> Welche Mittel wer geben darf, regeln die örtlichen Vorgaben.
+
+T Nennen Sie drei Angaben, die Sie nach der Gabe eines Arzneimittels im Protokoll festhalten. | 3
+= Medikament | medikament | wirkstoff | name
+= Dosis | dosis | dosierung | menge
+= Uhrzeit | uhrzeit | zeit
+= Applikationsweg | applikation | weg | art
+= Wirkung und Nebenwirkungen | wirkung | verlauf
+= Anordnende oder verabreichende Person | anordn | wer | person | arzt
+> Bei Betäubungsmitteln kommt der gesonderte Nachweis hinzu.
