@@ -1,0 +1,446 @@
+# geriatrie | Geriatrie | Veränderungen im Alter, Sturz, Demenz und Delir, Medikamente, Vorsorge | C6
+
+? Welche Fraktur ist nach einem Sturz beim älteren Menschen wahrscheinlich, wenn ein Bein verkürzt und nach außen gedreht ist?
++ Hüftnahe Oberschenkelfraktur
+- Fraktur des Außenknöchels
+- Fraktur der Kniescheibe
+- Fraktur der Mittelfußknochen
+> Osteoporose begünstigt den Bruch schon bei einem Sturz aus dem Stand.
+
+? Warum kann ein Herzinfarkt bei hochbetagten oder diabetischen Menschen übersehen werden?
++ Weil der typische Brustschmerz fehlen kann
+- Weil das Herz im Alter schmerzfrei schlägt
+- Weil er nur bei jungen Menschen vorkommt
+- Weil das EKG im Alter immer unauffällig ist
+> Atemnot, Schwäche, Übelkeit oder Verwirrtheit können die einzigen Zeichen sein.
+
+? Welche Vorgehensweise ist bei einem schwerhörigen älteren Patienten sinnvoll?
++ Blickkontakt suchen und deutlich, langsam sprechen
+- Sehr laut von hinten in das bessere Ohr rufen
+- Nur noch mit den Angehörigen über ihn sprechen
+- Die Anamnese auslassen und direkt transportieren
+> Hörgerät und Brille einsetzen lassen. Kurze Sätze und Geduld helfen.
+
+? Welches Medikament kann bei einem Volumenmangel die erwartete Tachykardie verschleiern?
++ Betablocker
+- Abführmittel
+- Antihistaminika
+- Magnesiumpräparate
+> Deshalb gehört der Medikamentenplan bei alten Menschen immer dazu.
+
+?? Welche Veränderungen sind im höheren Alter typisch?
++ Vermindertes Durstgefühl
++ Dünnere, verletzlichere Haut
++ Nachlassende Nierenfunktion
+- Zunehmende Dehnbarkeit der Arterien
+- Steigende Knochendichte
+> Auch Temperaturregulation, Sehen und Hören lassen nach.
+
+?? Welche Merkmale sprechen eher für eine Demenz als für ein Delir?
++ Schleichender Beginn über Monate bis Jahre
++ Lange Zeit klares Bewusstsein
++ Fortschreitende Gedächtnisstörung
+- Plötzlicher Beginn innerhalb von Stunden
+- Im Tagesverlauf stark schwankende Bewusstseinslage
+> Ein Delir ist ein Notfall mit meist körperlicher Ursache, etwa Infekt oder Flüssigkeitsmangel. Auch Menschen mit Demenz können zusätzlich ein Delir entwickeln.
+
+T Wie heißt der Fachbegriff für ein Druckgeschwür, das bei bettlägerigen Menschen durch langes Liegen entsteht? | 1
+= Dekubitus | dekubit | decubit
+> Gefährdet sind Steißbein, Fersen und Hüften. Auf harten Unterlagen kann der Schaden schon nach kurzer Zeit beginnen, deshalb wird gut gepolstert.
+
+T Nennen Sie drei Ursachen für Stürze im Alter. | 3
+= Herzrhythmusstörungen / Synkope | rhythmus | synkope | ohnmacht
+= Kreislaufregulationsstörung | blutdruck | hypoton | orthostat | kreislauf
+= Schlaganfall | schlaganfall | apoplex
+= Unterzuckerung | unterzuck | hypogly
+= Medikamente | medikament | schlafmittel | beruhig
+= Sehstörungen | sehen | sehstör | sehschw | sehkraft | sehverm
+= Muskelschwäche / Gangunsicherheit | schwäche | gang | gleichgewicht
+= Stolperfallen | stolper | teppich | kabel | schwelle | beleucht
+= Flüssigkeitsmangel | exsikk | dehydr | flüssigkeit
+= Alkohol | alkohol
+= Demenz oder Delir | demenz | delir | verwirr
+> Ein Sturz ist oft Symptom einer anderen Erkrankung.
+
+T Wie nennt man die regelmäßige Einnahme vieler verschiedener Medikamente, meist fünf oder mehr? | 1
+= Polypharmazie | polypharm | multimedik | polymedik
+> Sie erhöht das Risiko für Wechselwirkungen und Stürze.
+
+T Nennen Sie drei Besonderheiten, auf die Sie beim Transport oder bei der Versorgung älterer Menschen achten. | 3
+= Vorsichtig lagern und Druckstellen vermeiden | lager | polster | druckstell | dekubitus
+= Wärmeerhalt | wärm | decke
+= Brille, Hörgerät und Zahnprothese mitnehmen | brille | hörger | prothese | hilfsmittel
+= Medikamentenplan mitnehmen | medik
+= Langsam, deutlich und respektvoll sprechen | sprech | erklär | respekt
+= Unterlagen und Vorsorgevollmacht | vollmacht | verfügung | unterlagen
+= Angehörige informieren | angehör
+> Vertraute Gegenstände verringern das Delirrisiko.
+
+? Wie verändert sich die Lunge im höheren Lebensalter typischerweise?
++ Elastizität und Hustenstoß nehmen ab
+- Die Zahl der Lungenbläschen nimmt deutlich zu
+- Der Brustkorb wird zunehmend beweglicher
+- Die Vitalkapazität steigt kontinuierlich an
+> Sekret wird schlechter abgehustet, deshalb sind Lungenentzündungen häufiger und gefährlicher.
+
+? Was bedeutet es für die Arzneimittelwirkung, wenn die Nierenfunktion im Alter nachlässt?
++ Manche Wirkstoffe reichern sich im Körper an
+- Alle Wirkstoffe werden rascher ausgeschieden
+- Tabletten werden nicht mehr in das Blut aufgenommen
+- Nebenwirkungen treten grundsätzlich seltener auf
+> Schon gewohnte Mengen können dann zu Überdosierungen führen. Auch die Leber baut oft langsamer ab.
+
+? Was versteht man unter Multimorbidität?
++ Mehrere Erkrankungen bestehen gleichzeitig
+- Eine Erkrankung tritt immer wieder neu auf
+- Eine Erkrankung wird an Angehörige weitergegeben
+- Mehrere Personen sind gleichzeitig erkrankt
+> Häufig sind damit viele Medikamente verbunden, und Beschwerden lassen sich schwerer zuordnen.
+
+? Was beschreibt der Begriff Frailty?
++ Gebrechlichkeit mit geringen Kraftreserven
+- Eine Form der Demenz mit Wesensveränderung
+- Eine angeborene Störung der Knochenbildung
+- Eine kurzzeitige Bewusstlosigkeit beim Aufstehen
+> Schon kleine Belastungen wie ein Infekt können zum Verlust der Selbstständigkeit führen.
+
+? Eine 86-jährige Frau ist seit heute verwirrt und schwach, die Temperatur ist normal. Welche Einschätzung ist richtig?
++ Eine Sepsis ist auch ohne Fieber möglich
+- Ohne Fieber ist ein Infekt sicher ausgeschlossen
+- Verwirrtheit ist in diesem Alter kein Warnzeichen
+- Eine Vorstellung beim Arzt kann beliebig warten
+> Alte Menschen fiebern oft schwach oder gar nicht. Atemfrequenz, Blutdruck, Blutzucker und Bewusstsein müssen erhoben werden.
+
+? Was ist beim akuten Abdomen im hohen Alter besonders zu beachten?
++ Schmerz und Abwehrspannung können gering sein
+- Die Bauchdecke ist dabei in jedem Fall bretthart
+- Ernste Ursachen kommen kaum noch vor
+- Die Beschwerden verschwinden meist folgenlos
+> Auch bei milden Beschwerden können ein Darmverschluss, ein Durchbruch oder eine Durchblutungsstörung vorliegen.
+
+? Ein alter Mann lag nach einem Sturz viele Stunden auf dem Boden. Welche Gefahr besteht durch den Druck auf die Muskulatur?
++ Muskelzerfall mit drohendem Nierenversagen
+- Zuwachs an Muskelmasse mit hohem Blutdruck
+- Überfunktion der Niere mit Kaliummangel
+- Verdickung der Knochen mit Gelenksteife
+> Bei der Rhabdomyolyse werden Myoglobin und Kalium frei. Auch Herzrhythmusstörungen sind möglich, daher Monitoring und Klinik.
+
+? Warum kühlt eine gestürzte ältere Person auch in einer Wohnung leicht aus?
++ Wärmebildung und Temperaturempfinden sind vermindert
+- Die Haut wird im Alter dicker und leitet Kälte besser
+- Der Stoffwechsel läuft im Liegen deutlich schneller ab
+- Das Kältezittern setzt früher und viel stärker ein
+> Langes Liegen auf kaltem Boden reicht für eine Unterkühlung. Temperatur messen und behutsam vor weiterem Wärmeverlust schützen.
+
+? Eine Seniorin mit Gerinnungshemmer hat sich den Kopf gestoßen und wirkt unauffällig. Wie gehen Sie vor?
++ Ärztliche Abklärung im Krankenhaus dringend empfehlen
+- Zu Hause lassen, weil keine Beschwerden bestehen
+- Nur ein Pflaster kleben und das Protokoll abschließen
+- Den Gerinnungshemmer selbst für eine Woche absetzen
+> Eine Hirnblutung kann verzögert auftreten. Lehnt die Person den Transport ab, sind ärztliche Aufklärung und Dokumentation nötig.
+
+? Ein älterer Mann wird seit Wochen zunehmend schläfrig und unsicher beim Gehen. Vor etwa zwei Monaten ist er leicht gegen den Kopf gestoßen. Woran denken Sie?
++ Chronisches subdurales Hämatom
+- Akute allergische Reaktion
+- Gutartiger Lagerungsschwindel
+- Frische Sprunggelenksverletzung
+> Bei alten Menschen reißen Brückenvenen leicht. Die Blutung wächst langsam und kann wie eine Demenz wirken.
+
+? Wie lagern und transportieren Sie eine Patientin mit Verdacht auf hüftnahe Fraktur schonend?
++ Weich gepolstert in der vorgefundenen Beinstellung
+- Nach kräftigem Zug am Bein in gestreckter Haltung
+- Sitzend im Tragestuhl mit angewinkeltem Knie
+- Auf der gesunden Seite ohne jede Stabilisierung
+> Zum Beispiel mit der Vakuummatratze. Durchblutung, Motorik und Sensibilität prüfen und an eine ärztliche Schmerzbehandlung denken.
+
+? Welche Demenzform ist in Deutschland am häufigsten?
++ Alzheimer-Demenz
+- Frontotemporale Demenz
+- Lewy-Körperchen-Demenz
+- Demenz bei Morbus Parkinson
+> Zweithäufig sind gefäßbedingte Formen. Mischformen kommen oft vor.
+
+? Eine Person mit Demenz will unbedingt „zur Arbeit“ und lehnt den Transport ab. Welches Vorgehen ist am ehesten geeignet?
++ Ruhig auf das Anliegen eingehen und behutsam ablenken
+- Energisch widersprechen und den Irrtum beweisen
+- Ohne Ankündigung zu zweit anheben und wegtragen
+- Mehrere Personen gleichzeitig auf sie einreden lassen
+> Das Gefühl ernst zu nehmen wirkt besser als Streit über Tatsachen. Vertraute Personen können helfen.
+
+? Welche Maßnahme hilft, ein Delir bei einem älteren Menschen während der Versorgung zu vermeiden?
++ Brille und Hörgerät nutzen und Abläufe erklären
+- Den Raum abdunkeln und möglichst nichts sagen
+- Trinken grundsätzlich bis zum nächsten Tag verbieten
+- Vorsorglich beide Hände an der Trage festbinden
+> Orientierung, vertraute Personen, Schmerzlinderung und Ruhe senken das Risiko.
+
+? Warum ist bei Menschen mit Parkinson die Einnahmezeit ihrer Medikamente so wichtig?
++ Verspätungen können zu starker Bewegungssperre führen
+- Die Tabletten lösen bei Verspätung Allergien aus
+- Eine Pause bessert die Beweglichkeit dauerhaft
+- Die Wirkung hält nach einer Gabe mehrere Wochen an
+> Medikamente und Einnahmeplan mitnehmen und in der Klinik die Uhrzeiten übergeben. Schlimmstenfalls droht eine akinetische Krise.
+
+? Welche Beschwerden passen bei einem herzkranken älteren Patienten zu einer Überdosierung von Digitalis?
++ Übelkeit, Farbensehen und langsamer Puls
+- Heißhunger, Gewichtszunahme und Muskelzuwachs
+- Juckreiz an den Füßen und verstärkter Haarwuchs
+- Schnupfen, Niesreiz und stark tränende Augen
+> Eine schwache Niere und Kaliummangel erhöhen das Risiko. EKG-Überwachung und Klinik sind nötig.
+
+? Ein alter Diabetiker ist unter Sulfonylharnstoff-Tabletten unterzuckert und nach Zuckergabe wieder klar. Was ist richtig?
++ Klinik empfehlen, weil der Zucker erneut abfallen kann
+- Zu Hause lassen, da die Störung damit behoben ist
+- Zum Fasten raten, bis der Hausarzt wieder öffnet
+- Die nächste Tablette sofort zur Vorsorge geben
+> Diese Wirkstoffe wirken lange, besonders bei schwacher Niere. Eine Überwachung ist deshalb nötig.
+
+? Warum erhöhen Schlaf- und Beruhigungsmittel wie Benzodiazepine im Alter das Sturzrisiko?
++ Sie wirken länger und schwächen Muskeln und Reaktion
+- Sie heben den Blutdruck im Stehen stark und anhaltend an
+- Sie verbessern das Sehen und verleiten zu schnellem Gehen
+- Sie steigern die Muskelspannung bis zum Krampfanfall
+> Auch paradoxe Unruhe und Verwirrtheit sind möglich. Zusammen mit Alkohol wird es besonders gefährlich.
+
+? Worauf achten Sie beim Umlagern eines hochbetagten Patienten mit dünner Haut?
++ Heben statt ziehen, um Scherkräfte zu vermeiden
+- Über das Laken schleifen, um Zeit zu sparen
+- Fest an den Unterarmen greifen und daran ziehen
+- Klebepflaster rasch und mit Schwung abreißen
+> Pergamenthaut reißt schon bei geringer Belastung ein. Rutschhilfen und ausreichend Helfer schützen.
+
+? Wozu dient ein Pflege-Überleitungsbogen bei der Abholung aus dem Heim?
++ Er informiert über Zustand und Pflegebedarf
+- Er ersetzt die ärztliche Verordnung der Fahrt
+- Er erlaubt jede Behandlung ohne Einwilligung
+- Er befreit die Klinik von der eigenen Anamnese
+> Zusammen mit Medikamentenplan und Vorsorgedokumenten mitnehmen. Fragen Sie auch nach dem sonst üblichen Zustand.
+
+? Wann greift das Ehegattennotvertretungsrecht nach § 1358 BGB?
++ Wenn ein Ehegatte krankheitsbedingt nicht entscheiden kann
+- Sobald ein Ehegatte das 70. Lebensjahr vollendet hat
+- Immer, auch wenn die Eheleute dauerhaft getrennt leben
+- Für unverheiratete Paare mit gemeinsamer Wohnung
+> Es gilt nur für Angelegenheiten der Gesundheitssorge und höchstens sechs Monate. Vorsorgevollmacht oder Betreuung in diesem Bereich gehen vor.
+
+? Wer bestellt für einen Erwachsenen eine rechtliche Betreuung?
++ Das Betreuungsgericht
+- Die behandelnde Pflegekraft
+- Die gesetzliche Krankenkasse
+- Die Leitstelle des Rettungsdienstes
+> Grundlage ist § 1814 BGB. Betreut wird nur in den Aufgabenbereichen, in denen es erforderlich ist.
+
+? Wie kann eine einwilligungsfähige Person ihre Patientenverfügung widerrufen?
++ Jederzeit und ohne eine bestimmte Form
+- Nur schriftlich und mit zwei Zeugen
+- Nur durch Beschluss des Betreuungsgerichts
+- Nur innerhalb von zwei Wochen nach Erstellung
+> § 1827 BGB: Die Verfügung selbst muss schriftlich vorliegen, der Widerruf geht auch mündlich. Der aktuelle Wille hat Vorrang.
+
+? Warum ist bei einer Hitzewelle das Risiko für ältere Menschen besonders hoch?
++ Durstgefühl und Wärmeregulation sind eingeschränkt
+- Die Schweißbildung ist im Alter stark gesteigert
+- Die Nieren halten Wasser viel besser zurück als früher
+- Der Körper erzeugt in Ruhe kaum noch eigene Wärme
+> Harntreibende und andere Medikamente verschärfen die Lage. Wohnung, Trinkmenge und Alleinleben erfragen.
+
+?? Welche Veränderungen an Herz, Kreislauf und Sinnesorganen sind im Alter zu erwarten?
++ Steifere Gefäße mit höherem systolischem Blutdruck
++ Geringere Belastbarkeit und langsamere Pulsanpassung
++ Schlechteres Hören vor allem hoher Töne
+- Ein deutlich höherer maximal erreichbarer Puls
+- Ein immer empfindlicheres Schmerz- und Temperaturgefühl
+> Die Reserven nehmen ab, deshalb kippen alte Menschen bei Belastungen schneller.
+
+?? Welche Probleme zählen zu den typischen geriatrischen Syndromen?
++ Immobilität
++ Sturzneigung und Instabilität
++ Inkontinenz
++ Nachlassen der geistigen Leistungen
+- Blinddarmentzündung
+- Windpocken
+> Man spricht auch von den „geriatrischen I“. Sie haben mehrere Ursachen und verstärken sich gegenseitig.
+
+?? Welche Umstände können bei alten Menschen ein Delir auslösen?
++ Harnwegsinfekt oder Lungenentzündung
++ Neu angesetzte oder abrupt beendete Medikamente
++ Starke Schmerzen oder Harnverhalt
+- Regelmäßiges Trinken über den Tag
+- Eine gut angepasste Brille
+> Auch Operationen, Flüssigkeitsmangel und Ortswechsel sind häufige Auslöser.
+
+?? Welche Aussagen zu Exsikkose und Trinken im Alter sind richtig?
++ Ein Mangel kann sich als neue Verwirrtheit zeigen
++ Harntreibende Mittel können den Mangel verstärken
++ Manche trinken wenig aus Angst vor Inkontinenz
+- Alte Menschen haben meist gesteigerten Durst
+- Eine trockene Zunge beweist den Mangel zweifelsfrei
+> Zeichen immer im Zusammenhang bewerten: Mundatmung trocknet etwa ebenfalls die Zunge aus.
+
+?? Welche Faktoren begünstigen Knochenbrüche durch Osteoporose?
++ Höheres Lebensalter
++ Hormonumstellung nach den Wechseljahren
++ Längere Einnahme von Kortison
++ Bewegungsmangel
+- Regelmäßiges Krafttraining
+- Ausreichende Versorgung mit Vitamin D
+> Schon Bagatellunfälle können dann Wirbel, Handgelenk oder Hüfte brechen lassen.
+
+?? Welche Beobachtungen können auf Schmerzen bei Menschen mit fortgeschrittener Demenz hinweisen?
++ Stöhnen oder Rufen bei Bewegung
++ Angespannte Mimik und zusammengekniffene Augen
++ Schonhaltung oder Abwehr bei der Pflege
+- Entspannte Körperhaltung im Schlaf
+- Ruhige, gleichmäßige Atmung beim Umlagern
+> Fehlende Klagen bedeuten nicht Schmerzfreiheit. Skalen wie BESD helfen bei der Beurteilung.
+
+?? Welche Befunde sollten in der Pflege an Vernachlässigung oder Gewalt denken lassen?
++ Unerklärte Blutergüsse an untypischen Stellen
++ Stark verschmutzte Wäsche und ungepflegte Wunden
++ Widersprüchliche Angaben zum Unfallhergang
+- Ein sauberer und vollständiger Medikamentenplan
+- Eine angepasste Gehhilfe neben dem Bett
+> Sachlich dokumentieren, ohne zu beschuldigen, und bei der Übergabe mitteilen. Bei akuter Gefahr Polizei über die Leitstelle.
+
+?? Welche Aussagen zu freiheitsentziehenden Maßnahmen wie Bettgittern oder Gurten im Pflegeheim sind richtig?
++ Regelmäßig und ohne Einwilligung nur mit Gerichtsbeschluss
++ Mildere Mittel wie ein Niederflurbett haben Vorrang
++ Auch bestimmte Medikamente können darunter fallen
+- Die Zustimmung eines Nachbarn genügt als Grundlage
+- Zur Arbeitserleichterung des Personals sind sie erlaubt
+> § 1831 BGB gilt für mechanische Mittel und Arzneimittel, die über längere Zeit oder regelmäßig die Freiheit entziehen. Bei Gefahr im Verzug wird die Genehmigung unverzüglich nachgeholt. Das Anschnallen auf der Trage zur Sicherung während der Fahrt dient dagegen der Transportsicherheit.
+
+?? Welche Aussagen zur Vorsorgevollmacht sind richtig?
++ Eine Vertrauensperson kann damit stellvertretend entscheiden
++ Gefährliche Eingriffe muss sie ausdrücklich mit umfassen
++ Sie kann eine rechtliche Betreuung entbehrlich machen
+- Angehörige besitzen sie automatisch durch Verwandtschaft
+- Sie nimmt einer einwilligungsfähigen Person das Entscheidungsrecht
+> Für solche Eingriffe ist die Schriftform nötig (§ 1820 BGB). Solange die Person selbst einwilligungsfähig ist, entscheidet sie. Kinder sind nicht automatisch vertretungsberechtigt.
+
+?? Welche Aussagen zu Suizidalität im höheren Alter sind richtig?
++ Besonders ältere Männer haben eine hohe Suizidrate
++ Verlust des Partners und Vereinsamung erhöhen das Risiko
++ Äußerungen von Lebensmüdigkeit sind ernst zu nehmen
+- Solche Gedanken gehören normal zum Altern dazu
+- Nachfragen sollte man vermeiden, um nichts auszulösen
+> Offen und ruhig ansprechen, nicht allein lassen und eine fachärztliche Abklärung veranlassen.
+
+T Nennen Sie drei Organveränderungen, durch die alte Menschen weniger Reserven haben. | 3
+= Herz: geringere Pumpreserve | herz | pumpleist
+= Gefäße: weniger elastisch | gefäß | arter
+= Lunge: geringere Atemreserve | lunge | atem | atmung | vitalkap
+= Nieren: nachlassende Funktion | niere
+= Leber: langsamerer Abbau | leber
+= Immunsystem: schwächere Abwehr | immun | abwehr | infektanf
+= Muskeln und Knochen: Abbau | muskel | muskul | knochen | osteopor | sarkopen
+= Haut: dünner und verletzlicher | haut
+= Sinne: schlechteres Sehen und Hören | sinnesorg | schlechter sehen | schlechteres sehen | sehkraft | sehverm | sehschw | schwerhör | hörverm | hörverl | schlechter hören | augen | ohren
+= Gehirn und Nerven: langsamere Reaktion | gehirn | hirn | nerv | reaktion
+= Weniger Körperwasser und Durstgefühl | durst | körperwasser | wasseranteil
+> Im Alltag reicht die Funktion oft aus, unter Belastung aber nicht mehr.
+
+T Nennen Sie drei Merkmale, an denen Sie Gebrechlichkeit erkennen können. | 3
+= Ungewollter Gewichtsverlust | gewichtsverl | gewichtsabn | gewicht verl | an gewicht | abgenommen | abmager | untergewicht
+= Erschöpfung | erschöpf | müdigkeit | antriebs
+= Muskelschwäche | schwäche | kraftverl | kraftlos | wenig kraft | handkraft | muskel
+= Langsames Gehen | gangbild | gangtempo | gehtempo | ganggeschw | langsam | gangunsich
+= Wenig körperliche Aktivität | wenig aktiv | geringe aktiv | inaktiv | aktivitätsm | wenig bewegung | bewegungsm | bewegungsarm | bewegt sich wenig | bewegt sich kaum
+> Gebrechliche Menschen erholen sich nach Krankheit oder Sturz schlechter.
+
+T Nennen Sie drei Gefahren, die nach langem hilflosem Liegen auf dem Boden drohen. | 3
+= Unterkühlung | unterkühl | hypotherm | auskühl
+= Muskelzerfall | rhabdo | muskelzerfall | muskelschäd | crush
+= Nierenversagen | niere
+= Flüssigkeitsmangel | exsikk | dehydr | flüssigkeit | austrock
+= Druckgeschwüre | dekubit | decubit | druckstell | druckgeschw | wundgeleg | wundlieg
+= Lungenentzündung | lungenentz | pneumon
+= Thrombose oder Embolie | thrombo | embol
+> Fragen Sie immer, seit wann die Person liegt und warum sie gestürzt ist.
+
+T Wie heißt der Muskelzerfall, der nach langem Liegen auftreten und die Nieren schädigen kann? | 1
+= Rhabdomyolyse | rhabdo
+> Dabei gelangen Muskelbestandteile ins Blut. Der Urin kann braun verfärbt sein.
+
+T Nennen Sie drei Maßnahmen bei der Versorgung eines Verdachts auf hüftnahe Fraktur. | 3
+= Schonende Lagerung und Ruhigstellung | ruhigstell | immobil | vakuum | lager | schien
+= Durchblutung, Motorik, Sensibilität prüfen | dms | pdms | durchblut | motorik | sensib
+= Schmerzbehandlung bzw. Notarzt nachfordern | schmerz | analges | notarzt
+= Wärmeerhalt | wärm | decke | unterkühl
+= Vitalzeichen überwachen | vital | monitor | blutdruck | puls
+= Sturzursache klären | ursache | anamnese | blutzucker | ekg
+> Bewegen Sie das Bein nicht unnötig.
+
+T Nennen Sie drei Dinge, die im Umgang mit Menschen mit Demenz helfen. | 3
+= Ruhig bleiben und Zeit lassen | ruhig | ruhe | geduld | zeit lassen | zeit nehmen
+= Kurze, einfache Sätze | kurz | einfach
+= Blickkontakt und mit Namen ansprechen | blickkontakt | augenhöhe | namen
+= Vertraute Personen einbeziehen | angehör | vertraut | bezugsperson
+= Nicht streiten oder korrigieren | nicht widersprech | nicht streit | kein streit | nicht diskut | keine diskuss | nicht korrig | nicht verbess | validat
+= Jeden Schritt ankündigen | ankünd | erklär
+= Reize reduzieren | reize red | reizarm | weniger reize | wenig reize | wenig lärm | lärm verm | ruhige umgebung | keine hektik | ohne hektik
+> Gefühle bleiben oft länger erhalten als das Gedächtnis.
+
+T Nennen Sie drei Gruppen von Medikamenten, die im Alter besonders häufig Probleme wie Stürze oder Verwirrtheit verursachen. | 3
+= Schlaf- und Beruhigungsmittel | schlafmittel | schlafmedi | schlaftabl | beruhig | sedativ | sediere | benzo
+= Entwässerungstabletten | diuret | entwässer | wassertabl | harntreib
+= Blutdrucksenker | blutdruck | antihypert | betablock | ace
+= Zuckersenkende Mittel | antidiabet | insulin | zuckersenk | sulfonyl | diabetes
+= Starke Schmerzmittel | opioid | opiat | morphin | schmerzmittel
+= Psychopharmaka | psychopharm | neurolept | antipsych | antidepress
+= Herzglykoside | digit | glykosid
+= Anticholinergika und Parkinsonmittel | anticholin | parkinson
+> Fragen Sie auch nach frei verkäuflichen Präparaten.
+
+T Wie nennt man die gegenseitige Beeinflussung von zwei oder mehr Arzneimitteln? | 1
+= Wechselwirkung bzw. Interaktion | wechselwirk | interaktion
+> Sie kann die Wirkung verstärken oder abschwächen.
+
+T Nennen Sie drei Unterlagen, die Sie bei der Abholung aus einem Pflegeheim erfragen oder mitnehmen. | 3
+= Medikamentenplan | medik
+= Überleitungsbogen | überleit | verlegungsbo | pflegebericht
+= Patientenverfügung | verfügung
+= Vorsorgevollmacht oder Betreuerausweis | vollmacht | betreuerausweis | bestellungsurk | betreuungsurk
+= Versichertenkarte | versicher | krankenkassenk | gesundheitskarte
+= Arztbriefe und Diagnosen | arztbrief | befund | diagnos | entlass
+= Notfallbogen | notfallbog | notfallplan
+> Notieren Sie auch Ansprechpartner und den üblichen Zustand der Person.
+
+T Wie heißt die schriftliche Festlegung eines Volljährigen, welche medizinischen Maßnahmen er bei späterer Einwilligungsunfähigkeit wünscht oder ablehnt? | 1
+= Patientenverfügung | patientenverfüg
+> § 1827 BGB. Ob sie auf die aktuelle Lage zutrifft, wird ärztlich und mit der vertretenden Person geprüft.
+
+T Nennen Sie drei Dinge, die Sie bei einem Einsatz für einen sterbenden Palliativpatienten klären oder beachten. | 3
+= Patientenwillen und Vorsorgedokumente | verfügung | wille | vollmacht | notfallbog | notfallplan
+= Palliativteam oder Hausarzt einbeziehen | palliativteam | palliativdienst | sapv | hausarzt | notarzt
+= Beschwerden lindern | linder | schmerz | atemnot | symptom
+= Angehörige begleiten | angehör
+= Vertreter des Patienten erreichen | bevollmächt | betreuer
+= Ruhige, würdevolle Umgebung | würdev | würdig | ruhe | ruhig
+> Ein Transport in die Klinik ist nicht automatisch richtig. Die Entscheidung über den Verzicht auf Maßnahmen wird nach dem Patientenwillen ärztlich getroffen.
+
+T Nennen Sie drei Dinge, auf die Sie bei Patienten mit Ernährungssonde durch die Bauchdecke (PEG) oder künstlichem Darmausgang beim Transport achten. | 3
+= Sonde bzw. Beutel vor Zug sichern | zug | sicher | fixier | befestig | herausr
+= Druck und Abknicken vermeiden | druck | knick | gurt | quetsch
+= Austrittsstelle auf Rötung oder Blutung prüfen | rötung | blutung | entzünd | austrittsstell | einstich | haut
+= Ersatzmaterial mitnehmen | ersatz | material | wechselbeutel
+= Sondenkost pausieren und Oberkörper hoch lagern | oberkörper | aspirat | pausier | stopp
+= Intimsphäre wahren | intim | privatsph | würdevoll | diskret | sichtschutz
+> Eine herausgerutschte Sonde nicht selbst wieder einführen, sondern rasch ärztlich versorgen lassen.
+
+T Nennen Sie drei Anzeichen für eine schwierige soziale Situation, die Sie bei der Übergabe erwähnen sollten. | 3
+= Verwahrloste Wohnung | verwahrl | vermüll | unordnung | schmutz | müll | hygiene
+= Leerer oder verdorbener Kühlschrank | kühlschrank | lebensmittel | verdorb | nahrung
+= Vereinsamung, keine Bezugsperson | einsam | allein | isol | kontakt
+= Überforderte pflegende Angehörige | überford | überlast
+= Ungeheizte Wohnung | heiz | kalt
+= Nicht eingenommene Medikamente | medik | tabletten
+= Mangelnde Körperpflege | körperpfleg | ungepfleg | ungewasch
+> Nur Sie sehen die häusliche Lage. Die Klinik kann dann den Sozialdienst einschalten.
+
+? Worauf kommt es an, wenn bei einer schwer kranken Person zu Hause ein ärztlich erstellter Notfallbogen vorliegt?
++ Die festgehaltenen Wünsche beachten und Aktualität prüfen
+- Ihn erst nach der Ankunft in der Klinik lesen lassen
+- Ihn übergehen, sobald Angehörige etwas anderes wollen
+- Ihn nur beachten, wenn er notariell beglaubigt wurde
+> Ein solcher Bogen fasst den vorausgeplanten Willen für Krisen kurz zusammen. Ein aktuell geäußerter Wille hat Vorrang.

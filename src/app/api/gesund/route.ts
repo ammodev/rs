@@ -1,5 +1,9 @@
 import { db } from "@/lib/db";
+import { uebersicht } from "@/lib/verwaltung";
 
 export const dynamic = "force-dynamic";
 
-export const GET = () => Response.json({ fragen: db().prepare("SELECT COUNT(*) n FROM fragen WHERE aktiv=1").get()!.n });
+export const GET = () => {
+  const { aktive_fragen, themen } = uebersicht(db());
+  return Response.json({ fragen: aktive_fragen, themen: Object.fromEntries(themen.map((t) => [t.slug, t.aktiv])) });
+};

@@ -1298,5 +1298,247 @@
    "Eileiter",
    "Milz"
   ]
+ },
+ {
+  "datei": "neunerregel-saeugling.svg",
+  "thema": "paediatrie",
+  "frage": "Ordnen Sie die Prozentwerte der für Säuglinge angepassten Neunerregel zu (links Vorderseite, rechts Rückseite).",
+  "erklaerung": "Beim Säugling zählen Kopf und Hals 18 %, Rumpfvorder- und Rumpfrückseite je 18 %, ein Arm 9 % und ein Bein rund 14 %. Im Vergleich zum Erwachsenen ist der Kopfanteil doppelt so groß und der Beinanteil kleiner.",
+  "breite": 850,
+  "hoehe": 730,
+  "marker": [
+   {
+    "label": "Ein ganzes Bein: 14 %",
+    "x": 65,
+    "y": 600,
+    "zx": 166,
+    "zy": 530
+   },
+   {
+    "label": "Rumpfvorderseite: 18 %",
+    "x": 425,
+    "y": 170,
+    "zx": 250,
+    "zy": 270
+   },
+   {
+    "label": "Kopf und Hals: 18 %",
+    "x": 65,
+    "y": 90,
+    "zx": 185,
+    "zy": 115
+   },
+   {
+    "label": "Rumpfrückseite: 18 %",
+    "x": 790,
+    "y": 190,
+    "zx": 650,
+    "zy": 270
+   },
+   {
+    "label": "Ein ganzer Arm: 9 %",
+    "x": 425,
+    "y": 480,
+    "zx": 506,
+    "zy": 340
+   }
+  ],
+  "ablenker": [
+   "Kopf und Hals: 9 %",
+   "Ein ganzer Arm: 14 %",
+   "Ein ganzes Bein: 18 %",
+   "Ein ganzes Bein: 9 %"
+  ]
+ },
+ {
+  "datei": "fontanellen.svg",
+  "thema": "paediatrie",
+  "frage": "Beschriften Sie den Schädel eines Säuglings (Blick von oben auf den Kopf, das Gesicht zeigt im Bild nach oben).",
+  "erklaerung": "Die große Fontanelle ist rautenförmig und schließt sich meist bis zum Ende des 2. Lebensjahres, die kleine ist dreieckig und schließt sich in den ersten Lebensmonaten. Eine eingesunkene Fontanelle spricht für Flüssigkeitsmangel, eine vorgewölbte beim ruhigen, aufrecht gehaltenen Säugling für erhöhten Hirndruck.",
+  "breite": 760,
+  "hoehe": 720,
+  "marker": [
+   {
+    "label": "Pfeilnaht",
+    "x": 690,
+    "y": 500,
+    "zx": 380,
+    "zy": 440
+   },
+   {
+    "label": "Stirnbein",
+    "x": 100,
+    "y": 90,
+    "zx": 290,
+    "zy": 180
+   },
+   {
+    "label": "Kleine Fontanelle",
+    "x": 620,
+    "y": 660,
+    "zx": 380,
+    "zy": 544
+   },
+   {
+    "label": "Kranznaht",
+    "x": 690,
+    "y": 190,
+    "zx": 520,
+    "zy": 260
+   },
+   {
+    "label": "Hinterhauptbein",
+    "x": 250,
+    "y": 680,
+    "zx": 340,
+    "zy": 602
+   },
+   {
+    "label": "Große Fontanelle",
+    "x": 610,
+    "y": 70,
+    "zx": 390,
+    "zy": 268
+   },
+   {
+    "label": "Lambdanaht",
+    "x": 60,
+    "y": 600,
+    "zx": 271,
+    "zy": 569
+   },
+   {
+    "label": "Scheitelbein",
+    "x": 60,
+    "y": 350,
+    "zx": 260,
+    "zy": 400
+   }
+  ],
+  "ablenker": [
+   "Schläfenbein",
+   "Jochbein"
+  ]
+ },
+ {
+  "datei": "dekubitus.svg",
+  "thema": "geriatrie",
+  "frage": "Beschriften Sie die druckgefährdeten Körperstellen in Rückenlage (Seitenansicht).",
+  "erklaerung": "In Rückenlage drücken Knochen mit wenig Weichteilpolster auf die Unterlage, besonders an Kreuzbein und Ferse. Dort entsteht bei immobilen Patienten schnell ein Dekubitus, deshalb gut polstern und Druck entlasten.",
+  "breite": 990,
+  "hoehe": 325,
+  "marker": [
+   {
+    "label": "Ferse",
+    "x": 905,
+    "y": 284,
+    "zx": 900,
+    "zy": 203
+   },
+   {
+    "label": "Schulterblatt",
+    "x": 210,
+    "y": 284,
+    "zx": 283,
+    "zy": 196
+   },
+   {
+    "label": "Kreuzbein (Steiß)",
+    "x": 640,
+    "y": 284,
+    "zx": 546,
+    "zy": 192
+   },
+   {
+    "label": "Hinterkopf",
+    "x": 70,
+    "y": 284,
+    "zx": 146,
+    "zy": 198
+   },
+   {
+    "label": "Ellenbogen",
+    "x": 480,
+    "y": 284,
+    "zx": 433,
+    "zy": 201
+   },
+   {
+    "label": "Dornfortsätze der Wirbelsäule",
+    "x": 345,
+    "y": 284,
+    "zx": 347,
+    "zy": 192
+   }
+  ],
+  "ablenker": [
+   "Knie",
+   "Brustbein",
+   "Großer Rollhügel"
+  ]
+ },
+ {
+  "datei": "hueftgelenk.svg",
+  "thema": "geriatrie",
+  "frage": "Beschriften Sie Hüftgelenk und Oberschenkelknochen (rechte Hüfte des Patienten, Ansicht von vorn).",
+  "erklaerung": "Bei älteren Menschen bricht nach einem Sturz häufig der Schenkelhals. Typisch für die verschobene Schenkelhalsfraktur sind Schmerzen in der Leiste und ein verkürztes, nach außen gedrehtes Bein.",
+  "breite": 760,
+  "hoehe": 800,
+  "marker": [
+   {
+    "label": "Schenkelhals",
+    "x": 125,
+    "y": 300,
+    "zx": 247,
+    "zy": 436
+   },
+   {
+    "label": "Beckenschaufel",
+    "x": 90,
+    "y": 90,
+    "zx": 370,
+    "zy": 160
+   },
+   {
+    "label": "Kleiner Rollhügel",
+    "x": 420,
+    "y": 720,
+    "zx": 275,
+    "zy": 560
+   },
+   {
+    "label": "Hüftpfanne",
+    "x": 710,
+    "y": 335,
+    "zx": 411,
+    "zy": 346
+   },
+   {
+    "label": "Oberschenkelschaft",
+    "x": 60,
+    "y": 680,
+    "zx": 205,
+    "zy": 670
+   },
+   {
+    "label": "Oberschenkelkopf",
+    "x": 690,
+    "y": 560,
+    "zx": 340,
+    "zy": 385
+   },
+   {
+    "label": "Großer Rollhügel",
+    "x": 60,
+    "y": 500,
+    "zx": 158,
+    "zy": 440
+   }
+  ],
+  "ablenker": [
+   "Kreuzbein",
+   "Schambein",
+   "Kniescheibe"
+  ]
  }
 ]

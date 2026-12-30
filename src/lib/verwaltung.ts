@@ -1,8 +1,10 @@
-import type { DatabaseSync } from "node:sqlite";
+import { and, asc, count, countDistinct, desc, eq, getTableColumns, gte, inArray, sql, type SQL } from "drizzle-orm";
+import type { SQLiteTable } from "drizzle-orm/sqlite-core";
 import { istRichtig } from "./bewertung.ts";
-import { transaktion } from "./db.ts";
+import { transaktion, type Db } from "./db.ts";
 import { Hinweis, holeFrage } from "./dienst.ts";
 import { pruefeFrage } from "./pruefen.ts";
+import { antworten, fragen, meldungen as meldungenTabelle, nutzer, themen } from "./schema.ts";
 import type { AuswahlDaten, FragenDaten, TextDaten, Typ } from "./typen.ts";
 
 // Diese Funktionen bedienen den MCP. Namen der Lernenden gibt keine davon heraus.
@@ -22,53 +24,60 @@ function baueDaten(f: Pick<NeueFrage, "optionen" | "punkte" | "noetig">, typ: Ty
   return { optionen: f.optionen ?? [] };
 }
 
-function pruefeThema(db: DatabaseSync, slug: string) {
-  if (!db.prepare("SELECT 1 FROM themen WHERE slug=?").get(slug)) throw new Hinweis(`Unbekanntes Thema „${slug}“`);
+function pruefeThema(db: Db, slug: string) {
+  if (!db.select({ slug: themen.slug }).from(themen).where(eq(themen.slug, slug)).get()) throw new Hinweis(`Unbekanntes Thema „${slug}“`);
 }
 
-export function uebersicht(db: DatabaseSync) {
+const zaehle = (db: Db, tabelle: SQLiteTable, wo?: SQL) => db.select({ n: count() }).from(tabelle).where(wo).get()!.n;
+
+export function uebersicht(db: Db) {
+  const vomTyp = (typ: Typ) => sql<number>`COALESCE(SUM(${fragen.typ} = ${typ}), 0)`;
   return {
-    themen: db.prepare(`SELECT t.slug, t.titel, COUNT(f.id) aktiv, COALESCE(SUM(f.typ='single'),0) single,
-      COALESCE(SUM(f.typ='multiple'),0) multiple, COALESCE(SUM(f.typ='text'),0) text, COALESCE(SUM(f.typ='bild'),0) bild
-      FROM themen t LEFT JOIN fragen f ON f.thema=t.slug AND f.aktiv=1 GROUP BY t.slug ORDER BY t.sortierung`).all(),
-    ...db.prepare(`SELECT (SELECT COUNT(*) FROM fragen WHERE aktiv=1) aktive_fragen,
-      (SELECT COUNT(*) FROM fragen WHERE aktiv=0) inaktive_fragen, (SELECT COUNT(*) FROM nutzer) lernende,
-      (SELECT COUNT(*) FROM antworten) antworten, (SELECT COUNT(*) FROM meldungen WHERE erledigt=0) offene_meldungen`).get(),
+    themen: db.select({
+      slug: themen.slug, titel: themen.titel, aktiv: count(fragen.id),
+      single: vomTyp("single"), multiple: vomTyp("multiple"), text: vomTyp("text"), bild: vomTyp("bild"),
+    }).from(themen).leftJoin(fragen, and(eq(fragen.thema, themen.slug), eq(fragen.aktiv, true)))
+      .groupBy(themen.slug).orderBy(themen.sortierung).all(),
+    aktive_fragen: zaehle(db, fragen, eq(fragen.aktiv, true)),
+    inaktive_fragen: zaehle(db, fragen, eq(fragen.aktiv, false)),
+    lernende: zaehle(db, nutzer),
+    antworten: zaehle(db, antworten),
+    offene_meldungen: zaehle(db, meldungenTabelle, eq(meldungenTabelle.erledigt, false)),
   };
 }
 
-export function suche(db: DatabaseSync, o: { thema?: string; typ?: Typ; text?: string; aktiv?: boolean; limit: number; offset: number }) {
-  const wo = ["aktiv=?"];
-  const werte: (string | number)[] = [o.aktiv === false ? 0 : 1];
-  if (o.thema) wo.push("thema=?") && werte.push(o.thema);
-  if (o.typ) wo.push("typ=?") && werte.push(o.typ);
-  if (o.text) {
-    wo.push("(instr(lower(frage), lower(?)) OR instr(lower(daten), lower(?)))");
-    werte.push(o.text, o.text);
-  }
-  const bedingung = wo.join(" AND ");
+export function suche(db: Db, o: { thema?: string; typ?: Typ; text?: string; aktiv?: boolean; limit: number; offset: number }) {
+  const enthaelt = (spalte: typeof fragen.frage | typeof fragen.daten) => sql`instr(lower(${spalte}), lower(${o.text}))`;
+  const bedingung = and(
+    eq(fragen.aktiv, o.aktiv !== false),
+    o.thema ? eq(fragen.thema, o.thema) : undefined,
+    o.typ ? eq(fragen.typ, o.typ) : undefined,
+    o.text ? sql`(${enthaelt(fragen.frage)} OR ${enthaelt(fragen.daten)})` : undefined,
+  );
   return {
-    treffer: db.prepare(`SELECT COUNT(*) n FROM fragen WHERE ${bedingung}`).get(...werte)!.n,
-    fragen: db.prepare(`SELECT id, thema, typ, frage FROM fragen WHERE ${bedingung} ORDER BY id LIMIT ? OFFSET ?`).all(...werte, o.limit, o.offset),
+    treffer: db.select({ n: count() }).from(fragen).where(bedingung).get()!.n,
+    fragen: db.select({ id: fragen.id, thema: fragen.thema, typ: fragen.typ, frage: fragen.frage }).from(fragen)
+      .where(bedingung).orderBy(fragen.id).limit(o.limit).offset(o.offset).all(),
   };
 }
 
-export function legeAn(db: DatabaseSync, fragen: NeueFrage[]) {
+export function legeAn(db: Db, neue: NeueFrage[]) {
   return transaktion(db, () =>
-    fragen.map((f, i) => {
+    neue.map((f, i) => {
       pruefeThema(db, f.thema);
       const daten = baueDaten(f, f.typ);
       const fehler = pruefeFrage(f.typ, f.frage, daten);
-      if (db.prepare("SELECT 1 FROM fragen WHERE frage=? AND typ=? AND aktiv=1").get(f.frage.trim(), f.typ)) fehler.push("Die Frage existiert schon");
+      const gleiche = and(eq(fragen.frage, f.frage.trim()), eq(fragen.typ, f.typ), eq(fragen.aktiv, true));
+      if (zaehle(db, fragen, gleiche)) fehler.push("Die Frage existiert schon");
       if (fehler.length) throw new Hinweis(`Frage ${i + 1}: ${fehler.join(", ")}. Es wurde nichts gespeichert.`);
-      const r = db.prepare("INSERT INTO fragen (thema, typ, frage, daten, erklaerung, bearbeitet, erstellt) VALUES (?,?,?,?,?,1,?)")
-        .run(f.thema, f.typ, f.frage.trim(), JSON.stringify(daten), f.erklaerung ?? "", Date.now());
+      const r = db.insert(fragen)
+        .values({ thema: f.thema, typ: f.typ, frage: f.frage.trim(), daten, erklaerung: f.erklaerung, bearbeitet: true, erstellt: Date.now() }).run();
       return Number(r.lastInsertRowid);
     }),
   );
 }
 
-export function aendere(db: DatabaseSync, id: number, a: Partial<Omit<NeueFrage, "typ">> & { aktiv?: boolean }) {
+export function aendere(db: Db, id: number, a: Partial<Omit<NeueFrage, "typ">> & { aktiv?: boolean }) {
   const alt = holeFrage(db, id);
   if (a.thema) pruefeThema(db, a.thema);
   const inhaltNeu = a.optionen || a.punkte || a.noetig !== undefined;
@@ -78,69 +87,74 @@ export function aendere(db: DatabaseSync, id: number, a: Partial<Omit<NeueFrage,
   const frage = a.frage?.trim() ?? alt.frage;
   const fehler = pruefeFrage(alt.typ, frage, daten);
   if (fehler.length) throw new Hinweis(fehler.join(", "));
+  const werte = { thema: a.thema, frage, daten, erklaerung: a.erklaerung, aktiv: a.aktiv, bearbeitet: true };
   // Alte Antworten beziehen sich auf Optionsnummern. Ändert sich der Inhalt, entsteht deshalb eine neue Frage.
-  if (inhaltNeu && db.prepare("SELECT 1 FROM antworten WHERE frage_id=?").get(id)) {
+  if (inhaltNeu && zaehle(db, antworten, eq(antworten.frageId, id))) {
     return transaktion(db, () => {
-      db.prepare("UPDATE fragen SET aktiv=0, bearbeitet=1 WHERE id=?").run(id);
-      const r = db.prepare("INSERT INTO fragen (thema, typ, frage, daten, erklaerung, aktiv, bearbeitet, erstellt) VALUES (?,?,?,?,?,?,1,?)")
-        .run(a.thema ?? alt.thema, alt.typ, frage, JSON.stringify(daten), a.erklaerung ?? alt.erklaerung, a.aktiv === false ? 0 : 1, Date.now());
-      const neu = Number(r.lastInsertRowid);
-      return { id: neu, ersetzt: id };
+      db.update(fragen).set({ aktiv: false, bearbeitet: true }).where(eq(fragen.id, id)).run();
+      const r = db.insert(fragen).values({
+        ...werte, thema: a.thema ?? alt.thema, typ: alt.typ, erklaerung: a.erklaerung ?? alt.erklaerung, erstellt: Date.now(),
+      }).run();
+      return { id: Number(r.lastInsertRowid), ersetzt: id };
     });
   }
-  db.prepare("UPDATE fragen SET thema=?, frage=?, daten=?, erklaerung=?, aktiv=COALESCE(?,aktiv), bearbeitet=1 WHERE id=?")
-    .run(a.thema ?? alt.thema, frage, JSON.stringify(daten), a.erklaerung ?? alt.erklaerung, a.aktiv === undefined ? null : a.aktiv ? 1 : 0, id);
+  // Felder mit undefined lässt Drizzle unverändert
+  db.update(fragen).set(werte).where(eq(fragen.id, id)).run();
   return { id };
 }
 
 export type Sortierung = "schwierigste" | "leichteste" | "meiste_antworten" | "meiste_meldungen" | "meiste_korrekturen";
 
-const ORDNUNG: Record<Sortierung, string> = {
-  schwierigste: "schnitt ASC, antworten DESC",
-  leichteste: "schnitt DESC, antworten DESC",
-  meiste_antworten: "antworten DESC",
-  meiste_meldungen: "offene_meldungen DESC, antworten DESC",
-  meiste_korrekturen: "selbst_korrigiert DESC, antworten DESC",
-};
-
-export function auswertung(db: DatabaseSync, o: { thema?: string; typ?: Typ; sortierung: Sortierung; min_antworten: number; limit: number }) {
-  return db
-    .prepare(`SELECT f.id, f.thema, f.typ, f.frage, COUNT(a.id) antworten, COUNT(DISTINCT a.nutzer_id) lernende,
-      ROUND(AVG(a.punkte),2) schnitt, ROUND(AVG(a.punkte>=0.999),2) ganz_richtig,
-      COALESCE(SUM(a.korrigiert),0) selbst_korrigiert,
-      (SELECT COUNT(*) FROM meldungen m WHERE m.frage_id=f.id AND m.erledigt=0) offene_meldungen
-      FROM fragen f LEFT JOIN antworten a ON a.frage_id=f.id
-      WHERE f.aktiv=1 AND (?1 IS NULL OR f.thema=?1) AND (?2 IS NULL OR f.typ=?2)
-      GROUP BY f.id HAVING COUNT(a.id)>=?3 ORDER BY ${ORDNUNG[o.sortierung]} LIMIT ?4`)
-    .all(o.thema ?? null, o.typ ?? null, o.min_antworten, o.limit);
+export function auswertung(db: Db, o: { thema?: string; typ?: Typ; sortierung: Sortierung; min_antworten: number; limit: number }) {
+  const anzahl = count(antworten.id);
+  const schnitt = sql<number | null>`ROUND(AVG(${antworten.punkte}), 2)`;
+  const korrigiert = sql<number>`COALESCE(SUM(${antworten.korrigiert}), 0)`;
+  // Tabellennamen ausgeschrieben, weil sich die Unterabfrage auf die äußere Frage bezieht
+  const offen = sql<number>`(SELECT COUNT(*) FROM meldungen WHERE meldungen.frage_id = fragen.id AND meldungen.erledigt = 0)`;
+  const ordnung: Record<Sortierung, SQL[]> = {
+    schwierigste: [asc(schnitt), desc(anzahl)],
+    leichteste: [desc(schnitt), desc(anzahl)],
+    meiste_antworten: [desc(anzahl)],
+    meiste_meldungen: [desc(offen), desc(anzahl)],
+    meiste_korrekturen: [desc(korrigiert), desc(anzahl)],
+  };
+  return db.select({
+    id: fragen.id, thema: fragen.thema, typ: fragen.typ, frage: fragen.frage, antworten: anzahl,
+    lernende: countDistinct(antworten.nutzerId), schnitt, ganz_richtig: sql<number | null>`ROUND(AVG(${antworten.punkte} >= 0.999), 2)`,
+    selbst_korrigiert: korrigiert, offene_meldungen: offen,
+  }).from(fragen).leftJoin(antworten, eq(antworten.frageId, fragen.id))
+    .where(and(eq(fragen.aktiv, true), o.thema ? eq(fragen.thema, o.thema) : undefined, o.typ ? eq(fragen.typ, o.typ) : undefined))
+    .groupBy(fragen.id).having(gte(anzahl, o.min_antworten)).orderBy(...ordnung[o.sortierung]).limit(o.limit).all();
 }
 
-export function frageDetail(db: DatabaseSync, id: number) {
+export function frageDetail(db: Db, id: number) {
   const f = holeFrage(db, id);
-  const status = db.prepare("SELECT aktiv, bearbeitet FROM fragen WHERE id=?").get(id)!;
-  const zeilen = db.prepare("SELECT antwort, punkte, korrigiert FROM antworten WHERE frage_id=? ORDER BY id DESC LIMIT 1000").all(id);
-  const antworten = zeilen.map((z) => ({ punkte: z.punkte as number, korrigiert: !!z.korrigiert, antwort: JSON.parse(z.antwort as string) }));
+  const status = db.select({ aktiv: fragen.aktiv, bearbeitet: fragen.bearbeitet }).from(fragen).where(eq(fragen.id, id)).get()!;
+  const gegeben = db.select({ punkte: antworten.punkte, korrigiert: antworten.korrigiert, antwort: antworten.antwort }).from(antworten)
+    .where(eq(antworten.frageId, id)).orderBy(desc(antworten.id)).limit(1000).all();
   let verteilung: unknown;
   if (f.typ === "single" || f.typ === "multiple") {
     verteilung = (f.daten as AuswahlDaten).optionen.map((o, i) => ({
-      ...o, gewaehlt: antworten.filter((a) => Array.isArray(a.antwort) && a.antwort.includes(i)).length,
+      ...o, gewaehlt: gegeben.filter((a) => Array.isArray(a.antwort) && (a.antwort as unknown[]).includes(i)).length,
     }));
   } else if (f.typ === "text") {
-    verteilung = { nicht_voll_gewertete_oder_korrigierte_antworten: antworten
+    verteilung = { nicht_voll_gewertete_oder_korrigierte_antworten: gegeben
       .filter((a) => a.antwort && (a.korrigiert || !istRichtig(a.punkte))).slice(0, 20) };
   }
+  const { id: mId, text, erledigt } = getTableColumns(meldungenTabelle);
   return {
-    ...f, aktiv: !!status.aktiv, bearbeitet: !!status.bearbeitet, antworten_ausgewertet: antworten.length, verteilung,
-    meldungen: db.prepare("SELECT id, text, erledigt FROM meldungen WHERE frage_id=?").all(id),
+    ...f, ...status, antworten_ausgewertet: gegeben.length, verteilung,
+    meldungen: db.select({ id: mId, text, erledigt }).from(meldungenTabelle).where(eq(meldungenTabelle.frageId, id)).all(),
   };
 }
 
-export function meldungen(db: DatabaseSync, limit: number) {
-  return db.prepare(`SELECT m.id, m.frage_id, f.frage, m.text FROM meldungen m JOIN fragen f ON f.id=m.frage_id
-    WHERE m.erledigt=0 ORDER BY m.id LIMIT ?`).all(limit);
+export function meldungen(db: Db, limit: number) {
+  const m = meldungenTabelle;
+  return db.select({ id: m.id, frage_id: m.frageId, frage: fragen.frage, text: m.text }).from(m)
+    .innerJoin(fragen, eq(fragen.id, m.frageId)).where(eq(m.erledigt, false)).orderBy(m.id).limit(limit).all();
 }
 
-export function erledige(db: DatabaseSync, ids: number[]) {
-  const s = db.prepare("UPDATE meldungen SET erledigt=1 WHERE id=? AND erledigt=0");
-  return { erledigt: ids.reduce((n, id) => n + Number(s.run(id).changes), 0) };
+export function erledige(db: Db, ids: number[]) {
+  const m = meldungenTabelle;
+  return { erledigt: db.update(m).set({ erledigt: true }).where(and(inArray(m.id, ids), eq(m.erledigt, false))).run().changes };
 }

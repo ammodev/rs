@@ -1,5 +1,9 @@
 import assert from "node:assert/strict";
+import { mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { test } from "node:test";
+import Database from "better-sqlite3";
 import { waehleFragen } from "../src/lib/auswahl.ts";
 import { bewerte, enthaelt, textTreffer } from "../src/lib/bewertung.ts";
 import { ladeSeed, oeffne, seede } from "../src/lib/db.ts";
@@ -49,7 +53,7 @@ test("Stichwortsuche: Umlaute, Tippfehler, Zahlen und Kürzel", () => {
 test("Wiederholung: Gewusstes pausiert, Falsches kommt zuerst", () => {
   const db = neueDb();
   const n = d.anmelden(db, "Testperson").id;
-  const einzel = db.prepare("SELECT id FROM fragen WHERE thema='recht' AND typ='single' ORDER BY id LIMIT 2").all().map((z) => z.id as number);
+  const einzel = v.suche(db, { thema: "recht", typ: "single", limit: 2, offset: 0 }).fragen.map((f) => f.id);
   const alle = () => d.lernrunde(db, n, ["recht"], "standard", 999, jetzt).map((f) => f.id);
   let jetzt = 1_000 * TAG;
   assert.equal(d.beantworte(db, n, einzel[0], [0], jetzt).wiederInTagen, 1);
@@ -81,7 +85,7 @@ test("Prüfungsauswahl: Anzahl, keine Dopplung, Themen verteilt, NRW-Regel", () 
       const ids = waehleFragen(pool, anzahl, format);
       assert.equal(new Set(ids).size, anzahl);
       const themen = new Set(ids.map((i) => pool[i].thema));
-      assert.equal(themen.size, 16);
+      assert.equal(themen.size, 17);
       if (format === "nrw") {
         assert.ok(ids.filter((i) => pool[i].typ === "single").length <= anzahl / 2);
         assert.ok(ids.every((i) => pool[i].typ !== "multiple"));
@@ -129,7 +133,7 @@ test("Verwaltung: Änderungen überstehen den nächsten Abgleich, alte Statistik
   d.beantworte(db, n, neu, [1]);
   const r = v.aendere(db, neu, { optionen: [{ text: "Nein", richtig: true }, { text: "Ja", richtig: false }, { text: "Doch", richtig: false }] });
   assert.notEqual(r.id, neu);
-  const alt = db.prepare("SELECT id FROM fragen WHERE seed_schluessel IS NOT NULL LIMIT 1").get()!.id as number;
+  const alt = v.suche(db, { limit: 1, offset: 0 }).fragen[0].id;
   v.aendere(db, alt, { aktiv: false });
   seede(db, "data");
   assert.equal(v.frageDetail(db, alt).aktiv, false);
@@ -137,4 +141,32 @@ test("Verwaltung: Änderungen überstehen den nächsten Abgleich, alte Statistik
   assert.equal(v.frageDetail(db, neu).aktiv, false);
   assert.throws(() => v.legeAn(db, [{ thema: "gibtsnicht", typ: "single", frage: "Ist das eine Frage?" }]), d.Hinweis);
   assert.throws(() => v.legeAn(db, [{ thema: "recht", typ: "single", frage: "Ohne Antworten?" }]), d.Hinweis);
+});
+
+test("Migration: Datenbank aus der Zeit vor Drizzle behält Antworten, Fragen wandern in die neuen Themen", () => {
+  const ordner = mkdtempSync(join(tmpdir(), "rs-"));
+  const pfad = join(ordner, "rs.db");
+  try {
+    const alt = new Database(pfad);
+    alt.exec(readFileSync("drizzle/0000_basis.sql", "utf8"));
+    alt.exec(`INSERT INTO themen VALUES ('lebensalter','Kinder & ältere Menschen','','C5, C6',13);
+      INSERT INTO nutzer VALUES (1,'Test','test',0);
+      INSERT INTO fragen (id,thema,typ,frage,daten,erstellt) VALUES
+        (7,'lebensalter','single','Bis zu welchem Alter spricht man von einem Säugling?','{"optionen":[]}',0),
+        (9,'lebensalter','text','Nennen Sie drei Ursachen für Stürze im Alter.','{"noetig":1,"punkte":[]}',0);
+      INSERT INTO antworten (nutzer_id,frage_id,antwort,punkte,zeit) VALUES (1,7,'[0]',1,5),(1,9,'null',0,6);
+      INSERT INTO stand VALUES (1,7,1,99),(1,9,0,6);`);
+    alt.close();
+    for (let i = 0; i < 2; i++) {
+      const db = oeffne(pfad, "data");
+      assert.deepEqual([7, 9].map((id) => d.holeFrage(db, id).thema), ["paediatrie", "geriatrie"]);
+      assert.deepEqual(db.$client.prepare("SELECT frage_id, antwort, punkte FROM antworten ORDER BY id").raw().all(), [[7, "[0]", 1], [9, "null", 0]]);
+      assert.deepEqual(db.$client.prepare("SELECT * FROM stand ORDER BY frage_id").raw().all(), [[1, 7, 1, 99], [1, 9, 0, 6]]);
+      assert.ok(!v.uebersicht(db).themen.some((t) => t.slug === "lebensalter"));
+      db.$client.close();
+    }
+    assert.equal(readdirSync(ordner).filter((n) => n.includes(".vor-")).length, 1);
+  } finally {
+    rmSync(ordner, { recursive: true });
+  }
 });

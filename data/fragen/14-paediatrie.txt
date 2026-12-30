@@ -1,0 +1,530 @@
+# paediatrie | Pädiatrie | Altersstufen, Normwerte, Kindernotfälle, Kinderreanimation, Kindeswohl | C5
+
+? Bis zu welchem Alter spricht man von einem Säugling?
++ Bis zum Ende des ersten Lebensjahres
+- Bis zum Ende der ersten Lebenswoche
+- Bis zum Ende des dritten Lebensjahres
+- Bis zum Ende des sechsten Lebensjahres
+> Neugeborene sind die Säuglinge in den ersten 28 Lebenstagen.
+
+? Welche Atemfrequenz ist bei einem ruhigen Neugeborenen normal?
++ 30 bis 60 pro Minute
+- 8 bis 12 pro Minute
+- 12 bis 18 pro Minute
+- 80 bis 100 pro Minute
+> Je jünger das Kind, desto schneller atmet es.
+
+? Welche Herzfrequenz ist für einen wachen, ruhigen Säugling normal?
++ 110 bis 160 pro Minute
+- 40 bis 60 pro Minute
+- 60 bis 80 pro Minute
+- 190 bis 220 pro Minute
+> Eine Bradykardie ist beim Kind ein spätes Alarmzeichen, meist durch Sauerstoffmangel.
+
+? Warum ist beim Säugling eine verstopfte Nase besonders bedeutsam?
++ Weil er überwiegend durch die Nase atmet
+- Weil seine Lunge noch keine Bläschen hat
+- Weil sein Kehlkopf noch nicht angelegt ist
+- Weil er über den Mund gar nicht husten kann
+> Schon Schleim in der Nase kann beim Trinken zu Atemnot führen.
+
+? Wie wird der Kopf eines bewusstlosen Säuglings zum Freimachen der Atemwege gehalten?
++ In Neutralstellung
+- Maximal überstreckt
+- Stark nach vorn gebeugt
+- Weit zur Seite gedreht
+> Wegen des großen Hinterkopfs kann eine flache Unterlage unter den Schultern helfen.
+
+? Welches Zeichen ist typisch für einen Pseudokrupp?
++ Bellender Husten mit inspiratorischem Stridor
+- Verlängertes Ausatmen mit feuchtem Husten
+- Kloßige Sprache mit starkem Speichelfluss
+- Plötzlicher Hustenanfall beim Spielen mit Kleinteilen
+> Meist eine Virusinfektion, häufig nachts. Ruhe und kühle Luft helfen, bei schwerem Verlauf inhalatives Adrenalin und Kortison.
+
+? Was müssen Sie bei Verdacht auf eine Epiglottitis unbedingt unterlassen?
++ Den Rachen mit einem Spatel inspizieren
+- Das Kind in sitzender Haltung belassen
+- Den Notarzt frühzeitig nachfordern
+- Die Eltern beim Kind bleiben lassen
+> Jede Manipulation kann den Atemweg vollständig verlegen.
+
+? Welches Beschwerdebild spricht eher für eine Epiglottitis als für Krupp?
++ Hohes Fieber, Speichelfluss und Schluckbeschwerden
+- Bellender Husten bei nur leicht erhöhter Temperatur
+- Schnupfen seit Tagen und nächtliche Heiserkeit
+- Besserung der Atmung nach kurzer Zeit an der Luft
+> Die Kinder sitzen vornübergebeugt und wirken schwer krank. Die HiB-Impfung hat die Erkrankung selten gemacht.
+
+? Bis wann ist die große Fontanelle bei einem gesunden Kind üblicherweise verschlossen?
++ Etwa bis zum Ende des 2. Lebensjahres
+- Bereits bis zum Ende der 1. Lebenswoche
+- Erst mit der Einschulung um das 6. Jahr
+- Erst mit Abschluss der Pubertät
+> Bis dahin lässt sich an ihr eine Austrocknung oder ein erhöhter Hirndruck erahnen.
+
+? Ein Kleinkind krampft bei hohem Fieber. Was ist richtig?
++ Vor Verletzungen schützen und die Dauer beachten
+- Fest an Armen und Beinen halten, bis es aufhört
+- Einen Gegenstand zwischen die Zähne schieben
+- In eiskaltes Wasser legen, um Fieber zu senken
+> Nach dem Anfall Atmung prüfen, Temperatur und Blutzucker messen.
+
+? Welches Zeichen weist beim Säugling auf eine Dehydratation hin?
++ Eingesunkene Fontanelle
+- Vorgewölbte Fontanelle
+- Sehr viele nasse Windeln
+- Reichlich Tränen beim Weinen
+> Weitere Zeichen sind trockene Schleimhäute, stehende Hautfalten und Teilnahmslosigkeit.
+
+? Welcher systolische Blutdruck gilt als untere Grenze bei einem 5-jährigen Kind?
++ Etwa 80 mmHg
+- Etwa 40 mmHg
+- Etwa 110 mmHg
+- Etwa 130 mmHg
+> Faustformel für 1 bis 10 Jahre: 70 plus zweimal das Alter in Jahren.
+
+? Ein Säugling unter 3 Monaten hat 38,5 °C Fieber. Wie bewerten Sie das?
++ Er muss rasch ärztlich abgeklärt werden
+- Das ist in diesem Alter völlig normal
+- Abwarten bis zur nächsten Vorsorge genügt
+- Es reicht, ihn wärmer zuzudecken
+> Das Immunsystem ist unreif, eine schwere Infektion kann sich nur mit wenigen Zeichen zeigen.
+
+? Welche Kompressionstechnik wird nach ERC 2025 beim Säugling verwendet?
++ Zwei-Daumen-Technik mit umfassendem Griff
+- Druck mit dem Ballen beider Hände übereinander
+- Druck mit der Faust auf die Mitte des Bauches
+- Druck mit einem Handballen auf die linke Brustseite
+> Die Hände umfassen den Brustkorb, beide Daumen drücken auf die untere Brustbeinhälfte.
+
+? Ein wacher Säugling mit Fremdkörper kann nicht mehr wirksam husten. Was tun Sie?
++ 5 Rückenschläge im Wechsel mit 5 Thoraxstößen
+- 5 Oberbauchstöße im Wechsel mit 5 Sprungbewegungen
+- An den Füßen hochhalten und kräftig schütteln
+- Mit dem Finger blind tief im Rachen suchen
+> Oberbauchkompressionen sind beim Säugling wegen der Verletzungsgefahr verboten.
+
+? Wie schätzen Sie das Gewicht eines etwa 6 Jahre alten Kindes, wenn keine Angaben vorliegen?
++ Etwa 20 kg
+- Etwa 8 kg
+- Etwa 35 kg
+- Etwa 50 kg
+> Faustformel für 1 bis 10 Jahre: (Alter + 4) mal 2. Besser sind Elternangaben oder ein Notfallband.
+
+? Welche Schlafposition senkt das Risiko für den plötzlichen Säuglingstod?
++ Rückenlage im eigenen Bett ohne Kissen
+- Bauchlage auf einer weichen Unterlage
+- Seitenlage zwischen zwei großen Kissen
+- Bauchlage im Elternbett unter einer Decke
+> Außerdem schützen rauchfreie Umgebung, Stillen und das Vermeiden von Überwärmung.
+
+?? Welche anatomischen Besonderheiten haben Säuglinge im Vergleich zu Erwachsenen?
++ Verhältnismäßig großer Kopf
++ Verhältnismäßig große Zunge
++ Enge Atemwege
+- Kleine Körperoberfläche im Verhältnis zum Gewicht
+- Geringerer Sauerstoffverbrauch pro Kilogramm
+> Große Oberfläche und hoher Stoffwechsel führen zu raschem Auskühlen und schnellem Sauerstoffmangel.
+
+?? Welche Zeichen weisen beim Kind auf eine erhebliche Atemnot hin?
++ Nasenflügeln
++ Einziehungen am Brustkorb
++ Stöhnen beim Ausatmen
+- Ruhiges Plappern in ganzen Sätzen
+- Rosige Haut bei entspannter Atmung
+> Wird ein erschöpftes Kind plötzlich still und die Atmung langsam, droht der Stillstand.
+
+?? Welche Beobachtungen können auf eine Kindesmisshandlung hinweisen?
++ Blutergüsse unterschiedlichen Alters an untypischen Stellen
++ Unfallschilderung passt nicht zur Verletzung
++ Stark verzögerte Vorstellung nach der Verletzung
+- Einzelne Schürfwunde am Knie nach dem Radfahren
+- Weinen des Kindes beim Anblick einer Spritze
+> Beobachtungen sachlich dokumentieren, den Verdacht nicht vor Ort vorwerfen und bei der Übergabe mitteilen.
+
+?? Welche Maßnahmen helfen beim Umgang mit einem verletzten Kleinkind?
++ Bezugsperson einbeziehen
++ Auf Augenhöhe gehen
++ Maßnahmen kindgerecht erklären
+- Behaupten, dass nichts wehtun wird
+- Eltern grundsätzlich aus dem Raum schicken
+> Ehrlichkeit erhält das Vertrauen. Ein Kuscheltier kann helfen.
+
+T Nennen Sie drei Zeichen einer Dehydratation bei Kindern. | 3
+= Trockene Schleimhäute | schleimh | trocken
+= Eingesunkene Fontanelle | fontanel
+= Stehende Hautfalten | hautfalt
+= Wenig Urin / trockene Windeln | windel | urin
+= Keine Tränen | träne
+= Eingesunkene Augen | augen
+= Teilnahmslosigkeit | teilnahm | schläfrig | apath | schlapp
+= Schneller Puls | tachykard | schneller puls | hoher puls | erhöhter puls | puls schnell | puls erhöht | puls steigt | hohe herzfreq
+= Gewichtsverlust | gewicht
+= Verlängerte Rekapillarisierungszeit | rekap
+> Häufige Ursachen sind Durchfall, Erbrechen und Fieber.
+
+T In welchem Verhältnis reanimieren geschulte Helfer ein Kind (Kompressionen zu Beatmungen)? | 1
+= 15:2 | 15:2 | 15 zu 2 | 15/2
+> Ungeschulte Helfer verwenden 30:2.
+
+T Was fragen Sie die Eltern eines akut erkrankten Säuglings gezielt? Nennen Sie drei Punkte. | 3
+= Beginn und Verlauf der Beschwerden | beginn | seit wann | verlauf
+= Trinkverhalten | trink | nahrung | gegessen | essen | stillen
+= Nasse Windeln und Stuhlgang | windel | stuhl | urin | ausscheid
+= Fieber und bereits gegebene Medikamente | fieber | temperatur | medik | zäpfchen
+= Erbrechen oder Durchfall | erbrech | durchfall
+= Vorerkrankungen, Schwangerschaft und Geburt | vorerkr | geburt | schwangersch | frühchen | frühgeb
+= Impfungen | impf
+= Allergien | allerg
+= Gewicht | gewicht | gewogen
+= Kontakt zu Kranken | kontakt | kranke geschwister | ansteck
+= Sturz oder anderer Unfall | sturz | gestürzt | unfall | gefallen
+= Verändertes Verhalten, Wachheit, Schreien | verändert | auffällig | wach | teilnahm | schläfr | schlaf | schrei
+> Eltern kennen das normale Verhalten ihres Kindes am besten. Das gelbe Untersuchungsheft und der Impfpass kommen mit in die Klinik.
+
+T Nennen Sie drei Unterschiede der Atemwege eines Säuglings im Vergleich zu denen Erwachsener. | 3
+= Große Zunge | zunge
+= Enger Durchmesser | eng | enge | enger | schmal | klein
+= Überwiegende Nasenatmung | nase
+= Hoch stehender Kehlkopf | kehlkopf | larynx
+= Große, weiche Epiglottis | epiglot | kehldeckel
+= Weiche Luftröhre | weich | trachea | luftröhre
+= Großer Hinterkopf | hinterkopf
+> Schon eine geringe Schwellung erhöht den Atemwegswiderstand stark.
+
+T Welche drei Bereiche beurteilt das pädiatrische Beurteilungsdreieck beim ersten Blick auf ein Kind? | 3
+= Erscheinungsbild | erscheinung | aussehen | verhalten | appearance | eindruck
+= Atemarbeit | atem | atmung | breathing
+= Hautdurchblutung | haut | durchblut | kreislauf | circulation | zirkulation | kolorit
+> Die Einschätzung gelingt in Sekunden, ohne das Kind anzufassen.
+
+T Nennen Sie drei Anzeichen dafür, dass ein Kind schwer krank ist. | 3
+= Bewusstseinsstörung / Teilnahmslosigkeit | bewusst | apath | teilnahm | schläfrig
+= Schwere Atemnot | atemnot | einzieh | nasenflüg
+= Zyanose / Blässe / marmorierte Haut | zyano | blau | bläss | blass | marmor
+= Verlängerte Rekapillarisierungszeit | rekap
+= Schlaffer Muskeltonus | schlaff | tonus
+= Schrilles oder schwaches Schreien | schrei | wimmer
+= Krampfanfall | krampf
+= Petechien / nicht wegdrückbarer Ausschlag | petech | ausschlag | einblutung
+= Trinkschwäche | trink
+= Zeichen der Austrocknung | dehydr | austrock | fontanel
+> Auch die Sorge der Eltern ist ernst zu nehmen.
+
+T Nennen Sie zwei Maßnahmen bei einem Kind mit Pseudokrupp. | 2
+= Beruhigen und bei der Bezugsperson lassen | beruhig | eltern | bezugsperson | ruhe
+= Kühle Luft | kühl | kalte | frische
+= Aufrecht sitzen lassen | sitz | aufrecht | oberkörper
+= Notarzt / Adrenalinvernebelung | notarzt | adrenalin | vernebel
+= Kortison | kortison | korti | cortison | predni
+= Sauerstoff | sauerstoff | o2
+> Aufregung verstärkt die Atemnot.
+
+? Welches Verhalten ist bei einem gesunden, etwa 8 Monate alten Säugling entwicklungstypisch?
++ Er fremdelt gegenüber unbekannten Personen
+- Er läuft frei und sicher durch den Raum
+- Er beantwortet Fragen in kurzen Sätzen
+- Er benennt die Stelle, an der es wehtut
+> Nähern Sie sich langsam und untersuchen Sie das Kind möglichst auf dem Arm der Bezugsperson.
+
+? Wie groß ist das Blutvolumen eines Kindes ungefähr?
++ Etwa 80 ml pro kg Körpergewicht
+- Etwa 20 ml pro kg Körpergewicht
+- Etwa 150 ml pro kg Körpergewicht
+- Etwa 250 ml pro kg Körpergewicht
+> Ein 10 kg schweres Kind hat nur rund 800 ml Blut, je nach Alter schwanken die Angaben zwischen etwa 70 und 90 ml pro kg. Schon kleine Verluste sind bedeutsam.
+
+? Wie reagiert der Kreislauf eines Kindes typischerweise auf einen Volumenverlust?
++ Der Blutdruck bleibt lange stabil und fällt dann rasch
+- Der Blutdruck sinkt von Beginn an langsam und stetig
+- Der Puls wird sofort langsamer, um Sauerstoff zu sparen
+- Die Haut bleibt bis zum Kreislaufstillstand warm und rosig
+> Tachykardie, kühle Haut und verlängerte Rekapillarisierungszeit sind Frühzeichen. Ein Blutdruckabfall ist ein spätes, bedrohliches Zeichen.
+
+? Warum kann ein Neugeborenes eine Auskühlung schlecht ausgleichen?
++ Es kann noch kaum durch Muskelzittern Wärme bilden
+- Seine Haut ist dicker und speichert die Kälte länger
+- Sein Stoffwechsel ruht in den ersten Lebenswochen
+- Seine Körperoberfläche ist im Verhältnis sehr klein
+> Neugeborene nutzen vor allem braunes Fettgewebe zur Wärmebildung, was viel Sauerstoff und Energie verbraucht. Deshalb abtrocknen, zudecken und den Kopf bedecken.
+
+? Wo sollten Sie beim Kind die Rekapillarisierungszeit bevorzugt prüfen, um die zentrale Durchblutung zu beurteilen?
++ Über dem Brustbein oder an der Stirn
+- An den Zehen eines ausgekühlten Fußes
+- An den Lippen während des Schreiens
+- Am Ohrläppchen direkt nach dem Liegen darauf
+> Nach etwa 5 Sekunden Druck soll die Farbe innerhalb von 2 Sekunden zurückkehren.
+
+? Welches Instrument eignet sich zur Schmerzeinschätzung bei einem Kind, das noch nicht sprechen kann?
++ KUSS-Skala anhand von Mimik und Körperhaltung
+- Numerische Skala mit Zahlen von null bis zehn
+- Glasgow Coma Scale mit dem besten Augenöffnen
+- APGAR-Schema mit fünf bewerteten Merkmalen
+> KUSS steht für Kindliche Unbehagens- und Schmerzskala. Sie gilt bis zum Ende des 4. Lebensjahres, ab etwa 4 Jahren eignen sich Gesichterskalen.
+
+? Welches Bild ist typisch für eine Bronchiolitis?
++ Säugling mit Schnupfen, schneller Atmung und Trinkschwäche
+- Schulkind mit bellendem Husten und völlig freier Nase
+- Kleinkind mit plötzlichem Husten beim Essen von Nüssen
+- Jugendlicher mit stechendem Schmerz und einseitiger Atemnot
+> Die Entzündung der kleinsten Atemwege wird häufig durch RS-Viren ausgelöst. Frühgeborene und Kinder mit Herz- oder Lungenerkrankungen sind besonders gefährdet.
+
+? Welches Befundbild ist bei einem Kind mit Asthmaanfall besonders bedrohlich?
++ Kaum noch Atemgeräusch bei zunehmender Erschöpfung
+- Lautes Giemen bei erhaltener Sprache in ganzen Sätzen
+- Gelegentlicher Husten beim Toben mit anderen Kindern
+- Leichtes Brummen bei rosiger Haut und ruhigem Spiel
+> Die sogenannte stille Lunge bedeutet, dass kaum noch Luft bewegt wird. Sofort Notarzt, Sauerstoff und Vernebelung nach Vorgabe.
+
+? Ein Kleinkind hustete beim Essen von Erdnüssen heftig und ist nun wieder ruhig, atmet aber einseitig abgeschwächt. Was tun Sie?
++ Zur Abklärung in eine Kinderklinik transportieren
+- Zu Hause lassen, da der Husten aufgehört hat
+- Kräftig auf den Rücken schlagen, bis es hustet
+- Etwas zu trinken geben, um nachzuspülen
+> Der Fremdkörper kann in einem Bronchus stecken und später Probleme machen. Schläge sind bei wirksamer Atmung nicht angezeigt.
+
+? Was spricht bei einem fiebernden Kind besonders für eine Meningokokkensepsis?
++ Hautflecken, die unter Glasdruck nicht verblassen
+- Juckende Quaddeln, die rasch den Ort wechseln
+- Bläschen in verschiedenen Stadien mit starkem Juckreiz
+- Kleinfleckiger Ausschlag, der sich wegdrücken lässt
+> Es zählt jede Minute: Notarzt, rascher Transport und Voranmeldung. Schützen Sie sich mit Handschuhen, Kittel und Mund-Nasen-Schutz oder FFP2-Maske.
+
+? Ein Säugling hat in Abständen heftige Schreiattacken, ist blass und zieht die Beine an; später findet sich blutiger Schleim in der Windel. Woran denken Sie?
++ Invagination, eine Einstülpung des Darms
+- Dreimonatskoliken ohne Krankheitswert
+- Zahnung mit begleitender Darmreizung
+- Harmlose Verstopfung nach Nahrungsumstellung
+> Der himbeergeleeartige Stuhl ist ein Spätzeichen. Das Kind braucht rasch eine Kinderklinik mit Kinderchirurgie.
+
+? Wie wird ein waches Kleinkind mit Brechdurchfall und leichtem Flüssigkeitsmangel am besten rehydriert?
++ Mit Elektrolytlösung in kleinen Schlucken
+- Mit großen Mengen reinen Wassers auf einmal
+- Mit unverdünnter Cola und Salzstangen allein
+- Durch Flüssigkeitskarenz für etwa einen Tag
+> Häufige kleine Mengen werden besser behalten. Gestillte Säuglinge werden weiter gestillt.
+
+? Ein 12-jähriger Junge klagt nachts über plötzliche Unterbauchschmerzen und Übelkeit. Was müssen Sie gezielt erfragen?
++ Ob auch ein Hoden schmerzt oder geschwollen ist
+- Ob er in letzter Zeit Wachstumsschmerzen hatte
+- Ob er am Vortag beim Sport genug getrunken hat
+- Ob er vor dem Schlafen noch ferngesehen hat
+> Jungen verschweigen Hodenschmerzen oft aus Scham. Eine Hodentorsion muss innerhalb weniger Stunden operiert werden.
+
+? Ein Kleinkind hat vermutlich eine Knopfbatterie verschluckt, wirkt aber beschwerdefrei. Was ist richtig?
++ Sofort in eine Klinik mit Kinderendoskopie bringen
+- Abwarten, bis die Batterie mit dem Stuhl abgeht
+- Erbrechen auslösen und die Batterie so entfernen
+- Am nächsten Werktag den Kinderarzt aufsuchen
+> In der Speiseröhre kann eine Knopfbatterie innerhalb weniger Stunden schwere Verätzungen verursachen, auch ohne frühe Beschwerden. Verpackung mit Typenbezeichnung mitnehmen und den Transport nicht verzögern.
+
+? Ein Kleinkind hat aus einer Flasche Lampenöl getrunken und hustet. Worin liegt die größte Gefahr?
++ Aspiration mit nachfolgender Lungenschädigung
+- Rascher Abfall des Blutzuckers durch das Öl
+- Akutes Nierenversagen innerhalb weniger Minuten
+- Allergische Reaktion mit Quaddeln am Bauch
+> Kein Erbrechen auslösen. Giftnotruf einbeziehen, Flasche mitnehmen und das Kind in die Klinik bringen.
+
+? Was gilt für die Körperoberfläche eines Säuglings bei der Einschätzung einer Verbrühung?
++ Der Kopf hat einen deutlich größeren Anteil als beim Erwachsenen
+- Die Beine haben einen deutlich größeren Anteil als beim Erwachsenen
+- Die Neunerregel für Erwachsene lässt sich unverändert anwenden
+- Die Handfläche des Kindes entspricht etwa zehn Prozent
+> Beim Säugling macht der Kopf knapp ein Fünftel aus. Die Handfläche des Kindes samt Fingern entspricht auch hier etwa 1 Prozent.
+
+? Welches Vorgehen ist bei einem ansprechbaren Kind mit großflächiger Verbrühung richtig?
++ Heiße Kleidung entfernen, Wärme erhalten
+- Das ganze Kind lange in kaltes Wasser setzen
+- Kühlpacks direkt auf die verbrühte Haut legen
+- Die Wunden dick mit Salbe oder Puder bedecken
+> Heiße Kleidung speichert Wärme, festklebende Teile bleiben aber. Großflächiges Kühlen führt bei Kindern schnell zur Unterkühlung.
+
+? Ein Säugling ist schläfrig und erbricht, die Eltern berichten nur von langem Schreien, äußere Verletzungen fehlen. Woran müssen Sie auch denken?
++ Schütteltrauma mit Blutung im Schädelinneren
+- Normale Erschöpfung nach dem langen Schreien
+- Beginnende Zahnung mit leichter Temperatur
+- Wachstumsschub mit erhöhtem Schlafbedarf
+> Beim Schütteln reißen Gefäße im Schädel, oft ohne sichtbare Spuren. Sofortige Klinikeinweisung mit Notarzt.
+
+? Ein Säugling war kurz blau und schlaff, ist jetzt aber wieder völlig unauffällig. Wie handeln Sie?
++ Zur ärztlichen Abklärung in die Kinderklinik bringen
+- Zu Hause lassen, da sich alles von selbst gelöst hat
+- Die Eltern bitten, ihn die Nacht über zu beobachten
+- Einen Kontrolltermin in einigen Wochen empfehlen
+> Ein solches kurzes, vorübergehendes Ereignis (BRUE) kann eine ernste Ursache haben. Die Diagnose stellt erst die Klinik nach Ausschluss anderer Erklärungen.
+
+? Womit beginnen Sie bei einem leblosen Kind ohne normale Atmung nach dem Freimachen der Atemwege und dem Notruf?
++ Mit 5 initialen Beatmungen
+- Mit 30 Thoraxkompressionen
+- Mit einer Pulssuche für 1 Minute
+- Mit 15 Oberbauchkompressionen
+> Meist steckt ein Sauerstoffmangel hinter dem Stillstand. Danach folgen Kompressionen und Beatmungen im Wechsel.
+
+? Wie kleben Sie die AED-Elektroden bei einem 2-jährigen Kind?
++ Eine vorn auf den Brustkorb, eine auf den Rücken
+- Beide nebeneinander auf den rechten Oberkörper
+- Je eine auf die Innenseite beider Oberarme
+- Eine auf den Oberbauch, eine auf den Oberschenkel
+> Bis 25 kg wird die anteroposteriore Position empfohlen, möglichst mit Kindermodus. Die Elektroden dürfen sich nie berühren.
+
+? Wie wird ein Säugling während der Fahrt im Rettungswagen richtig transportiert?
++ In einem passenden, befestigten Rückhaltesystem
+- Auf dem Arm der angeschnallten Mutter gehalten
+- Zusammen mit dem Vater unter einem Tragegurt
+- Lose auf der Trage zwischen zwei Decken liegend
+> Bei einem Unfall oder einer Vollbremsung kann niemand ein Kind festhalten. Die Bezugsperson sitzt angeschnallt in Sichtweite.
+
+? Die Eltern lehnen den Transport ihres lebensbedrohlich erkrankten Kindes ab. Wie gehen Sie vor?
++ Notarzt und bei Bedarf Polizei oder Jugendamt einschalten
+- Die Ablehnung unterschreiben lassen und wieder abrücken
+- Das Kind selbst entscheiden lassen, unabhängig vom Alter
+- Abwarten, bis die Eltern von sich aus erneut anrufen
+> Das Sorgerecht erlaubt keine Entscheidung, die das Leben des Kindes gefährdet. Das Familiengericht kann die Zustimmung ersetzen.
+
+?? Welche Aussagen zu Atmung und Kreislauf kleiner Kinder sind richtig?
++ Der Sauerstoffverbrauch pro Kilogramm ist hoch
++ Das Herzzeitvolumen wird vor allem über die Frequenz gesteigert
++ Säuglinge atmen überwiegend mit dem Zwerchfell
+- Die Sauerstoffreserven sind größer als bei Erwachsenen
+- Eine langsame Herzfrequenz ist ein beruhigendes Zeichen
+> Ein geblähter Magen behindert das Zwerchfell und damit die Atmung.
+
+?? Welche Zeichen passen zu einem Kreislaufschock beim Kind?
++ Erhöhte Herzfrequenz
++ Kühle, marmorierte Haut
++ Teilnahmslosigkeit
+- Rekapillarisierungszeit unter 2 Sekunden
+- Warme, rosige Hände bei ruhigem Puls
+> Warten Sie nicht auf den Blutdruckabfall. Er zeigt an, dass die Kompensation versagt.
+
+?? Welche Aussagen zur Bronchiolitis und zum RS-Virus sind richtig?
++ Betroffen sind vor allem Kinder im ersten Lebensjahr
++ Das Virus wird durch Tröpfchen und Hände übertragen
++ Für Säuglinge gibt es eine vorbeugende Immunisierung
+- Antibiotika beseitigen die Ursache zuverlässig
+- Ein bellender Husten ist das Leitsymptom
+> Die STIKO empfiehlt für Säuglinge eine Antikörpergabe zum Schutz in der ersten RSV-Saison. Die Behandlung ist unterstützend.
+
+?? Welche Beobachtungen sprechen bei einem Kind für einen neu aufgetretenen Diabetes mellitus?
++ Starker Durst und häufiges Wasserlassen
++ Gewichtsabnahme über einige Wochen
++ Erneutes Einnässen bei einem trockenen Kind
+- Gewichtszunahme bei vermindertem Durst
+- Bellender Husten mit Heiserkeit
+> Bauchschmerzen, Erbrechen, tiefe Atmung und Acetongeruch weisen auf eine Ketoazidose hin. Messen Sie den Blutzucker.
+
+?? Welche Aussagen zum Freimachen der Atemwege bei Fremdkörpern sind richtig?
++ Ein wirksam hustendes Kind wird zum Husten ermuntert
++ Beim Kind über 1 Jahr folgen auf Rückenschläge Oberbauchstöße
++ Ein bewusstloses, nicht atmendes Kind wird reanimiert
+- Beim Säugling werden Oberbauchstöße angewendet
+- Sichtbare wie unsichtbare Fremdkörper werden blind ertastet
+> Nach Oberbauch- oder Thoraxstößen muss das Kind ärztlich untersucht werden.
+
+?? Welche Grundsätze gelten für die altersgerechte Kommunikation mit Kindern?
++ Einfache, konkrete Wörter verwenden
++ Jugendliche auch selbst und direkt befragen
++ Untersuchungen beim Kleinkind an den Füßen beginnen
+- Schmerzhafte Maßnahmen als schmerzfrei ankündigen
+- Über das Kind hinweg nur mit den Eltern sprechen
+> Von den Füßen zum Kopf vorzugehen, wirkt auf kleine Kinder weniger bedrohlich. Jugendliche achten besonders auf ihre Intimsphäre.
+
+?? Wie verhalten Sie sich richtig bei Verdacht auf eine Kindeswohlgefährdung?
++ Auf eine Mitnahme des Kindes in die Klinik hinwirken
++ Aussagen und Befunde sachlich dokumentieren
++ Den Verdacht bei der Übergabe ärztlich mitteilen
+- Die Eltern sofort mit dem Vorwurf konfrontieren
+- Selbst nach Beweisen in der Wohnung suchen
+> Ruhig und wertfrei auftreten. Bei akuter Gefahr oder Verweigerung Polizei bzw. Jugendamt über die Leitstelle anfordern.
+
+?? Welche Aussagen zur Einwilligung bei Minderjährigen sind richtig?
++ Grundsätzlich entscheiden die Sorgeberechtigten
++ Sind Eltern im Notfall nicht erreichbar, wird geholfen
++ Die Einsichtsfähigkeit Jugendlicher ist zu berücksichtigen
+- Jeder anwesende Erwachsene darf wirksam ablehnen
+- Die Meinung eines Jugendlichen ist stets unbeachtlich
+> Im Notfall ohne erreichbare Eltern gilt die mutmaßliche Einwilligung. Eine starre Altersgrenze für die Einsichtsfähigkeit gibt es nicht. Es kommt auf Reife und Tragweite der Entscheidung an.
+
+T Welche Störung des Stoffwechsels müssen Sie bei einem krampfenden oder auffällig schläfrigen Säugling rasch ausschließen? | 1
+= Unterzuckerung (Hypoglykämie) | hypogly | unterzucker | niedriger blutzucker | blutzucker zu niedrig | blutzuckermangel | blutzuckerabfall | zuckermangel | glukosemangel | glucosemangel
+> Säuglinge und Kleinkinder haben geringe Glykogenvorräte.
+
+T Nennen Sie drei Gründe, warum kleine Kinder schneller auskühlen als Erwachsene. | 3
+= Große Körperoberfläche im Verhältnis zum Gewicht | oberfläche
+= Dünne Haut und wenig isolierendes Unterhautfett | dünne haut | dünnere haut | haut ist dünn | fettgewebe | wenig fett | weniger fett | fettpolster | unterhautfett | isolier
+= Verhältnismäßig großer Kopf | großer kopf | großen kopf | kopf groß | kopfoberfl
+= Unreife Wärmeregulation, kaum Muskelzittern | zitter | unreif | regulation
+= Geringe Energiereserven | reserve | energie | glykogen
+= Wenig Muskelmasse | muskelmasse | wenig muskel
+> Deshalb nur zur Untersuchung entkleiden und den Innenraum heizen.
+
+T Nennen Sie drei typische Zeichen einer Bronchiolitis beim Säugling. | 3
+= Schnelle Atmung | tachypn | schnelle atm | schnell atm | atemfreq
+= Atemnot mit Einziehungen oder Nasenflügeln | einzieh | nasenflüg | atemnot | dyspno
+= Husten | husten
+= Giemen oder feines Rasseln | giem | rassel | knister | pfeif
+= Schnupfen | schnupf | rhinitis | laufende nase | verstopfte nase
+= Trinkschwäche | trink
+= Atempausen | apno | atempause | atemaussetz
+= Fieber | fieber | temperatur
+= Zyanose | zyano | blaufärb
+> Bei Säuglingen können Atempausen das erste Zeichen sein.
+
+T Sie finden ein Kleinkind mit Verdacht auf Vergiftung im Haushalt. Nennen Sie drei Maßnahmen. | 3
+= Auf Eigenschutz achten | eigenschutz | handschuh
+= ABCDE und Vitalzeichen überwachen | abcde | vitalz | vitalwert | vitalfunkt | atmung | monitor | überwach
+= Giftinformationszentrale anrufen | giftnot | giftzentr | giftinfo | vergiftungszentr
+= Verpackung, Reste oder Pflanze mitnehmen | verpack | behälter | flasche | reste | asservier | mitnehm | sicherstell
+= Kein Erbrechen auslösen | kein erbrech | nicht erbrech | erbrechen nicht | nicht zum erbrech | erbrechen vermeid | erbrechen verhind
+= Menge und Zeitpunkt erfragen | menge | zeitpunkt | wann | wie viel | wieviel | uhrzeit
+= Notarzt nachfordern | notarzt
+= In die Kinderklinik transportieren | klinik | transport | krankenhaus
+> Die Informationszentrale gegen Vergiftungen in Bonn berät rund um die Uhr.
+
+T Nennen Sie drei mögliche Zeichen eines Schädel-Hirn-Traumas bei einem Säugling nach einem Sturz. | 3
+= Bewusstseinsveränderung oder Schläfrigkeit | bewusst | schläfr | somnol | apath | teilnahm | eingetrüb
+= Erbrechen | erbrech | erbroch
+= Schrilles oder untröstliches Schreien | schrei | untröst | unruh
+= Krampfanfall | krampf
+= Vorgewölbte Fontanelle | fontanel
+= Pupillendifferenz oder auffällige Pupillen | pupil
+= Schwellung oder Beule am Kopf | schwell | beule | hämatom | bluterguss
+= Trinkverweigerung | trink | nahrungsverw
+> Stürze vom Wickeltisch sind häufig. Säuglinge gehören danach ärztlich untersucht.
+
+T Nennen Sie drei Maßnahmen, die das Risiko für den plötzlichen Säuglingstod senken (außer der Schlafposition). | 3
+= Rauchfreie Umgebung vor und nach der Geburt | rauch
+= Überwärmung vermeiden | überwärm | zu warm | raumtemp | kühl | überhitz
+= Stillen | still | muttermilch
+= Schlafsack statt Decke, keine Kissen und losen Gegenstände | schlafsack | keine decke | ohne decke | keine bettdecke | kein kissen | keine kissen | ohne kissen | nestchen | keine kuschel | keine stofftier
+= Eigenes Bett im Elternzimmer | eigene | elternzimmer | elternschlafz | beistell
+= Feste, ebene Matratze | matratz | feste unterlage | harte unterlage
+= Schnuller beim Einschlafen anbieten | schnuller
+> Die Rückenlage zum Schlafen ist die wichtigste Maßnahme.
+
+T Wie tief wird bei der Thoraxkompression eines Kindes mindestens gedrückt? Geben Sie den Anteil am Durchmesser des Brustkorbs an. | 1
+= Ein Drittel | ein drittel | einem drittel | einen drittel | eines drittel | 1/3
+> Gedrückt wird auf der unteren Brustbeinhälfte mit 100 bis 120 pro Minute.
+
+T Wie heißt die lebensbedrohliche Entzündung des Kehldeckels, die durch die HiB-Impfung selten geworden ist? | 1
+= Epiglottitis | epiglottit
+> Das Kind sitzen lassen, nichts in den Mund einführen und mit Notarzt transportieren.
+
+T Nennen Sie drei Dinge, die ein verängstigtes Kind im Rettungswagen beruhigen können. | 3
+= Anwesenheit der Bezugsperson | eltern | mutter | vater | mama | papa | bezugsperson
+= Kuscheltier oder vertrauter Gegenstand | kuschel | stofftier | teddy | schnuller | spielzeug | schmusetuch
+= Ruhige, kindgerechte und ehrliche Erklärungen | erklär | reden | sprechen | ehrlich | zureden
+= Ablenkung | ablenk | spielen | geschichte | singen | handy | video
+= Auf Augenhöhe und in ruhigem Tempo arbeiten | augenhöhe | ruhe | zeit lassen
+= Geräte zeigen und anfassen lassen | zeigen | anfassen | ausprobier
+> Ein beruhigtes Kind lässt sich auch besser beurteilen.
+
+T Nennen Sie drei Angaben oder Beobachtungen, die Sie bei Verdacht auf Kindesmisshandlung dokumentieren. | 3
+= Art, Ort und Aussehen der Verletzungen | verletz | befund | hämatom | bluterguss | blaue fleck
+= Schilderung zum Hergang im Wortlaut | hergang | schilder | aussage | wortlaut | erzähl
+= Uhrzeiten und zeitlicher Ablauf | uhrzeit | zeit | wann
+= Verhalten von Kind und Bezugspersonen | verhalten | reaktion
+= Zustand der Wohnung und Umgebung | wohnung | umgebung | verwahrlos
+= Anwesende Personen | anwesen | personen | zeugen
+> Schreiben Sie nur Beobachtetes und Gehörtes auf, keine Vermutungen oder Wertungen.

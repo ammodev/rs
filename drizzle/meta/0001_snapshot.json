@@ -1,0 +1,608 @@
+{
+  "id": "b0d17366-385c-4fad-af80-5a4d23f21b7e",
+  "prevId": "368e6e78-9ee3-492e-a20a-57f9f4d1bccc",
+  "version": "6",
+  "dialect": "sqlite",
+  "tables": {
+    "antworten": {
+      "name": "antworten",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "integer",
+          "primaryKey": true,
+          "notNull": true,
+          "autoincrement": true
+        },
+        "nutzer_id": {
+          "name": "nutzer_id",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "frage_id": {
+          "name": "frage_id",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "pruefung_id": {
+          "name": "pruefung_id",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "antwort": {
+          "name": "antwort",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "punkte": {
+          "name": "punkte",
+          "type": "real",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "korrigiert": {
+          "name": "korrigiert",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false,
+          "default": false
+        },
+        "zeit": {
+          "name": "zeit",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "antworten_nutzer": {
+          "name": "antworten_nutzer",
+          "columns": [
+            "nutzer_id",
+            "frage_id",
+            "zeit"
+          ],
+          "isUnique": false
+        },
+        "antworten_frage": {
+          "name": "antworten_frage",
+          "columns": [
+            "frage_id"
+          ],
+          "isUnique": false
+        },
+        "antworten_pruefung": {
+          "name": "antworten_pruefung",
+          "columns": [
+            "pruefung_id"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {
+        "antworten_nutzer_id_nutzer_id_fk": {
+          "name": "antworten_nutzer_id_nutzer_id_fk",
+          "tableFrom": "antworten",
+          "columnsFrom": [
+            "nutzer_id"
+          ],
+          "tableTo": "nutzer",
+          "columnsTo": [
+            "id"
+          ],
+          "onUpdate": "no action",
+          "onDelete": "no action"
+        },
+        "antworten_frage_id_fragen_id_fk": {
+          "name": "antworten_frage_id_fragen_id_fk",
+          "tableFrom": "antworten",
+          "columnsFrom": [
+            "frage_id"
+          ],
+          "tableTo": "fragen",
+          "columnsTo": [
+            "id"
+          ],
+          "onUpdate": "no action",
+          "onDelete": "no action"
+        },
+        "antworten_pruefung_id_pruefungen_id_fk": {
+          "name": "antworten_pruefung_id_pruefungen_id_fk",
+          "tableFrom": "antworten",
+          "columnsFrom": [
+            "pruefung_id"
+          ],
+          "tableTo": "pruefungen",
+          "columnsTo": [
+            "id"
+          ],
+          "onUpdate": "no action",
+          "onDelete": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraints": {}
+    },
+    "fragen": {
+      "name": "fragen",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "integer",
+          "primaryKey": true,
+          "notNull": true,
+          "autoincrement": true
+        },
+        "seed_schluessel": {
+          "name": "seed_schluessel",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "seed_hash": {
+          "name": "seed_hash",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "thema": {
+          "name": "thema",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "typ": {
+          "name": "typ",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "frage": {
+          "name": "frage",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "daten": {
+          "name": "daten",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "erklaerung": {
+          "name": "erklaerung",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false,
+          "default": "''"
+        },
+        "aktiv": {
+          "name": "aktiv",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false,
+          "default": true
+        },
+        "bearbeitet": {
+          "name": "bearbeitet",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false,
+          "default": false
+        },
+        "erstellt": {
+          "name": "erstellt",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "fragen_seed_schluessel_unique": {
+          "name": "fragen_seed_schluessel_unique",
+          "columns": [
+            "seed_schluessel"
+          ],
+          "isUnique": true
+        },
+        "fragen_thema": {
+          "name": "fragen_thema",
+          "columns": [
+            "thema",
+            "aktiv"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {
+        "fragen_thema_themen_slug_fk": {
+          "name": "fragen_thema_themen_slug_fk",
+          "tableFrom": "fragen",
+          "columnsFrom": [
+            "thema"
+          ],
+          "tableTo": "themen",
+          "columnsTo": [
+            "slug"
+          ],
+          "onUpdate": "no action",
+          "onDelete": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraints": {
+        "fragen_typ": {
+          "name": "fragen_typ",
+          "value": "\"fragen\".\"typ\" IN ('single','multiple','text','bild')"
+        }
+      }
+    },
+    "meldungen": {
+      "name": "meldungen",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "integer",
+          "primaryKey": true,
+          "notNull": true,
+          "autoincrement": true
+        },
+        "frage_id": {
+          "name": "frage_id",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "nutzer_id": {
+          "name": "nutzer_id",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "text": {
+          "name": "text",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "zeit": {
+          "name": "zeit",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "erledigt": {
+          "name": "erledigt",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false,
+          "default": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "meldungen_frage_id_fragen_id_fk": {
+          "name": "meldungen_frage_id_fragen_id_fk",
+          "tableFrom": "meldungen",
+          "columnsFrom": [
+            "frage_id"
+          ],
+          "tableTo": "fragen",
+          "columnsTo": [
+            "id"
+          ],
+          "onUpdate": "no action",
+          "onDelete": "no action"
+        },
+        "meldungen_nutzer_id_nutzer_id_fk": {
+          "name": "meldungen_nutzer_id_nutzer_id_fk",
+          "tableFrom": "meldungen",
+          "columnsFrom": [
+            "nutzer_id"
+          ],
+          "tableTo": "nutzer",
+          "columnsTo": [
+            "id"
+          ],
+          "onUpdate": "no action",
+          "onDelete": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraints": {}
+    },
+    "nutzer": {
+      "name": "nutzer",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "integer",
+          "primaryKey": true,
+          "notNull": true,
+          "autoincrement": true
+        },
+        "name": {
+          "name": "name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "name_schluessel": {
+          "name": "name_schluessel",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "erstellt": {
+          "name": "erstellt",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "nutzer_name_schluessel_unique": {
+          "name": "nutzer_name_schluessel_unique",
+          "columns": [
+            "name_schluessel"
+          ],
+          "isUnique": true
+        }
+      },
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraints": {}
+    },
+    "pruefungen": {
+      "name": "pruefungen",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "integer",
+          "primaryKey": true,
+          "notNull": true,
+          "autoincrement": true
+        },
+        "nutzer_id": {
+          "name": "nutzer_id",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "format": {
+          "name": "format",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "fragen": {
+          "name": "fragen",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "antworten": {
+          "name": "antworten",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false,
+          "default": "'{}'"
+        },
+        "begonnen": {
+          "name": "begonnen",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "endet": {
+          "name": "endet",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        },
+        "abgegeben": {
+          "name": "abgegeben",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "pruefungen_nutzer": {
+          "name": "pruefungen_nutzer",
+          "columns": [
+            "nutzer_id",
+            "abgegeben"
+          ],
+          "isUnique": false
+        }
+      },
+      "foreignKeys": {
+        "pruefungen_nutzer_id_nutzer_id_fk": {
+          "name": "pruefungen_nutzer_id_nutzer_id_fk",
+          "tableFrom": "pruefungen",
+          "columnsFrom": [
+            "nutzer_id"
+          ],
+          "tableTo": "nutzer",
+          "columnsTo": [
+            "id"
+          ],
+          "onUpdate": "no action",
+          "onDelete": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraints": {}
+    },
+    "stand": {
+      "name": "stand",
+      "columns": {
+        "nutzer_id": {
+          "name": "nutzer_id",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "frage_id": {
+          "name": "frage_id",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "stufe": {
+          "name": "stufe",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "faellig": {
+          "name": "faellig",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "stand_nutzer_id_nutzer_id_fk": {
+          "name": "stand_nutzer_id_nutzer_id_fk",
+          "tableFrom": "stand",
+          "columnsFrom": [
+            "nutzer_id"
+          ],
+          "tableTo": "nutzer",
+          "columnsTo": [
+            "id"
+          ],
+          "onUpdate": "no action",
+          "onDelete": "no action"
+        },
+        "stand_frage_id_fragen_id_fk": {
+          "name": "stand_frage_id_fragen_id_fk",
+          "tableFrom": "stand",
+          "columnsFrom": [
+            "frage_id"
+          ],
+          "tableTo": "fragen",
+          "columnsTo": [
+            "id"
+          ],
+          "onUpdate": "no action",
+          "onDelete": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "stand_nutzer_id_frage_id_pk": {
+          "columns": [
+            "nutzer_id",
+            "frage_id"
+          ],
+          "name": "stand_nutzer_id_frage_id_pk"
+        }
+      },
+      "uniqueConstraints": {},
+      "checkConstraints": {}
+    },
+    "themen": {
+      "name": "themen",
+      "columns": {
+        "slug": {
+          "name": "slug",
+          "type": "text",
+          "primaryKey": true,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "titel": {
+          "name": "titel",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "beschreibung": {
+          "name": "beschreibung",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "lehrplan": {
+          "name": "lehrplan",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "sortierung": {
+          "name": "sortierung",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "checkConstraints": {}
+    }
+  },
+  "views": {},
+  "enums": {},
+  "_meta": {
+    "columns": {},
+    "schemas": {},
+    "tables": {}
+  },
+  "internal": {
+    "indexes": {}
+  }
+}

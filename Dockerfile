@@ -14,6 +14,7 @@ COPY --from=bau /app/.next/standalone ./
 COPY --from=bau /app/.next/static ./.next/static
 COPY --from=bau /app/public ./public
 COPY --from=bau /app/data ./data
+COPY --from=bau /app/drizzle ./drizzle
 RUN mkdir /daten && chown node:node /daten
 USER node
 EXPOSE 3000

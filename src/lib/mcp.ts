@@ -1,6 +1,6 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
-import type { DatabaseSync } from "node:sqlite";
 import { z } from "zod";
+import type { Db } from "./db.ts";
 import * as v from "./verwaltung.ts";
 
 const typ = z.enum(["single", "multiple", "text", "bild"]);
@@ -14,7 +14,7 @@ const inhalt = {
   noetig: z.number().int().min(1).describe("Nur text: Zahl der Musterantworten für volle Wertung"),
 };
 
-export function baueMcp(db: DatabaseSync): McpServer {
+export function baueMcp(db: Db): McpServer {
   const s = new McpServer(
     { name: "rs-trainer", version: "1.0.0" },
     {

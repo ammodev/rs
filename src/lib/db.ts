@@ -1,64 +1,17 @@
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
-import { DatabaseSync } from "node:sqlite";
+import Database from "better-sqlite3";
+import { and, eq, isNotNull, ne, or, sql } from "drizzle-orm";
+import { drizzle, type BetterSQLite3Database } from "drizzle-orm/better-sqlite3";
+import { migrate } from "drizzle-orm/better-sqlite3/migrator";
+import { readMigrationFiles } from "drizzle-orm/migrator";
 import { parseDatei, type SeedFrage, type SeedThema } from "./parser.ts";
 import { pruefeFrage } from "./pruefen.ts";
+import { fragen as fragenTabelle, themen as themenTabelle } from "./schema.ts";
 import type { BildDaten } from "./typen.ts";
 
-const SCHEMA = `
-CREATE TABLE IF NOT EXISTS themen (
-  slug TEXT PRIMARY KEY, titel TEXT NOT NULL, beschreibung TEXT NOT NULL,
-  lehrplan TEXT NOT NULL, sortierung INTEGER NOT NULL
-);
-CREATE TABLE IF NOT EXISTS fragen (
-  id INTEGER PRIMARY KEY AUTOINCREMENT,
-  seed_schluessel TEXT UNIQUE,
-  seed_hash TEXT,
-  thema TEXT NOT NULL REFERENCES themen(slug),
-  typ TEXT NOT NULL CHECK (typ IN ('single','multiple','text','bild')),
-  frage TEXT NOT NULL, daten TEXT NOT NULL, erklaerung TEXT NOT NULL DEFAULT '',
-  aktiv INTEGER NOT NULL DEFAULT 1,
-  bearbeitet INTEGER NOT NULL DEFAULT 0,
-  erstellt INTEGER NOT NULL
-);
-CREATE INDEX IF NOT EXISTS fragen_thema ON fragen(thema, aktiv);
-CREATE TABLE IF NOT EXISTS nutzer (
-  id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT NOT NULL,
-  name_schluessel TEXT NOT NULL UNIQUE, erstellt INTEGER NOT NULL
-);
-CREATE TABLE IF NOT EXISTS pruefungen (
-  id INTEGER PRIMARY KEY AUTOINCREMENT,
-  nutzer_id INTEGER NOT NULL REFERENCES nutzer(id),
-  format TEXT NOT NULL, fragen TEXT NOT NULL, antworten TEXT NOT NULL DEFAULT '{}',
-  begonnen INTEGER NOT NULL, endet INTEGER, abgegeben INTEGER
-);
-CREATE INDEX IF NOT EXISTS pruefungen_nutzer ON pruefungen(nutzer_id, abgegeben);
-CREATE TABLE IF NOT EXISTS antworten (
-  id INTEGER PRIMARY KEY AUTOINCREMENT,
-  nutzer_id INTEGER NOT NULL REFERENCES nutzer(id),
-  frage_id INTEGER NOT NULL REFERENCES fragen(id),
-  pruefung_id INTEGER REFERENCES pruefungen(id),
-  antwort TEXT NOT NULL, punkte REAL NOT NULL,
-  korrigiert INTEGER NOT NULL DEFAULT 0,
-  zeit INTEGER NOT NULL
-);
-CREATE INDEX IF NOT EXISTS antworten_nutzer ON antworten(nutzer_id, frage_id, zeit);
-CREATE INDEX IF NOT EXISTS antworten_frage ON antworten(frage_id);
-CREATE INDEX IF NOT EXISTS antworten_pruefung ON antworten(pruefung_id);
-CREATE TABLE IF NOT EXISTS stand (
-  nutzer_id INTEGER NOT NULL REFERENCES nutzer(id),
-  frage_id INTEGER NOT NULL REFERENCES fragen(id),
-  stufe INTEGER NOT NULL, faellig INTEGER NOT NULL,
-  PRIMARY KEY (nutzer_id, frage_id)
-);
-CREATE TABLE IF NOT EXISTS meldungen (
-  id INTEGER PRIMARY KEY AUTOINCREMENT,
-  frage_id INTEGER NOT NULL REFERENCES fragen(id),
-  nutzer_id INTEGER NOT NULL REFERENCES nutzer(id),
-  text TEXT NOT NULL, zeit INTEGER NOT NULL, erledigt INTEGER NOT NULL DEFAULT 0
-);
-`;
+export type Db = BetterSQLite3Database & { $client: Database.Database };
 
 const hash = (s: string) => createHash("sha256").update(s).digest("hex").slice(0, 24);
 
@@ -88,55 +41,75 @@ export function ladeSeed(ordner: string): { themen: SeedThema[]; fragen: SeedFra
  * Gleicht die mitgelieferten Fragen mit der Datenbank ab. Fragen, die über den
  * MCP bearbeitet oder angelegt wurden, bleiben unangetastet.
  */
-export function seede(db: DatabaseSync, ordner: string) {
+export function seede(db: Db, ordner: string) {
   const { themen, fragen } = ladeSeed(ordner);
-  const thema = db.prepare(`INSERT INTO themen VALUES (?,?,?,?,?) ON CONFLICT(slug) DO UPDATE SET
-    titel=excluded.titel, beschreibung=excluded.beschreibung, lehrplan=excluded.lehrplan, sortierung=excluded.sortierung`);
-  const einfuegen = db.prepare(`INSERT INTO fragen (seed_schluessel, seed_hash, thema, typ, frage, daten, erklaerung, erstellt)
-    VALUES (?,?,?,?,?,?,?,?) ON CONFLICT(seed_schluessel) DO UPDATE SET
-    seed_hash=excluded.seed_hash, thema=excluded.thema, daten=excluded.daten, erklaerung=excluded.erklaerung, aktiv=1
-    WHERE bearbeitet=0 AND (seed_hash<>excluded.seed_hash OR aktiv=0)`);
+  const f = fragenTabelle;
   transaktion(db, () => {
-    themen.forEach((t, i) => thema.run(t.slug, t.titel, t.beschreibung, t.lehrplan, i));
+    themen.forEach((t, sortierung) => {
+      const { slug, titel, beschreibung, lehrplan } = t;
+      const werte = { titel, beschreibung, lehrplan, sortierung };
+      db.insert(themenTabelle).values({ slug, ...werte }).onConflictDoUpdate({ target: themenTabelle.slug, set: werte }).run();
+    });
     const vorhanden = new Set<string>();
-    for (const f of fragen) {
-      const schluessel = hash(`${f.typ}|${f.frage}`);
-      if (vorhanden.has(schluessel)) throw new Error(`Doppelte Frage: ${f.frage}`);
-      vorhanden.add(schluessel);
-      const daten = JSON.stringify(f.daten);
-      einfuegen.run(schluessel, hash(f.thema + daten + f.erklaerung), f.thema, f.typ, f.frage, daten, f.erklaerung, Date.now());
+    for (const { thema, typ, frage, daten, erklaerung } of fragen) {
+      const seedSchluessel = hash(`${typ}|${frage}`);
+      if (vorhanden.has(seedSchluessel)) throw new Error(`Doppelte Frage: ${frage}`);
+      vorhanden.add(seedSchluessel);
+      const werte = { seedHash: hash(thema + JSON.stringify(daten) + erklaerung), thema, daten, erklaerung };
+      db.insert(f).values({ seedSchluessel, typ, frage, ...werte, erstellt: Date.now() }).onConflictDoUpdate({
+        target: f.seedSchluessel,
+        set: { ...werte, aktiv: true },
+        setWhere: and(eq(f.bearbeitet, false), or(ne(f.seedHash, werte.seedHash), eq(f.aktiv, false))),
+      }).run();
     }
-    const alte = db.prepare("SELECT id, seed_schluessel s FROM fragen WHERE seed_schluessel IS NOT NULL AND bearbeitet=0 AND aktiv=1").all();
-    for (const a of alte) if (!vorhanden.has(a.s as string)) db.prepare("UPDATE fragen SET aktiv=0 WHERE id=?").run(a.id as number);
+    const alte = db.select({ id: f.id, schluessel: f.seedSchluessel }).from(f)
+      .where(and(isNotNull(f.seedSchluessel), eq(f.bearbeitet, false), eq(f.aktiv, true))).all();
+    for (const a of alte) if (!vorhanden.has(a.schluessel!)) db.update(f).set({ aktiv: false }).where(eq(f.id, a.id)).run();
   });
 }
 
-export function transaktion<T>(db: DatabaseSync, fn: () => T): T {
-  db.exec("BEGIN IMMEDIATE");
-  try {
-    const r = fn();
-    db.exec("COMMIT");
-    return r;
-  } catch (e) {
-    db.exec("ROLLBACK");
-    throw e;
-  }
+/** Alles in fn läuft in einer Transaktion, weil es nur diese eine Verbindung gibt. */
+export function transaktion<T>(db: Db, fn: () => T): T {
+  return db.transaction(fn, { behavior: "immediate" });
 }
 
-export function oeffne(pfad: string, seedOrdner: string): DatabaseSync {
+/** Spielt offene Migrationen ein und legt vorher neben der Datenbank eine Sicherung ab. */
+function migriere(db: Db, pfad: string, migrationsFolder: string) {
+  const tabelle = (name: string) => db.get(sql`SELECT 1 FROM sqlite_master WHERE type='table' AND name=${name}`);
+  const erledigt = tabelle("__drizzle_migrations")
+    ? (db.get<{ n: number }>(sql`SELECT COALESCE(MAX(created_at), 0) n FROM __drizzle_migrations`)).n
+    : 0;
+  const offen = readMigrationFiles({ migrationsFolder }).filter((m) => m.folderMillis > erledigt);
+  if (!offen.length) return;
+  if (!tabelle("fragen")) return migrate(db, { migrationsFolder });
+  const bestand = () => JSON.stringify(db.get(sql`SELECT (SELECT COUNT(*) FROM nutzer) nutzer, (SELECT COUNT(*) FROM antworten) antworten,
+    (SELECT COUNT(*) FROM stand) stand, (SELECT COUNT(*) FROM pruefungen) pruefungen`));
+  const sicherung = `${pfad}.vor-${offen.at(-1)!.folderMillis}`;
+  if (!existsSync(sicherung)) db.run(sql`VACUUM INTO ${sicherung}`);
+  const vorher = bestand();
+  migrate(db, { migrationsFolder });
+  console.log(`Migration: ${offen.length} eingespielt. Vorher ${vorher}, nachher ${bestand()}. Sicherung: ${sicherung}`);
+}
+
+export function oeffne(pfad: string, seedOrdner: string, migrationen = "drizzle"): Db {
   if (pfad !== ":memory:") mkdirSync(dirname(pfad), { recursive: true });
-  const db = new DatabaseSync(pfad);
-  db.exec("PRAGMA journal_mode=WAL; PRAGMA busy_timeout=5000; PRAGMA foreign_keys=ON; PRAGMA synchronous=NORMAL;");
-  db.exec(SCHEMA);
+  const client = new Database(pfad, { timeout: 5000 });
+  client.pragma("journal_mode = WAL");
+  client.pragma("foreign_keys = ON");
+  client.pragma("synchronous = NORMAL");
+  const db = drizzle(client);
+  migriere(db, pfad, migrationen);
   seede(db, seedOrdner);
   return db;
 }
 
-const global = globalThis as { __rsDb?: DatabaseSync };
+const global = globalThis as { __rsDb?: Db };
 
-export function db(): DatabaseSync {
+export function db(): Db {
+  const wurzel = process.cwd();
   return (global.__rsDb ??= oeffne(
-    process.env.DB_PFAD || join(/* turbopackIgnore: true */ process.cwd(), "var", "rs.db"),
-    join(/* turbopackIgnore: true */ process.cwd(), "data"),
+    process.env.DB_PFAD || join(/* turbopackIgnore: true */ wurzel, "var", "rs.db"),
+    join(/* turbopackIgnore: true */ wurzel, "data"),
+    join(/* turbopackIgnore: true */ wurzel, "drizzle"),
   ));
 }

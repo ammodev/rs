@@ -51,7 +51,7 @@ geändert wurde, bleibt dabei erhalten.
 
 ## Entwicklung
 
-Next.js, Tailwind, shadcn/ui und das in Node eingebaute SQLite. Nötig sind Node ab 22.18 und pnpm.
+Next.js, Tailwind, shadcn/ui, SQLite und Drizzle. Nötig sind Node ab 22.18 und pnpm.
 
 ```sh
 pnpm install
